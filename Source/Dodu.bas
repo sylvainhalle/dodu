@@ -835,7 +835,9 @@ PrintConsole "Fall ended at: " + _
 
             If Dodu.SlipDir <> 0 Then
                 Ticker_Start Dodu.SlipTick
-                Ticker_Tick Dodu.SlipTick
+                If CurrentTrajectory < 0 Then
+                    Ticker_Tick Dodu.SlipTick
+                End If
             End If
 
             If Ticker_IsRunning%(Dodu.SlipTick) Then
@@ -854,6 +856,17 @@ PrintConsole "Fall ended at: " + _
             End If
 
         End If
+
+        ' ---------------------------------------
+        ' 8b. Make sure we detect
+        ' ---------------------------------------
+
+        If CurrentTrajectory% = -1 Then
+            If Not IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel)) Then
+                Initiate_Trajectory TRJ_UNCLIMBING, Dodu.ToLeft
+            End If
+        End If
+
 
         ' ---------------------------------------
         ' 9. Common animation and rendering
