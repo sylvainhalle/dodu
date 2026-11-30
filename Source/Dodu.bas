@@ -331,6 +331,7 @@ Sub DoLevel
     Dim mittensP As Square, tuqueP As Square, cookieP As Square
     Dim coffeeP As Square, snowP As Square, feetP As Square
     Dim throwP As Square, pullP As Square, hookSquare As Square
+    Dim bootsP As Square, ropeP As Square
     Square_Set hookSquare, -1, -1
 
     Let CtrlPressed = FALSE
@@ -519,6 +520,8 @@ Sub DoLevel
         TuqueSquare Dodu.ToLeft, lp, Levels(CurrentLevel), tuqueP
         CookieSquare Dodu.ToLeft, lp, Levels(CurrentLevel), cookieP
         CoffeeSquare Dodu.ToLeft, lp, Levels(CurrentLevel), coffeeP
+        RopeSquare Dodu.ToLeft, lp, Levels(CurrentLevel), ropeP
+        BootsSquare Dodu.ToLeft, lp, Levels(CurrentLevel), bootsP
         SnowSquare Dodu.ToLeft, lp, Levels(CurrentLevel), snowP
         FeetSquare Dodu.ToLeft, lp, Levels(CurrentLevel), feetP
         ThrowSquare Dodu.ToLeft, lp, Levels(CurrentLevel), throwP
@@ -530,7 +533,9 @@ Sub DoLevel
         Else
             If IsPlayerInSnow(Dodu.LevPos, Levels(CurrentLevel)) Then
                 Let Dodu.InSnow = TRUE
-                Let WalkingTicker.Speed = Ceil%(1 / WALKING_SPEED_SNOW)
+                If Not Dodu.HasBoots Then
+                    Let WalkingTicker.Speed = Ceil%(1 / WALKING_SPEED_SNOW)
+                End If
                 If Dodu.IsWalking _AndAlso Square_IsValid(snowP) Then
                     SpriteSequence_Start SpriteLevel(DEPTH_SNOW_BACK, snowP.col, snowP.row)
                     SpriteSequence_Start SpriteLevel(DEPTH_SNOW_FRONT, snowP.col, snowP.row)
@@ -616,6 +621,20 @@ PrintConsole "Fall ended at: " + _
             SoundPlayer_PlayEffect Audio, SND_COOKIE
         End If
 
+        If Square_IsValid(coffeeP) Then
+            TakeCoffee Levels(CurrentLevel), coffeeP
+            SoundPlayer_PlayEffect Audio, SND_COOKIE
+        End If
+
+        If Square_IsValid(ropeP) Then
+            TakeCoffee Levels(CurrentLevel), ropeP
+            SoundPlayer_PlayEffect Audio, SND_POWERUP
+        End If
+
+        If Square_IsValid(bootsP) Then
+            TakeBoots Levels(CurrentLevel), bootsP
+            SoundPlayer_PlayEffect Audio, SND_POWERUP
+        End If
 
         ' ---------------------------------------
         ' 5. Pan-back initiation
@@ -878,8 +897,10 @@ PrintConsole "Fall ended at: " + _
 
         If CurrentTrajectory < 0 Then
             If DoduPast.InSnow And (Not Dodu.InSnow Or (DoduPast.IsWalking And Not Dodu.IsWalking)) Then
-                Initiate_Trajectory TRJ_PANTING, Dodu.ToLeft
-                Let Dodu.IsPanting = TRUE
+                If Not DoduPast.HasBoots Then
+                    Initiate_Trajectory TRJ_PANTING, Dodu.ToLeft
+                    Let Dodu.IsPanting = TRUE
+                End If
                 Let Dodu.IsWalking = FALSE
             End If
         End If
@@ -1154,7 +1175,8 @@ Sub GetDoduSprite (s() As SpriteSequence, DoduNow As Player, DoduPast As Player)
                 Let s(1).Flipped = DoduNow.ToLeft
                 SpriteSequence_Start s(1)
             Else
-                Let s(1) = SprDodHead(Abs(DoduNow.IsWalking), Abs(DoduNow.InSnow))
+                'Adding Hasboots sets the index to 0 if set to true
+                Let s(1) = SprDodHead(Abs(DoduNow.IsWalking), _Max(0, Abs(DoduNow.InSnow) + DoduNow.HasBoots))
                 Let s(1).Flipped = DoduNow.ToLeft
             End If
         End If

@@ -88,10 +88,16 @@ Declare Sub TakeCookie (m As LevelMap, p As Square)
 Declare Sub TakeCoffee (m As LevelMap, p As Square)
 
 '**
-'* Removes the coffee at square p from the map and raises the player's
-'* temperature by 7 (capped at 10).
+'* Removes the hook at square p from the map and changes the player's
+'* status accordingly.
 '**
 Declare Sub TakeRope (m As LevelMap, p As Square)
+
+'**
+'* Removes the boots at square p from the map and changes the player's
+'* status accordingly.
+'**
+Declare Sub TakeBoots (m As LevelMap, p As Square)
 
 '**
 '* Puts the animated sprite for the rope being deployed.

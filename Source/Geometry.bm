@@ -385,6 +385,28 @@ Sub CoffeeSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
     End If
 End Sub
 
+Sub RopeSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
+    FeetSquare side, lp, m, p
+    If p.col < 0 Or p.row < 0 Then
+        Exit Sub
+    End If
+    If m.Topo(p.col, p.row) <> TILE_HOOK_ITEM Then
+        Let p.col = -1
+        Let p.row = -1
+    End If
+End Sub
+
+Sub BootsSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
+    FeetSquare side, lp, m, p
+    If p.col < 0 Or p.row < 0 Then
+        Exit Sub
+    End If
+    If m.Topo(p.col, p.row) <> TILE_BOOTS Then
+        Let p.col = -1
+        Let p.row = -1
+    End If
+End Sub
+
 Sub ThrowSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
 	Dim sign As Integer
 	If side Then Let sign = -1 Else Let sign = 1

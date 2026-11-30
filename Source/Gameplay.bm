@@ -145,14 +145,20 @@ Sub TakeMittens (m As LevelMap, p As Square)
     End If
 End Sub
 
-Sub TakeBackpack (m As LevelMap, p As Square)
+Sub TakeRope (m As LevelMap, p As Square)
     Let m.Topo(p.col, p.row) = TILE_NOTHING
     ClearSpriteSquare p
     Let Dodu.HasBackpack = 2
 End Sub
 
+Sub TakeBoots (m As LevelMap, p As Square)
+    Let m.Topo(p.col, p.row) = TILE_NOTHING
+    ClearSpriteSquare p
+    Let Dodu.HasBoots = TRUE
+End Sub
+
 Function PlayerChanged (p_now As Player, p_past As Player)
-    Let PlayerChanged = Not (p_now.IsLooking = p_past.IsLooking And p_now.IsPanting = p_past.IsPanting And p_now.HasBlock = p_past.HasBlock And p_now.HasMittens = p_past.HasMittens And p_now.HasTuque = p_past.HasTuque And p_now.IsWalking = p_past.IsWalking And p_past.InSnow = p_now.InSnow And p_past.HasBackpack = p_now.HasBackpack And p_past.IsThrowing = p_now.IsThrowing And p_past.IsReclaiming = p_now.IsReclaiming)
+    Let PlayerChanged = Not (p_now.IsLooking = p_past.IsLooking And p_now.IsPanting = p_past.IsPanting And p_now.HasBlock = p_past.HasBlock And p_now.HasMittens = p_past.HasMittens And p_now.HasTuque = p_past.HasTuque And p_now.IsWalking = p_past.IsWalking And p_past.InSnow = p_now.InSnow And p_past.HasBackpack = p_now.HasBackpack And p_past.IsThrowing = p_now.IsThrowing And p_past.IsReclaiming = p_now.IsReclaiming And p_past.HasBoots = p_now.HasBoots)
 End Function
 
 Sub Player_Reset (p As Player)
