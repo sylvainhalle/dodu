@@ -6,6 +6,18 @@ $BG_FOLDER = "Source/images/ega/backgrounds/";
 // Parse sections
 // ------------------------------------------------------------
 
+$iterator = new RecursiveIteratorIterator(
+    new RecursiveDirectoryIterator("Source/levels", RecursiveDirectoryIterator::SKIP_DOTS)
+);
+
+$contents = "";
+foreach ($iterator as $file) {
+	if (substr($file, strlen($file) - 3, 3) !== ".bm")
+		continue;
+	$contents .= file_get_contents($file->getPathname())."\n\n";
+    //echo $file->getPathname() . PHP_EOL;
+}
+
 $sections = file_get_contents("Source/LevelMaps.bm");
 $level_bgs = array();
 $level_order = array();
@@ -19,15 +31,18 @@ $pwsymbols[] = "mittens";
 $pwsymbols[] = "tuque";
 $pwsymbols[] = "both";
 
-
+$level_songs = array();
+$current_song = -1;
 foreach (explode("\n", $sections) as $line)
 {
     $line = trim($line);
 
-    if (preg_match('/^Data "SECTION",/i', $line))
+    if (preg_match('/^Data "SECTION".*?,\s*(-?\d+)/i', $line, $matches))
     {
         $section_index = 0;
         $section_bgs = array(-1, -1);
+        $current_song = $matches[1];
+        echo "CURRENT SONG: $current_song";
     }
     elseif (preg_match('/^Data "BACKGROUNDS",\s*(-?\d+),\s*(-?\d+)/i', $line, $matches))
     {
@@ -44,6 +59,7 @@ foreach (explode("\n", $sections) as $line)
         {
         	$level_bgs[$id] = $section_bgs[$section_index % 2 - 1];
         }
+        $level_songs[$id] = $current_song;
         $level_order[] = $id;
         $section_index++;
     }
@@ -52,8 +68,7 @@ foreach (explode("\n", $sections) as $line)
 // ------------------------------------------------------------
 // Parse individual maps
 // ------------------------------------------------------------
-
-$contents = file_get_contents("Source/LevelMaps.bi");
+//$contents = file_get_contents("Source/LevelMaps.bi");
 $maps = array();
 $lvl = null;
 
@@ -68,6 +83,9 @@ foreach (explode("\n", $contents) as $line)
         if ($lvl !== null)
         {
             $lvl["bg"] = (int)$matches[1];
+            $lvl["fg"] = (int)$matches[2];
+            $lvl["cutscene"] = (int)$matches[3];
+            $lvl["songindex"] = (int)$matches[4];
         }
         continue;
     }
@@ -95,7 +113,10 @@ foreach (explode("\n", $contents) as $line)
         $lvl = array(
             "id" => $str,
             "bg" => -1,
-            "map" => array()
+            "map" => array(),
+            "fg" => -1,
+            "cutscene" => -1,
+            "songindex" => -1
         );
     }
     else
@@ -136,11 +157,10 @@ foreach (explode("\n", file_get_contents("Source/Passwords.bm")) as $line)
 }
 
 // ------------------------------------------------------------
-// Assemble levels and resolve inherited backgrounds
+// Assemble levels and resolve inherited backgrounds and songs
 // ------------------------------------------------------------
 
 $levels = array();
-print_r($level_bgs);
 
 foreach ($level_order as $id)
 {
@@ -160,6 +180,11 @@ foreach ($level_order as $id)
     {
         die("No background defined for level: $id\n");
     }
+    
+    if ($lvl["songindex"] < 0)
+    {
+        $lvl["songindex"] = $level_songs[$id];
+    }
 
     $levels[] = $lvl;
 }
@@ -174,17 +199,19 @@ $backgrounds = array(
     array("data" => imagecreatefrompng($BG_FOLDER . "Cards.png"), "offset" => array(0, 0), "size" => array(20, 20)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Cyan_1.png"), "offset" => array(0, 0), "size" => array(20, 20)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Cyan_2.png"), "offset" => array(0, 0), "size" => array(20, 20)),
-    array("data" => imagecreatefrompng($BG_FOLDER . "Snow_1.png"), "offset" => array(0, 0), "size" => array(20, 20)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "Snow_1_stacked.png"), "offset" => array(0, 0), "size" => array(20, 340)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Pizza_1.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Pizza_2.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Digits.png"), "offset" => array(0, 0), "size" => array(20, 20)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Snow_2b.png"), "offset" => array(0, 0), "size" => array(240, 64)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Editor.png"), "offset" => array(0, 0), "size" => array(20, 20)),
-    array("data" => imagecreatefrompng($BG_FOLDER . "Clouds_animated.png"), "offset" => array(0, 0), "size" => array(160, 256)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "Clouds1_animated.png"), "offset" => array(0, 0), "size" => array(160, 256)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Dusk.png"), "offset" => array(0, 0), "size" => array(80, 256)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Memphis_1.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Memphis_2.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "XMas1.png"), "offset" => array(0, 0), "size" => array(40, 40)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "XMas2.png"), "offset" => array(0, 0), "size" => array(40, 40)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "Clouds2_animated.png"), "offset" => array(0, 0), "size" => array(160, 256)),
 );
 
 // ------------------------------------------------------------
@@ -595,4 +622,21 @@ function findPosition($w, $h, $placed, $page_w, $page_h)
 
     return null;
 }
+
+$outfile = "";
+$outfile .= "LevelData:\n\n";
+for ($l = 0; $l < count($levels); $l++)
+{
+	$level = $levels[$l];
+	$outfile .= sprintf("Data \"%s\"\n", $level["id"]);
+	$outfile .= sprintf("Data %d, %d, %d, %d\n", $level["bg"], $level["fg"], $level["cutscene"], $level_songs[$level["id"]]);
+	$outfile .= "Data 2, 2, 0, 0\n";
+	foreach ($level["map"] as $mapline)
+	{
+		$outfile .= sprintf("Data \"%s\"\n", implode("", $mapline));
+	}
+	$outfile .= "Data \"x\"\n\n";
+}
+$outfile .= "Data \"X\"\n\n";
+file_put_contents("Source/LevelMaps.bi", $outfile);
 ?>

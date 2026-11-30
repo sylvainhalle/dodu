@@ -35,11 +35,13 @@
 '  8: digits 1
 '  9: night sky
 ' 10: editor
-' 11: clouds
+' 11: clouds 1
 ' 12: dusk
 ' 13: Memphis 1
 ' 14: Memphis 2
 ' 15: XMas 1
+' 16: XMas 2
+' 17: clouds 2
 
 ' Songs
 ' -----
@@ -90,7 +92,7 @@ Data "CUTSCENE", 3
 Data "BACKGROUNDS", 11, -1
 Data "LEVEL", "first_mitts"
 Data "LEVEL", "the_island"
-Data "BACKGROUNDS", 12, -1
+Data "BACKGROUNDS", 17, -1
 Data "LEVEL", "the_wall"
 Data "LEVEL", "go_for_it"
 
@@ -121,7 +123,7 @@ Data "LEVEL", "so_near_yet_so_far"
 
 Data "SECTION", "coffee", 11
 Data "CUTSCENE", 7
-Data "BACKGROUNDS", 15, -1
+Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "think_before_you_drop"
 Data "LEVEL", "one_way_path"
 Data "LEVEL", "gotta_let_go"
@@ -129,7 +131,7 @@ Data "LEVEL", "the_lock"
 
 Data "SECTION", "boots", 11
 Data "CUTSCENE", 8
-Data "BACKGROUNDS", 15, -1
+Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "snow_wall"
 Data "LEVEL", "there_is_a_way"
 

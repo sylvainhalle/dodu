@@ -1,0 +1,19 @@
+#! /bin/bash
+convert Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+Snow_1_small.png \
+-append Snow_1_stacked.png

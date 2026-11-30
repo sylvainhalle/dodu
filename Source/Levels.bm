@@ -222,6 +222,7 @@ Sub LoadLevel (mapid As String, l As LevelMap)
                 Let l.StartPoint.col = idx - 1
                 Let l.StartPoint.row = row
             Else
+            	PrintConsole Str$(idx-1) + "," + Str$(row)
                 Let l.Topo(idx - 1, row) = char
             End If
         Next
