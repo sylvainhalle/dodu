@@ -123,6 +123,16 @@ Data "SECTION", "coffee", 11
 Data "CUTSCENE", 7
 Data "BACKGROUNDS", 15, -1
 Data "LEVEL", "think_before_you_drop"
+Data "LEVEL", "one_way_path"
+Data "LEVEL", "gotta_let_go"
+Data "LEVEL", "the_lock"
+
+Data "SECTION", "boots", 11
+Data "CUTSCENE", 8
+Data "BACKGROUNDS", 15, -1
+Data "LEVEL", "snow_wall"
+Data "LEVEL", "there_is_a_way"
+
 
 
 Data "END"

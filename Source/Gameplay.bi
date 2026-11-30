@@ -43,7 +43,7 @@ Type Player
     ThermoFlash As Integer
     HasMittens As Integer
     HasTuque As Integer
-    HasRackets As Integer
+    HasBoots As Integer
     HasBackpack As Integer ' 0: none, 1: empty, 2: rope
     InSnow As Integer
     SlipTick As Ticker
@@ -86,6 +86,12 @@ Declare Sub TakeCookie (m As LevelMap, p As Square)
 '* temperature by 7 (capped at 10).
 '**
 Declare Sub TakeCoffee (m As LevelMap, p As Square)
+
+'**
+'* Removes the coffee at square p from the map and raises the player's
+'* temperature by 7 (capped at 10).
+'**
+Declare Sub TakeRope (m As LevelMap, p As Square)
 
 '**
 '* Puts the animated sprite for the rope being deployed.

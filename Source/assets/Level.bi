@@ -106,6 +106,9 @@ SpriteSequence_InitFile SprLevel(LVL_THERMO), ImgDir$ + "/level/Thermometer.png"
 ' Mark
 SpriteSequence_InitFile SprLevel(LVL_MARK), ImgDir$ + "/level/Mark.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
+' Boots
+SpriteSequence_InitFile SprLevel(LVL_BOOTS), ImgDir$ + "/level/Boots.png",4, 10, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
 ' Hook (item)
 Dim SprHookOffset As Point
 Point_Set SprHookOffset, 0, -3

@@ -65,4 +65,11 @@ SpriteSequence_InitFile SprMinimap(LVL_HOOK_ITEM), ImgDir$ + "/minimap/Hook_Item
 ' Rope
 SpriteSequence_InitFile SprMinimap(LVL_ROPE_H), ImgDir$ + "/minimap/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
+' Block with hook
+SpriteSequence_InitFile SprMinimap(LVL_BLOCK_HOOK_L), ImgDir$ + "/minimap/BlockHook_L.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprMinimap(LVL_BLOCK_HOOK_R), ImgDir$ + "/minimap/BlockHook_R.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Boots
+SpriteSequence_InitFile SprMinimap(LVL_BOOTS), ImgDir$ + "/minimap/Boots.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
 ' :mode=visualbasic:

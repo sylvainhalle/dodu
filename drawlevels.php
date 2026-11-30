@@ -205,7 +205,12 @@ $sprites = array(
     "M" => array("data" => imagecreatefrompng($LVL_FOLDER . "Snow_M.png"), "offset" => array(0, 0), "size" => array(11, 11)),
     "*" => array("data" => imagecreatefrompng($LVL_FOLDER . "Mark.png"), "offset" => array(0, 0), "size" => array(11, 11)),
     "f" => array("data" => imagecreatefrompng($LVL_FOLDER . "Coffee.png"), "offset" => array(1, 1), "size" => array(9, 9)),
-    "?" => array("data" => imagecreatefrompng($LVL_FOLDER . "Hook_Item.png"), "offset" => array(0, -3), "size" => array(11, 16))
+    "?" => array("data" => imagecreatefrompng($LVL_FOLDER . "Hook_Item.png"), "offset" => array(0, -3), "size" => array(11, 16)),
+    "<" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockBlue_hook_R.png"), "offset" => array(0, -5), "size" => array(11, 16)),
+    ">" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockBlue_hook_L.png"), "offset" => array(0, -5), "size" => array(11, 16)),
+    "%" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockBlue.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "$" => array("data" => imagecreatefrompng($LVL_FOLDER . "Rope_H.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "b" => array("data" => imagecreatefrompng($LVL_FOLDER . "Boots.png"), "offset" => array(0, 0), "size" => array(11, 11))
 );
 
 // Set sprite transparency

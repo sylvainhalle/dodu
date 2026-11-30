@@ -65,7 +65,7 @@ Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As I
       Case TILE_MARK
         SpriteSequence_Copy SpriteLevel(DEPTH_MARK, col, row), SprLevel(LVL_MARK)
       Case TILE_SNOW
-        PrepareSnow m, FALSE, col, row, Dodu.HasRackets
+        PrepareSnow m, FALSE, col, row, Dodu.HasBoots
       Case TILE_ROPE
         SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_ROPE_H)
       Case TILE_HOOK_ITEM
@@ -76,6 +76,12 @@ Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As I
       	ElseIf col < MAP_WIDTH - 1 _AndAlso m.Topo(col + 1, row) = TILE_NOTHING Then
       		SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_HOOK_L)
       	End If
+      Case TILE_BLOCK_HOOK_L
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_HOOK_L)
+      Case TILE_BLOCK_HOOK_R
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_HOOK_R)
+      Case TILE_BOOTS
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BOOTS)
   End Select
 End Sub
 
@@ -166,7 +172,11 @@ Sub DrawMinimap (v As Viewport, m As LevelMap)
         Case TILE_HOOK_ITEM
           Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_HOOK_ITEM), p, FALSE, 0
         Case TILE_BLOCK_HOOK
-          Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_BLOCK_B), p, FALSE, 0
+          Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_BLOCK_HOOK_L), p, FALSE, 0
+        Case TILE_BLOCK_HOOK_L
+          Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_BLOCK_HOOK_L), p, FALSE, 0
+        Case TILE_BLOCK_HOOK_R
+          Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_BLOCK_HOOK_R), p, FALSE, 0
       End Select
     Next
   Next

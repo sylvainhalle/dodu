@@ -43,6 +43,7 @@ Const LVL_HOOK_ITEM = 20
 Const LVL_BLOCK_HOOK_L = 21
 Const LVL_BLOCK_HOOK_R = 22
 Const LVL_ROPE_H = 23
+Const LVL_BOOTS = 24
 
 
 Dim Shared ColorHighlight As Long, ColorHighlight2 As Long, ColorSnow As Long
@@ -116,5 +117,6 @@ SpriteSequence_InitFile CutScenes(3), ImgDir$ + "/cutscenes/Cutscene_3" + SizeSu
 SpriteSequence_InitFile CutScenes(4), ImgDir$ + "/cutscenes/Cutscene_4" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitFile CutScenes(5), ImgDir$ + "/cutscenes/Cutscene_5" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitFile CutScenes(6), ImgDir$ + "/cutscenes/Cutscene_6" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitFile CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_7" + SizeSuffix,6, 25, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' :mode=visualbasic:

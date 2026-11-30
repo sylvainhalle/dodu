@@ -43,7 +43,7 @@ Const TOPBAR_HEIGHT = 16
 Const PALETTE_WIDTH = 26
 
 ' Window scaling factor
-Const SCALE% = 2
+Const SCALE% = 3
 
 ' Refresh rate
 Const FPS% = 25
@@ -128,7 +128,7 @@ SpriteSequence_InitFile GuiToolBar(3), "/home/sylvain/Workspaces/dodu/Source/ima
 Dim Shared GuiButtonIcon As SpriteSequence
 SpriteSequence_InitFile GuiButtonIcon, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
-Dim Shared PaletteButtons(16) As Integer
+Dim Shared PaletteButtons(18) As Integer
 Let PaletteButtons(0) = LVL_HAND
 Let PaletteButtons(1) = LVL_ERASER
 Let PaletteButtons(2) = LVL_MARK
@@ -141,12 +141,13 @@ Let PaletteButtons(8) = LVL_COFFEE
 Let PaletteButtons(9) = LVL_COOKIE
 Let PaletteButtons(10) = LVL_WATER
 Let PaletteButtons(11) = LVL_SNOW_C
-Let PaletteButtons(12) = LVL_ROPE_M
-Let PaletteButtons(12) = LVL_ROPE_M
-Let PaletteButtons(12) = LVL_ROPE_M
+Let PaletteButtons(12) = LVL_ROPE_H
 Let PaletteButtons(13) = LVL_HOOK_ITEM
+Let PaletteButtons(14) = LVL_BLOCK_HOOK_L
+Let PaletteButtons(15) = LVL_BLOCK_HOOK_R
+Let PaletteButtons(16) = LVL_BOOTS
 
-Dim Shared PaletteShortcuts(16) As String
+Dim Shared PaletteShortcuts(18) As String
 Let PaletteShortcuts(0) = "H"
 Let PaletteShortcuts(1) = " "
 Let PaletteShortcuts(2) = "^"
@@ -161,6 +162,9 @@ Let PaletteShortcuts(10) = "~"
 Let PaletteShortcuts(11) = "S"
 Let PaletteShortcuts(12) = "$"
 Let PaletteShortcuts(13) = "?"
+Let PaletteShortcuts(14) = "<"
+Let PaletteShortcuts(15) = ">"
+Let PaletteShortcuts(16) = "b"
 
 Dim Shared LvlSprites(MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
@@ -445,7 +449,7 @@ Sub HandleClickPalette (x As Single, y As Single)
         End If
     Next
     For i = 0 To 3
-        If InRect(x, y, 5, 100 + i * GUI_BUTTON_SIZE, 5 + GUI_BUTTON_SIZE, 100 + i * GUI_BUTTON_SIZE + GUI_BUTTON_SIZE) Then
+        If InRect(x, y, 5, 120 + i * GUI_BUTTON_SIZE, 5 + GUI_BUTTON_SIZE, 120 + i * GUI_BUTTON_SIZE + GUI_BUTTON_SIZE) Then
             Select Case i
                 Case 0
                     DoNew
@@ -556,6 +560,7 @@ Sub DoSave
         For col = topleft.col To botright.col
             Let lc = Levels(CurrentLevel).Topo(col, row)
             If lc = TILE_MARK Then Let lc = "*"
+            'If lc =  "<" Or lc = ">" Then Let lc = TILE_BLOCK_HOOK
             Let contents = contents + lc
         Next
         Let contents = contents + Chr$(34) + _STR_LF
@@ -905,7 +910,7 @@ Sub DrawPalette
     Viewport_Line PaletteBuffer, TRUE, PtOrigin, PaletteDims, COLOR_BG, TRUE, TRUE, 0
     Dim p As Point, i As Integer, x As Integer, y As Integer
     'Buttons
-    For i = 0 To 16
+    For i = 0 To 17
         Let x = 2 + (i Mod 2) * GuiIconButtonSize.x
         Let y = (i \ 2) * GuiIconButtonSize.y
         Point_Set p, x, y
@@ -913,7 +918,7 @@ Sub DrawPalette
         Point_Set p, x + 2, y + 2
         Viewport_PutSpriteSequence PaletteBuffer, TRUE, SprMinimap(PaletteButtons(i)), p, FALSE, 0
     Next
-    For i = 0 To 16
+    For i = 0 To 17
         If i = selection Then
             Let x = 2 + (i Mod 2) * GuiIconButtonSize.x
             Let y = (i \ 2) * GuiIconButtonSize.y
@@ -923,7 +928,7 @@ Sub DrawPalette
     Next
 
     For i = 0 To 3
-        Point_Set p, 5, 100 + i * 17
+        Point_Set p, 5, 120 + i * 17
         Viewport_PutSpriteSequence PaletteBuffer, TRUE, GuiToolBar(i), p, FALSE, 0
     Next
     'PointSet

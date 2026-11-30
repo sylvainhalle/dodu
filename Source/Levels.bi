@@ -39,6 +39,9 @@ Const TILE_ENDALL = "X"
 Const TILE_MARK = "^"
 Const TILE_HOOK_ITEM = "?"
 Const TILE_BLOCK_HOOK = "%"
+Const TILE_BLOCK_HOOK_L = "<"
+Const TILE_BLOCK_HOOK_R = ">"
+Const TILE_BOOTS = "b"
 
 Type Square
     col As Integer
