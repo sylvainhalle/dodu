@@ -146,6 +146,8 @@ For argc = 1 To _CommandCount
             Let Dodu.HasMittens = TRUE
         Case "--backpack"
             Let Dodu.HasBackpack = 2
+        Case "--boots"
+            Let Dodu.HasBoots = TRUE
         Case "--scanlines"
             Let toset = "scanlines"
         Case "--level"
@@ -247,7 +249,7 @@ Let Audio.PlayEffects = TRUE
 
 Dim Shared CurrentTrajectory As Integer
 Let CurrentTrajectory% = -1
-Dim Shared CurrentSprite(3) As SpriteSequence
+Dim Shared CurrentSprite(5) As SpriteSequence
 
 Dim Shared parallax As Point
 Point_Set parallax, 2, 2
@@ -889,6 +891,7 @@ PrintConsole "Fall ended at: " + _
         SpriteSequence_Tick CurrentSprite(1)
         SpriteSequence_Tick CurrentSprite(2)
         SpriteSequence_Tick CurrentSprite(3)
+        SpriteSequence_Tick CurrentSprite(4)
 
         If Dodu.IsWalking And CurrentSprite(2).Ticker.TickCnt = 0 And _
                 CurrentSprite(2).Ticker.Index Mod 2 = 0 Then
@@ -920,9 +923,10 @@ PrintConsole "Fall ended at: " + _
         HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
         HighlightBlock ImgBuffer, Levels(CurrentLevel), climbP, COLOR_PINK
 
+
         Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
         Viewport_Copy ImgBuffer, MainScreen, EYE_RIGHT
-        Viewport_Print MainScreen, Str$(CurrentTrajectory) + " " + Str$(IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel))) + " " + Str$(Square_IsValid(unclimbP)) + Interval_ToString(gfp), PtOrigin, 0
+        'Viewport_Print MainScreen, Str$(CurrentTrajectory) + " " + Str$(IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel))) + " " + Str$(Square_IsValid(unclimbP)) + Interval_ToString(gfp), PtOrigin, 0
         'Viewport_Print MainScreen, Square_ToString(feetP) + Square_ToString(pullP), PtOrigin, 0
         Viewport_Display MainScreen, EYE_NONE
         Viewport_Tick ImgBuffer
@@ -1094,6 +1098,8 @@ Sub MovePlayer (v As Viewport, p_to As Point)
     Let CurrentSprite(0).Flipped = Dodu.ToLeft
     Let CurrentSprite(1).Flipped = Dodu.ToLeft
     Let CurrentSprite(2).Flipped = Dodu.ToLeft
+    Let CurrentSprite(3).Flipped = Dodu.ToLeft
+    Let CurrentSprite(4).Flipped = Dodu.ToLeft
     Dim ScreenPos As Point
     Viewport_PointToScreen v, Dodu.LevPos, ScreenPos
     Let Dodu.LevPos.x = Dodu.LevPos.x + (p_to.x * WALKING_SPEED)
@@ -1172,6 +1178,15 @@ Sub GetDoduSprite (s() As SpriteSequence, DoduNow As Player, DoduPast As Player)
         Let s(3) = SprDodBackpack(Abs(DoduNow.IsWalking), lastindex)
         Let s(3).Flipped = DoduNow.ToLeft
         SpriteSequence_Start s(3)
+        'Feet
+        Dim idx As Integer
+        If Dodu.IsWalking Then Let idx = 1
+        If Dodu.IsPanting Then Let idx = 2
+        If Dodu.IsThrowing Then Let idx = 3
+        Let s(4) = SprDodFeet(idx, Abs(DoduNow.HasBlock), Abs(DoduNow.HasBoots))
+        Let s(4).Flipped = DoduNow.ToLeft
+        SpriteSequence_Start s(4)
+        'Copy state
         Let DoduPast = DoduNow
     End If
 End Sub

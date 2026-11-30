@@ -67,7 +67,7 @@ SpriteSequence_InitFile SprDodHead(1, 3), ImgDir$ + "/player/Head_panting.png", 
 ' 2nd coordinate: 0 = no block, 1 = has block
 ' 3rd coordinate: 0 = no mittens, 1 = with mittens
 ' 4th coordinate: 0 = not panting, 1 = panting, 2 = throwing
-Dim Shared SprDodBody(2, 2, 2, 2) As SpriteSequence, BodyOffsetNoBlock As Point, BodyOffsetBlock As Point, BodyOffsetThrow As Point, BodyOffsetThrowRev As Point
+Dim Shared SprDodBody(2, 2, 2, 3) As SpriteSequence, BodyOffsetNoBlock As Point, BodyOffsetBlock As Point, BodyOffsetThrow As Point, BodyOffsetThrowRev As Point
 Point_Set BodyOffsetNoBlock, 0, 13
 Point_Set BodyOffsetBlock, 0, 12
 Point_Set BodyOffsetThrow, 0, 9
@@ -102,6 +102,34 @@ SpriteSequence_InitFile SprDodBackpack(0, 2), ImgDir$ + "/player/Backpack_rope.p
 ' SpriteSequence_InitFile SprDodBackpack(1, 0), ImgDir$ + "/Nothing.png", 1,  1, TRUE, TRUE, BackpackOffset, BackpackOffsetRev, COLOR_TRANSPARENT
 SpriteSequence_InitFile SprDodBackpack(1, 1), ImgDir$ + "/player/Backpack_norope.png", 4,  2, TRUE, TRUE, BackpackOffset, BackpackOffsetRev, COLOR_TRANSPARENT
 SpriteSequence_InitFile SprDodBackpack(1, 2), ImgDir$ + "/player/Backpack_rope.png", 4,  2, TRUE, TRUE, BackpackOffset, BackpackOffsetRev, COLOR_TRANSPARENT
+
+' Feet
+' 1st coordinate: 0 = neutral, 1 = walking, 2 = panting, 3 = throwing
+' 2nd coordinate: 0 = no block, 1 = has block
+' 3rd coordinate: 0 = shoes, 1 = boots
+Dim Shared SprDodFeet(4, 2, 2) As SpriteSequence, FeetOffsetNoBlock As Point, FeetOffsetNoBlockRev As Point, FeetOffsetBlock As Point, FeetOffsetThrow As Point, FeetOffsetThrowRev As Point
+' Same x offset as body sprites, y offset shifted down by 14 px
+Point_Set FeetOffsetNoBlock, 0, 27
+Point_Set FeetOffsetNoBlockRev, -2, 27
+Point_Set FeetOffsetBlock, 0, 24
+Point_Set FeetOffsetThrow, 0, 23
+Point_Set FeetOffsetThrowRev, -11, 23
+SpriteSequence_InitFile SprDodFeet(0, 0, 0), ImgDir$ + "/player/Feet_Shoes.png", 4, 2, FALSE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(1, 0, 0), ImgDir$ + "/player/Feet_Shoes.png", 4, 2, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(2, 0, 0), ImgDir$ + "/player/Feet_Shoes_panting.png", 2, 10, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(3, 0, 0), ImgDir$ + "/player/Feet_Shoes_throw.png", 20, 1, TRUE, TRUE, FeetOffsetThrow, FeetOffsetThrowRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(0, 0, 1), ImgDir$ + "/player/Feet_Boots.png", 4, 2, FALSE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(1, 0, 1), ImgDir$ + "/player/Feet_Boots.png", 4, 2, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(2, 0, 1), ImgDir$ + "/player/Feet_Boots_panting.png", 2, 10, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(3, 0, 1), ImgDir$ + "/player/Feet_Boots_throw.png", 20, 1, TRUE, TRUE, FeetOffsetThrow, FeetOffsetThrowRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(0, 1, 0), ImgDir$ + "/player/Feet_Shoes.png", 4, 2, FALSE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(1, 1, 0), ImgDir$ + "/player/Feet_Shoes.png", 4, 2, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(2, 1, 0), ImgDir$ + "/player/Feet_Shoes_panting.png", 2, 10, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(3, 1, 0), ImgDir$ + "/player/Feet_Shoes_throw.png", 20, 1, TRUE, TRUE, FeetOffsetThrow, FeetOffsetThrowRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(0, 1, 1), ImgDir$ + "/player/Feet_Boots.png", 4, 2, FALSE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(1, 1, 1), ImgDir$ + "/player/Feet_Boots.png", 4, 2, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(2, 1, 1), ImgDir$ + "/player/Feet_Boots_panting.png", 2, 10, TRUE, TRUE, FeetOffsetNoBlock, FeetOffsetNoBlockRev, COLOR_TRANSPARENT
+SpriteSequence_InitFile SprDodFeet(3, 1, 1), ImgDir$ + "/player/Feet_Boots_throw.png", 20, 1, TRUE, TRUE, FeetOffsetThrow, FeetOffsetThrowRev, COLOR_TRANSPARENT
 
 ' Trajectories
 Const TRJ_CLIMBING% = 0

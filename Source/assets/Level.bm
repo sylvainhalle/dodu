@@ -231,6 +231,7 @@ Sub DrawPlayer (v As Viewport, seqs() As SpriteSequence)
   Viewport_PutSpriteSequence v, FALSE, seqs(1), Dodu.LevPos, seqs(1).Flipped, DEPTH_PLAYER
   Viewport_PutSpriteSequence v, FALSE, seqs(2), Dodu.LevPos, seqs(2).Flipped, DEPTH_PLAYER
   Viewport_PutSpriteSequence v, FALSE, seqs(3), Dodu.LevPos, seqs(3).Flipped, DEPTH_PLAYER
+  Viewport_PutSpriteSequence v, FALSE, seqs(4), Dodu.LevPos, seqs(4).Flipped, DEPTH_PLAYER
 End Sub
 
 
