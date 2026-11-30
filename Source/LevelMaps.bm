@@ -107,7 +107,7 @@ Data "LEVEL", "climb_again"
 
 Data "SECTION", "tuque", 9
 Data "CUTSCENE", 5
-Data "BACKGROUNDS", 3, 4
+Data "BACKGROUNDS", 8, -1
 Data "LEVEL", "the_tunnel"
 Data "LEVEL", "mittens_or_not"
 Data "LEVEL", "tower_1"
@@ -115,7 +115,7 @@ Data "LEVEL", "low_ceiling"
 
 Data "SECTION", "hook", 8
 Data "CUTSCENE", 6
-Data "BACKGROUNDS", 8, -1
+Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "make_a_bridge"
 Data "LEVEL", "climb_then_turn"
 Data "LEVEL", "small_reward"
@@ -123,7 +123,7 @@ Data "LEVEL", "so_near_yet_so_far"
 
 Data "SECTION", "coffee", 11
 Data "CUTSCENE", 7
-Data "BACKGROUNDS", 15, 16
+Data "BACKGROUNDS", 3, 4
 Data "LEVEL", "think_before_you_drop"
 Data "LEVEL", "one_way_path"
 Data "LEVEL", "gotta_let_go"
@@ -134,6 +134,8 @@ Data "CUTSCENE", 8
 Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "snow_wall"
 Data "LEVEL", "there_is_a_way"
+Data "LEVEL", "save_it_for_later"
+Data "LEVEL", "dont_lose_it"
 
 
 

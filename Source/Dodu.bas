@@ -627,7 +627,7 @@ PrintConsole "Fall ended at: " + _
         End If
 
         If Square_IsValid(ropeP) Then
-            TakeCoffee Levels(CurrentLevel), ropeP
+            TakeRope Levels(CurrentLevel), ropeP
             SoundPlayer_PlayEffect Audio, SND_POWERUP
         End If
 
@@ -942,12 +942,12 @@ PrintConsole "Fall ended at: " + _
 
         HighlightBlock ImgBuffer, Levels(CurrentLevel), takeP, HighlightColor&
         HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), climbP, COLOR_PINK
+        HighlightBlock ImgBuffer, Levels(CurrentLevel), throwP, COLOR_PINK
 
 
         Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
         Viewport_Copy ImgBuffer, MainScreen, EYE_RIGHT
-        'Viewport_Print MainScreen, Str$(CurrentTrajectory) + " " + Str$(IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel))) + " " + Str$(Square_IsValid(unclimbP)) + Interval_ToString(gfp), PtOrigin, 0
+        Viewport_Print MainScreen, Str$(Dodu.HasBackpack), PtOrigin, 0
         'Viewport_Print MainScreen, Square_ToString(feetP) + Square_ToString(pullP), PtOrigin, 0
         Viewport_Display MainScreen, EYE_NONE
         Viewport_Tick ImgBuffer

@@ -36,7 +36,7 @@ SpriteSequence_InitFile Backgrounds(12), ImgDir$ + "/backgrounds/Dusk.png", 1, 1
 SpriteSequence_InitFile Backgrounds(13), ImgDir$ + "/backgrounds/Memphis_1.png", 1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitFile Backgrounds(14), ImgDir$ + "/backgrounds/Memphis_2.png", 1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitFile Backgrounds(15), ImgDir$ + "/backgrounds/XMas1.png", 6, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile Backgrounds(16), ImgDir$ + "/backgrounds/XMas2.png", 6, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitFile Backgrounds(16), ImgDir$ + "/backgrounds/XMas2.png", 5, 20, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitFile Backgrounds(17), ImgDir$ + "/backgrounds/Clouds2_animated.png", 160, 8, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 Dim Shared Veil As SpriteSequence

@@ -312,7 +312,7 @@ Data "##########################"
 Data "x"
 
 Data "the_tunnel"
-Data 3, 0, -1, 9
+Data 8, 0, -1, 9
 Data 2, 2, 0, 0
 Data "@                      @"
 Data "@                      @"
@@ -328,7 +328,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "mittens_or_not"
-Data 4, 0, -1, 9
+Data 8, 0, -1, 9
 Data 2, 2, 0, 0
 Data "                                    @    "
 Data "                                    @    "
@@ -345,7 +345,7 @@ Data "~~~@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@~~~~"
 Data "x"
 
 Data "tower_1"
-Data 3, 0, -1, 9
+Data 8, 0, -1, 9
 Data 2, 2, 0, 0
 Data "          @@          "
 Data "         @##@         "
@@ -375,7 +375,7 @@ Data "     @#@#@#@#@#@@     "
 Data "x"
 
 Data "low_ceiling"
-Data 4, 0, -1, 9
+Data 8, 0, -1, 9
 Data 2, 2, 0, 0
 Data " @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ "
 Data "@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@"
@@ -391,7 +391,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@@@@@~@@@@@@"
 Data "x"
 
 Data "make_a_bridge"
-Data 8, 0, -1, 8
+Data 15, 0, -1, 8
 Data 2, 2, 0, 0
 Data "@                      @"
 Data "@                      @"
@@ -401,7 +401,7 @@ Data "@@@@@@~~@@@@@@@~~@@@@@@@"
 Data "x"
 
 Data "climb_then_turn"
-Data 8, 0, -1, 8
+Data 16, 0, -1, 8
 Data 2, 2, 0, 0
 Data "@                     "
 Data "@                    @"
@@ -415,7 +415,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "small_reward"
-Data 8, 0, -1, 8
+Data 15, 0, -1, 8
 Data 2, 2, 0, 0
 Data "@                      @"
 Data "@                      @"
@@ -428,7 +428,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "so_near_yet_so_far"
-Data 8, 0, -1, 8
+Data 16, 0, -1, 8
 Data 2, 2, 0, 0
 Data "                @@@@@@@@@@@@@@      @"
 Data "                                    @"
@@ -442,7 +442,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@@SSS@@@@@@@@@"
 Data "x"
 
 Data "think_before_you_drop"
-Data 15, 0, -1, 11
+Data 3, 0, -1, 11
 Data 2, 2, 0, 0
 Data "@@@@@@@@@                                    @"
 Data "@       @                                    @"
@@ -458,7 +458,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "one_way_path"
-Data 16, 0, -1, 11
+Data 4, 0, -1, 11
 Data 2, 2, 0, 0
 Data "                         #"
 Data "                         #"
@@ -470,7 +470,7 @@ Data "#######SSSSSSS~~#SSSSSSSS#"
 Data "x"
 
 Data "gotta_let_go"
-Data 15, 0, -1, 11
+Data 3, 0, -1, 11
 Data 2, 2, 0, 0
 Data "                                 @"
 Data "                                 @"
@@ -488,7 +488,7 @@ Data "      @@@@@     @@@@@@            "
 Data "x"
 
 Data "the_lock"
-Data 16, 0, -1, 11
+Data 4, 0, -1, 11
 Data 2, 2, 0, 0
 Data "@                            "
 Data "@                            "
@@ -552,6 +552,52 @@ Data "#                                    #"
 Data "@S t                                 @"
 Data "#SSSSSSS   f SSSSSSSSSSSSSSSSSSSSb ! #"
 Data "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
+Data "x"
+
+Data "save_it_for_later"
+Data 15, 0, -1, 11
+Data 2, 2, 0, 0
+Data "          #                  #       "
+Data "         #                  #        "
+Data "         #                  #        "
+Data "                                     "
+Data "       @@@                 @@@       "
+Data "       @ @                 @ @       "
+Data "       @ @                 @ @       "
+Data "       @ @                 @ @       "
+Data "       @ @                 @ @       "
+Data "       @ @                 @ @       "
+Data "             ##                      "
+Data "@           ####   @   #            S"
+Data "@     b    ##  ##  @#f ##  *   ?   SS"
+Data "@@@   @@  @@@  @@@@@@@@@@@@@@@@@@@@@@"
+Data "   @      @                        @ "
+Data "    @     @                       @  "
+Data "     @    @          c           @   "
+Data "      @   @SSSSSSSSSSSS    !    @    "
+Data "       @@@@@@@@@@@@@@@@@@@@@@@@@     "
+Data "x"
+
+Data "dont_lose_it"
+Data 16, 0, -1, 11
+Data 2, 2, 0, 0
+Data "#                               #"
+Data "#                               #"
+Data "#                               #"
+Data "#       @@@ !   @               #"
+Data "#          @@@@@                #"
+Data "#                               #"
+Data "#                *   #          #"
+Data "#         # ?   @@   @@         #"
+Data "#        ####  @@@   @@@        #"
+Data "#  @@   @@@@@@@@@@   @@@@   @@  #"
+Data "#  @ @                     @ @  #"
+Data "# @   @                   @   @ #"
+Data "#@     @             m   @     @#"
+Data "@       @@@@ @SSSSS@ @@@@       @"
+Data "            @ @SSS@ @            "
+Data "               @S@               "
+Data "                @                "
 Data "x"
 
 Data "X"
