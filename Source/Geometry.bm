@@ -407,55 +407,89 @@ Sub BootsSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
     End If
 End Sub
 
-Sub ThrowSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
-	Dim sign As Integer
-	If side Then Let sign = -1 Else Let sign = 1
-    FeetSquare side, lp, m, p
-    If p.col < 0 Or p.row < 0 Then
-        Exit Sub
+Sub GrappleSquare (side As Integer, lp As Point, backpack As Integer, pulling As Integer, m As LevelMap, p As Square)
+    Dim i As Interval
+    Dim row As Integer, col As Integer
+    Dim direction As Integer
+    Dim firstCol As Integer, lastCol As Integer
+    Dim k As Integer, origin As Integer
+
+    Square_Set p, -1, -1
+
+    If pulling And backpack <> 1 Then Exit Sub
+    If Not pulling And backpack <> 2 Then Exit Sub
+
+    If (lp.y + PLAYER_HEIGHT) Mod BLOCK_SIZE <> 0 Then Exit Sub
+    Let row = (lp.y + PLAYER_HEIGHT) \ BLOCK_SIZE
+    If row < 1 Or row >= m.Height Then Exit Sub
+
+    GroundFootprint side, lp, UNCLIMB_THRESHOLD, i
+
+    Let firstCol = Floor(i.iFrom / BLOCK_SIZE)
+    Let lastCol = Floor((i.iTo - 1) / BLOCK_SIZE)
+
+    ' Find the last solid supporting column
+    Let origin = -1
+    If side Then
+        Let direction = -1
+        For col = lastCol To firstCol Step -1
+            If IsBlockAt(col, row, m) Then Let origin = col
+        Next
+    Else
+        Let direction = 1
+        For col = firstCol To lastCol
+            If IsBlockAt(col, row, m) Then Let origin = col
+        Next
     End If
-	If Not IsEmptyAt(p.col, p.row, m) Then
-		Let p.col = -1
-		Let p.row = -1
-		PrintConsole "NOT EMPTY"
-	End If
-    Dim k As Integer
+
+    If origin = -1 Then Exit Sub
+
+    ' Traverse the gap
     For k = 1 To 4
-    	If p.col + (sign * k) >= 0 _AndAlso p.col + (sign * k) < m.Width _AndAlso IsIceBlockAt(p.col + (k * sign), p.row + 1, Levels(CurrentLevel)) _AndAlso IsEmptyAt(p.col + (k * sign), p.row, Levels(CurrentLevel)) _AndAlso IsEmptyAt(p.col + ((k - 1) * sign), p.row + 1, Levels(CurrentLevel)) Then
-    		Let p.col = p.col + (k * sign)
-    		Let p.row = p.row + 1
-    		Exit Sub
-    	End If
+        Let col = origin + k * direction
+        If col < 0 Or col >= m.Width Then Exit Sub
+
+        If pulling Then
+            If IsRopeAt(col, row, m) Then _Continue
+        Else
+            If IsEmptyAt(col, row, m) Then _Continue
+        End If
+
+        ' At least one intervening square is required
+        If k = 1 Then Exit Sub
+
+        If pulling Then
+			If m.Topo(origin, row) = TILE_BLOCK_HOOK Then
+				' Pulling from the hooked end
+				If Not IsBlockAt(col, row, m) Then Exit Sub
+				Let col = origin
+			Else
+				' Pulling from the opposite end
+				If m.Topo(col, row) <> TILE_BLOCK_HOOK Then Exit Sub
+			End If
+		Else
+			If Not IsIceBlockAt(col, row, m) Then Exit Sub
+		End If
+		
+		If IsEmptyAt(col, row - 1, m) Then
+			Square_Set p, col, row
+		End If
+		
+		Exit Sub
+
+        If IsEmptyAt(col, row - 1, m) Then
+            Square_Set p, col, row
+        End If
+
+        Exit Sub
     Next
-    ' Gap too wide
-    Let p.col = -1
-    Let p.row = -1
 End Sub
 
-Sub PullSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
-	Dim k As Integer, ft As Square, sign As Integer
-	FeetSquare side, lp, m, ft
-	Let ft.row = ft.row + 1
-	Square_Set p, -1, -1
-	If Not Square_IsValid(ft) Then Exit Sub
-	If m.Topo(ft.col, ft.row + 1) = TILE_ROPE Then Exit Sub
-	If side Then ' player facing left
-		If ft.col = 0 Then
-			Exit Sub
-		End If
-		Let sign = -1
-	Else ' player facing right
-		If ft.col = m.Width - 1 Then
-			Exit Sub
-		End If
-		Let sign = 1
-	End If
-	For k = 0 To 4
-		'PrintConsole Str$(ft.col + (k * sign))
-		If _Clamp(0, m.Width - 1, ft.col + (k * sign)) = ft.col + (k * sign) _AndAlso m.Topo(ft.col + (k * sign), ft.row) = TILE_BLOCK_HOOK Then
-			Square_Set p, ft.col + (k * sign), ft.row
-			Exit For
-		End If
-	Next
+Sub ThrowSquare (side As Integer, lp As Point, backpack As Integer, m As LevelMap, p As Square)
+    GrappleSquare side, lp, backpack, FALSE, m, p
+End Sub
+
+Sub PullSquare (side As Integer, lp As Point, backpack As Integer, m As LevelMap, p As Square)
+    GrappleSquare side, lp, backpack, TRUE, m, p
 End Sub
 ' :mode=visualbasic:folding=explicit:wrap=none:

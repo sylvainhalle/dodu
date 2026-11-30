@@ -102,7 +102,7 @@ Declare Sub TakeBoots (m As LevelMap, p As Square)
 '**
 '* Puts the animated sprite for the rope being deployed.
 '**
-Declare Sub ThrowRope (m As LevelMap, p As Square)
+Declare Sub ThrowRope (m As LevelMap, p As Square, flipped As Integer)
 
 '**
 '* Puts the sprites for the deployed rope in the given

@@ -22,9 +22,13 @@ Sub TakeBlock (m As LevelMap, p As Square)
     ClearSpriteSquare p
 End Sub
 
-Sub ThrowRope (m As LevelMap, p As Square, origin As Square, flipped As Integer)
-	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, p.col, p.row), SprThrownRope(Abs(p.col - origin.col) - 1)
-    'Let SpriteLevel(DEPTH_LEVEL, p.col, p.row) = SprThrownRope(Abs(p.col - origin.col) - 1)
+Sub ThrowRope (m As LevelMap, p As Square, flipped As Integer)
+	Dim length As Integer, sign As Integer
+	If flipped = TRUE Then Let sign = -1 Else Let sign = 1
+	For length = 1 To 4
+		If m.Topo(p.col + (length * sign), p.row) <> TILE_NOTHING Then Exit For
+	Next
+	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, p.col, p.row), SprThrownRope(length - 1)
     Let SpriteLevel(DEPTH_LEVEL, p.col, p.row).Flipped = flipped
     PrintConsole str$(flipped)
     PrintConsole Square_ToString(p)

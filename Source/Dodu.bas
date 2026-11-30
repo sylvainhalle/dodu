@@ -524,8 +524,8 @@ Sub DoLevel
         BootsSquare Dodu.ToLeft, lp, Levels(CurrentLevel), bootsP
         SnowSquare Dodu.ToLeft, lp, Levels(CurrentLevel), snowP
         FeetSquare Dodu.ToLeft, lp, Levels(CurrentLevel), feetP
-        ThrowSquare Dodu.ToLeft, lp, Levels(CurrentLevel), throwP
-        PullSquare Dodu.ToLeft, lp, Levels(CurrentLevel), pullP
+        ThrowSquare Dodu.ToLeft, lp, Dodu.HasBackpack, Levels(CurrentLevel), throwP
+        PullSquare Dodu.ToLeft, lp, Dodu.HasBackpack, Levels(CurrentLevel), pullP
         GroundFootprint Dodu.ToLeft, lp, 4, gfp
 
         If CurrentTrajectory% = TRJ_CLIMBING_SNOW Then
@@ -820,7 +820,8 @@ PrintConsole "Fall ended at: " + _
                 Let Dodu.IsPanting = FALSE
                 Let Dodu.HasBackpack = 1
                 Initiate_Trajectory TRJ_THROWING, Dodu.ToLeft
-                ThrowRope Levels(CurrentLevel), throwP, feetP, Dodu.ToLeft
+                ThrowRope Levels(CurrentLevel), throwP, Dodu.ToLeft
+                Square_Set hookSquare, throwP.col, throwP.row
                 SoundPlayer_PlayEffect Audio, SND_THROW_ROPE
             End If
 
@@ -929,8 +930,9 @@ PrintConsole "Fall ended at: " + _
         DrawLevel ImgBuffer, Levels(CurrentLevel), FALSE
         TickLevel Levels(CurrentLevel)
         If hookReleased Then
-            If SpriteSequence_IsFinished(SpriteLevel(DEPTH_LEVEL, throwP.col, throwP.row)) Then
-                DeployRope Levels(CurrentLevel), throwP
+            If SpriteSequence_IsFinished(SpriteLevel(DEPTH_LEVEL, hookSquare.col, hookSquare.row)) Then
+                DeployRope Levels(CurrentLevel), hookSquare
+                Square_Set hookSquare, -1, -1
                 Let hookReleased = FALSE
             End If
         End If
@@ -943,11 +945,13 @@ PrintConsole "Fall ended at: " + _
         HighlightBlock ImgBuffer, Levels(CurrentLevel), takeP, HighlightColor&
         HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
         HighlightBlock ImgBuffer, Levels(CurrentLevel), throwP, COLOR_PINK
+        HighlightBlock ImgBuffer, Levels(CurrentLevel), pullP, COLOR_GREEN
+        HighlightBlock ImgBuffer, Levels(CurrentLevel), feetP, COLOR_WHITE
 
 
         Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
         Viewport_Copy ImgBuffer, MainScreen, EYE_RIGHT
-        Viewport_Print MainScreen, Str$(Dodu.HasBackpack), PtOrigin, 0
+        Viewport_Print MainScreen, Square_ToString(throwP), PtOrigin, 0
         'Viewport_Print MainScreen, Square_ToString(feetP) + Square_ToString(pullP), PtOrigin, 0
         Viewport_Display MainScreen, EYE_NONE
         Viewport_Tick ImgBuffer
