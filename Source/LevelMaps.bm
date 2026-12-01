@@ -42,6 +42,7 @@
 ' 15: XMas 1
 ' 16: XMas 2
 ' 17: clouds 2
+' 18: igloo 1
 
 ' Songs
 ' -----
@@ -119,7 +120,7 @@ Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "make_a_bridge"
 Data "LEVEL", "climb_then_turn"
 Data "LEVEL", "small_reward"
-Data "LEVEL", "so_near_yet_so_far"
+Data "LEVEL", "leapfrog_2"
 
 Data "SECTION", "coffee", 11
 Data "CUTSCENE", 7
@@ -131,13 +132,19 @@ Data "LEVEL", "the_lock"
 
 Data "SECTION", "boots", 11
 Data "CUTSCENE", 8
-Data "BACKGROUNDS", 15, 16
+Data "BACKGROUNDS", 3, 4
 Data "LEVEL", "snow_wall"
 Data "LEVEL", "there_is_a_way"
 Data "LEVEL", "save_it_for_later"
 Data "LEVEL", "dont_lose_it"
 
-
+Data "SECTION", "icecream", 11
+Data "CUTSCENE", 9
+Data "BACKGROUNDS", 18, -1
+Data "LEVEL", "just_so_you_get_it"
+Data "LEVEL", "choices_choices"
+Data "LEVEL", "so_near_yet_so_far"
+Data "LEVEL", "tower_2"
 
 Data "END"
 

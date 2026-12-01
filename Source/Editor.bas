@@ -146,6 +146,7 @@ Let PaletteButtons(13) = LVL_HOOK_ITEM
 Let PaletteButtons(14) = LVL_BLOCK_HOOK_L
 Let PaletteButtons(15) = LVL_BLOCK_HOOK_R
 Let PaletteButtons(16) = LVL_BOOTS
+Let PaletteButtons(17) = LVL_ICE_CREAM
 
 Dim Shared PaletteShortcuts(18) As String
 Let PaletteShortcuts(0) = "H"
@@ -165,6 +166,7 @@ Let PaletteShortcuts(13) = "?"
 Let PaletteShortcuts(14) = "<"
 Let PaletteShortcuts(15) = ">"
 Let PaletteShortcuts(16) = "b"
+Let PaletteShortcuts(17) = "i"
 
 Dim Shared LvlSprites(MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
@@ -440,7 +442,7 @@ End Sub
 
 Sub HandleClickPalette (x As Single, y As Single)
     Dim i As Integer, x1 As Integer, y1 As Integer
-    For i = 0 To 16
+    For i = 0 To 17
         Let x1 = 2 + (i Mod 2) * GuiIconButtonSize.x
         Let y1 = (i \ 2) * GuiIconButtonSize.y
         If InRect(x, y, x1, y1, x1 + GuiIconButtonSize.x, y1 + GuiIconButtonSize.y) Then

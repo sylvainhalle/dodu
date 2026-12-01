@@ -18,7 +18,7 @@
 
 Const LAYER_THERMO% = 2
 
-Dim Shared SprLevel(24) As SpriteSequence
+Dim Shared SprLevel(32) As SpriteSequence
 Dim Shared CFG_NEIGHBORS As Integer
 Let CFG_NEIGHBORS = FALSE
 
@@ -108,6 +108,9 @@ SpriteSequence_InitFile SprLevel(LVL_MARK), ImgDir$ + "/level/Mark.png",1, 1, TR
 
 ' Boots
 SpriteSequence_InitFile SprLevel(LVL_BOOTS), ImgDir$ + "/level/Boots.png",4, 10, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Ice cream
+SpriteSequence_InitFile SprLevel(LVL_ICE_CREAM), ImgDir$ + "/level/IceCream.png",25, 2, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Hook (item)
 Dim SprHookOffset As Point

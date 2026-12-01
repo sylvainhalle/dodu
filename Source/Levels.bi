@@ -42,6 +42,7 @@ Const TILE_BLOCK_HOOK = "%"
 Const TILE_BLOCK_HOOK_L = "<"
 Const TILE_BLOCK_HOOK_R = ">"
 Const TILE_BOOTS = "b"
+Const TILE_ICE_CREAM = "i"
 
 Type Square
     col As Integer

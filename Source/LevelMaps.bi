@@ -427,18 +427,19 @@ Data "@  *  @@@@@ ! @@@@    #@"
 Data "@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
-Data "so_near_yet_so_far"
+Data "leapfrog_2"
 Data 16, 0, -1, 8
 Data 2, 2, 0, 0
-Data "                @@@@@@@@@@@@@@      @"
-Data "                                    @"
-Data " !                                  @"
-Data "@@@     c ##                        @"
-Data "@@@@    @@@@@   @@@    @@   @@      @"
-Data "@@@@@                 @@@  SSSS     @"
-Data "@@@@@               ##@@@ SSSSSS  m @"
-Data "@@@@@@  *     ?   ####@@@ SSSSSSSSSS@"
-Data "@@@@@@@@@@@@@@@@@@@@@@@@@SSS@@@@@@@@@"
+Data "  @                               @  "
+Data " @ @                             @ @ "
+Data "@                                   @"
+Data "@                                   @"
+Data "@                                 ! @"
+Data "@   @                            SSS@"
+Data "@ m @  # *              c       SSSS@"
+Data "@@@@@@@@@@~~@@@~~@@@~~~@@@~~~~@@@@@@@"
+Data "            @#@  @#@   @#@           "
+Data "             @    @     @            "
 Data "x"
 
 Data "think_before_you_drop"
@@ -507,7 +508,7 @@ Data "@@@@@@@@@@~~~@@@@@~~~~~~~@~~@"
 Data "x"
 
 Data "snow_wall"
-Data 15, 0, -1, 11
+Data 3, 0, -1, 11
 Data 2, 2, 0, 0
 Data "@                        "
 Data "@                        "
@@ -529,7 +530,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "there_is_a_way"
-Data 16, 0, -1, 11
+Data 4, 0, -1, 11
 Data 2, 2, 0, 0
 Data "                  SS                  "
 Data "                SS@@SS                "
@@ -555,7 +556,7 @@ Data "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "save_it_for_later"
-Data 15, 0, -1, 11
+Data 3, 0, -1, 11
 Data 2, 2, 0, 0
 Data "          #                  #       "
 Data "         #                  #        "
@@ -579,7 +580,7 @@ Data "       @@@@@@@@@@@@@@@@@@@@@@@@@     "
 Data "x"
 
 Data "dont_lose_it"
-Data 16, 0, -1, 11
+Data 4, 0, -1, 11
 Data 2, 2, 0, 0
 Data "#                               #"
 Data "#                               #"
@@ -598,6 +599,94 @@ Data "@       @@@@ @SSSSS@ @@@@       @"
 Data "            @ @SSS@ @            "
 Data "               @S@               "
 Data "                @                "
+Data "x"
+
+Data "just_so_you_get_it"
+Data 18, 0, -1, 11
+Data 2, 2, 0, 0
+Data "@                     @"
+Data "@                     @"
+Data "@                     @"
+Data "@      @   #          @"
+Data "@     #@  ### * i     @"
+Data "@    @@@@@@@@@@@@@    @"
+Data "@                    @@"
+Data "@                   @@@"
+Data "@          ! c     @@@@"
+Data "@~~~~~~~~~@@@@@@@@@@@@@"
+Data "x"
+
+Data "choices_choices"
+Data 18, 0, -1, 11
+Data 2, 2, 0, 0
+Data "               @               "
+Data "                               "
+Data "                               "
+Data "            @  *  @            "
+Data "            @@@@@@@            "
+Data "               @               "
+Data "               @               "
+Data "               @               "
+Data "               @               "
+Data "     @ m   i   @   i i t @     "
+Data "      @@@@@@@@@@@@@@@@@@@      "
+Data "       #################       "
+Data "         ####~~~~~####         "
+Data "           #########           "
+Data "             #####             "
+Data "               #               "
+Data "                               "
+Data "                               "
+Data " @                           @ "
+Data " @             !             @ "
+Data "@@~@@@@@@@@@@@@@@@@@@@@@@@@@~@@"
+Data "x"
+
+Data "so_near_yet_so_far"
+Data 18, 0, -1, 11
+Data 2, 2, 0, 0
+Data "                @@@@@@@@@@@@@@      @"
+Data "                                    @"
+Data " !                                  @"
+Data "@@@i    c ##                 i      @"
+Data "@@@@    @@@@@   @@@    @@   @@      @"
+Data "@@@@@                 @@@  SSSS     @"
+Data "@@@@@               ##@@@ SSSSSS  m @"
+Data "@@@@@@  *     ?   ####@@@ SSSSSSSSSS@"
+Data "@@@@@@@@@@@@@@@@@@@@@@@@@SSS@@@@@@@@@"
+Data "x"
+
+Data "tower_2"
+Data 18, 0, -1, 11
+Data 2, 2, 0, 0
+Data "             SS             "
+Data "            S@@S            "
+Data "           S@@@@S           "
+Data "          S@@  @@S          "
+Data "         S@@    @@S         "
+Data "        S@@      @@S        "
+Data "       S@          @S       "
+Data "      S@@         S@@S      "
+Data "     S@@@i    b !SS@@@S     "
+Data "    S@@@@@   @@@@@@@@@@S    "
+Data "   S@@@@@@@        @@@@@S   "
+Data "  S@@@SS@@@@       @SSSSSS  "
+Data " SSSSSSS@@@@@      @SSSSSSS "
+Data "@@@@@@@S@@@@@@@   @@S@@@@@@@"
+Data "       S@        @@@S       "
+Data "       S@       @@@@S       "
+Data "       S@      @@@@@S       "
+Data "       S@@   @@@@@@@S       "
+Data "       S@@@        @S       "
+Data "       S@@@@       @S       "
+Data "       S@@@@@      @S       "
+Data "       S@@@@@@@  ?@@S       "
+Data "       S@        @@@S       "
+Data "       S@S      @@@@S       "
+Data "       S@SS *  @@@@@S       "
+Data "       S@@@@@@@@@@@@S       "
+Data "       SSSSSSSSSSSSSS       "
+Data "       @@@@@@@@@@@@@@       "
 Data "x"
 
 Data "X"

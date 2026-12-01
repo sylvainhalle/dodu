@@ -16,7 +16,7 @@
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
 
-Dim Shared SprMinimap(24) As SpriteSequence
+Dim Shared SprMinimap(32) As SpriteSequence
 
 ' Player
 SpriteSequence_InitFile SprMinimap(LVL_PLAYER), ImgDir$ + "/minimap/Player.png", 1,  1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
@@ -71,5 +71,8 @@ SpriteSequence_InitFile SprMinimap(LVL_BLOCK_HOOK_R), ImgDir$ + "/minimap/BlockH
 
 ' Boots
 SpriteSequence_InitFile SprMinimap(LVL_BOOTS), ImgDir$ + "/minimap/Boots.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Ice cream
+SpriteSequence_InitFile SprMinimap(LVL_ICE_CREAM), ImgDir$ + "/minimap/IceCream.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' :mode=visualbasic:

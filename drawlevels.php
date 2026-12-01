@@ -212,6 +212,7 @@ $backgrounds = array(
     array("data" => imagecreatefrompng($BG_FOLDER . "XMas1.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "XMas2.png"), "offset" => array(0, 0), "size" => array(40, 40)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Clouds2_animated.png"), "offset" => array(0, 0), "size" => array(160, 256)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "Igloo1.png"), "offset" => array(0, 0), "size" => array(44, 44)),
 );
 
 // ------------------------------------------------------------
@@ -237,7 +238,8 @@ $sprites = array(
     ">" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockBlue_hook_L.png"), "offset" => array(0, -5), "size" => array(11, 16)),
     "%" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockBlue.png"), "offset" => array(0, 0), "size" => array(11, 11)),
     "$" => array("data" => imagecreatefrompng($LVL_FOLDER . "Rope_H.png"), "offset" => array(0, 0), "size" => array(11, 11)),
-    "b" => array("data" => imagecreatefrompng($LVL_FOLDER . "Boots.png"), "offset" => array(0, 0), "size" => array(11, 11))
+    "b" => array("data" => imagecreatefrompng($LVL_FOLDER . "Boots.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "i" => array("data" => imagecreatefrompng($LVL_FOLDER . "IceCream.png"), "offset" => array(0, 0), "size" => array(11, 11))
 );
 
 // Set sprite transparency

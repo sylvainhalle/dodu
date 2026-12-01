@@ -82,6 +82,8 @@ Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As I
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_HOOK_R)
       Case TILE_BOOTS
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BOOTS)
+      Case TILE_ICE_CREAM
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_ICE_CREAM)
   End Select
 End Sub
 
