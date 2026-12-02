@@ -144,6 +144,9 @@ Data "BACKGROUNDS", 18, -1
 Data "LEVEL", "just_so_you_get_it"
 Data "LEVEL", "choices_choices"
 Data "LEVEL", "so_near_yet_so_far"
+Data "LEVEL", "can_you_avoid_it"
+
+
 Data "LEVEL", "tower_2"
 
 Data "END"

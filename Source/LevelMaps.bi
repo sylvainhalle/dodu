@@ -656,6 +656,24 @@ Data "@@@@@@  *     ?   ####@@@ SSSSSSSSSS@"
 Data "@@@@@@@@@@@@@@@@@@@@@@@@@SSS@@@@@@@@@"
 Data "x"
 
+Data "can_you_avoid_it"
+Data 18, 0, -1, 11
+Data 2, 2, 0, 0
+Data "                                   #"
+Data "                                   #"
+Data "                                   #"
+Data "        #   *   #       i          #"
+Data "     @@@@  @@@  @@@@   @@@@       S#"
+Data "                      @          SS#"
+Data "                     @          SSS#"
+Data "#     f             @          SSSS#"
+Data "#  @@@@@@   @$$$>@@@@         SSSSS#"
+Data "#  @        @            !   SSSSSS#"
+Data "#  @       @@          SSSSSSSSSSSS#"
+Data "@@@@  b   @@@@@        @@@@@@@@@@@@@"
+Data "   @@@@@@@@@@@@@@@@@@@@@            "
+Data "x"
+
 Data "tower_2"
 Data 18, 0, -1, 11
 Data 2, 2, 0, 0
