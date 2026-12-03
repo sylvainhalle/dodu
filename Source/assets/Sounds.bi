@@ -34,6 +34,7 @@ Const SNG_LIF = 8
 Const SNG_DASCHELBEL = 9
 Const SNG_JARWERK = 10
 Const SNG_RUDOLPH = 11
+Const SNG_HUMPERJAMES = 12
 
 SoundPlayer_AddSong Audio, SNG_SONG1, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/dod_fixed.mid", "STREAM"), 0.4
 SoundPlayer_AddSong Audio, SNG_SONG2, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/yaya.mid", "STREAM"), 0.4
@@ -48,6 +49,9 @@ SoundPlayer_AddSong Audio, SNG_LIF, _SndOpen("/home/sylvain/Workspaces/dodu/Sour
 Let Audio.Loops(SNG_LIF) = FALSE
 SoundPlayer_AddSong Audio, SNG_DASCHELBEL, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/joepachelbel_q.mid", "STREAM"), 0.4
 SoundPlayer_AddSong Audio, SNG_RUDOLPH, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/rudolph.mid"), 0.5
+SoundPlayer_AddSong Audio, SNG_HUMPERJAMES, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/humperjames.mid"), 0.5
+SoundPlayer_AddSong Audio, SNG_BRUBECK, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/norw.mid"), 0.5
+SoundPlayer_AddSong Audio, SNG_JARWERK, _SndOpen("/home/sylvain/Workspaces/dodu/Source/music/calculator.mid"), 0.5
 
 Const SND_STEP% = 0
 Const SND_THERMO% = 1

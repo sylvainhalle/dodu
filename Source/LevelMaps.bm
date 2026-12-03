@@ -58,20 +58,20 @@
 '  9: Daschelbel
 ' 10: Jarwerk
 ' 11: Rudolph tango
+' 12: Humperjames
 
 Sections:
 
-
+' Blue 1/2, Dodu
 Data "SECTION", "onlyice", 0
 Data "BACKGROUNDS", 0, 1
 Data "CUTSCENE", 0
-'Data "LEVEL", "throwtest"
 Data "LEVEL", "just_walk"
 Data "LEVEL", "choose_side"
 Data "LEVEL", "choose_again"
 Data "LEVEL", "mini_maze"
 
-
+' Pizza 1/2, Pizza
 Data "SECTION", "snowblocks", 2
 Data "BACKGROUNDS", 6, 7
 Data "CUTSCENE", 1
@@ -80,6 +80,7 @@ Data "LEVEL", "take_two"
 Data "LEVEL", "go_up"
 Data "LEVEL", "take_three"
 
+' Memphis 1/2, Yaya
 Data "SECTION", "cookies", 1
 Data "BACKGROUNDS", 13, 14
 Data "CUTSCENE", 2
@@ -88,6 +89,7 @@ Data "LEVEL", "take_it"
 Data "LEVEL", "leapfrog"
 Data "LEVEL", "now_two"
 
+' Sunset 1/2, Brubeck
 Data "SECTION", "mittens", 7
 Data "CUTSCENE", 3
 Data "BACKGROUNDS", 11, -1
@@ -97,6 +99,7 @@ Data "BACKGROUNDS", 17, -1
 Data "LEVEL", "the_wall"
 Data "LEVEL", "go_for_it"
 
+' Snowfall/night, Pastoral
 Data "SECTION", "snow", 6
 Data "CUTSCENE", 4
 Data "BACKGROUNDS", 5, -1
@@ -106,7 +109,8 @@ Data "LEVEL", "left_or_right"
 Data "BACKGROUNDS", 9, -1
 Data "LEVEL", "climb_again"
 
-Data "SECTION", "tuque", 9
+' Digits, Jarwerk
+Data "SECTION", "tuque", 10
 Data "CUTSCENE", 5
 Data "BACKGROUNDS", 8, -1
 Data "LEVEL", "the_tunnel"
@@ -114,7 +118,8 @@ Data "LEVEL", "mittens_or_not"
 Data "LEVEL", "tower_1"
 Data "LEVEL", "low_ceiling"
 
-Data "SECTION", "hook", 8
+' Christmas, Rudolf tango
+Data "SECTION", "hook", 11
 Data "CUTSCENE", 6
 Data "BACKGROUNDS", 15, 16
 Data "LEVEL", "make_a_bridge"
@@ -122,7 +127,8 @@ Data "LEVEL", "climb_then_turn"
 Data "LEVEL", "small_reward"
 Data "LEVEL", "leapfrog_2"
 
-Data "SECTION", "coffee", 11
+' Cyan 1/2, Daschelbel
+Data "SECTION", "coffee", 9
 Data "CUTSCENE", 7
 Data "BACKGROUNDS", 3, 4
 Data "LEVEL", "think_before_you_drop"
@@ -130,7 +136,8 @@ Data "LEVEL", "one_way_path"
 Data "LEVEL", "gotta_let_go"
 Data "LEVEL", "the_lock"
 
-Data "SECTION", "boots", 11
+' Igloo, Humperjames
+Data "SECTION", "boots", 12
 Data "CUTSCENE", 8
 Data "BACKGROUNDS", 3, 4
 Data "LEVEL", "snow_wall"
@@ -138,7 +145,8 @@ Data "LEVEL", "there_is_a_way"
 Data "LEVEL", "save_it_for_later"
 Data "LEVEL", "dont_lose_it"
 
-Data "SECTION", "icecream", 11
+' ???, Ragtime
+Data "SECTION", "icecream", 12
 Data "CUTSCENE", 9
 Data "BACKGROUNDS", 18, -1
 Data "LEVEL", "just_so_you_get_it"
@@ -146,6 +154,7 @@ Data "LEVEL", "choices_choices"
 Data "LEVEL", "so_near_yet_so_far"
 Data "LEVEL", "can_you_avoid_it"
 
+' ???, Ragtime
 
 Data "LEVEL", "tower_2"
 
