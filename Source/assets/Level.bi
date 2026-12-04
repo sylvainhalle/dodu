@@ -112,6 +112,9 @@ SpriteSequence_InitFile SprLevel(LVL_BOOTS), ImgDir$ + "/level/Boots.png",4, 10,
 ' Ice cream
 SpriteSequence_InitFile SprLevel(LVL_ICE_CREAM), ImgDir$ + "/level/IceCream.png",25, 2, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
+' Fragile block
+SpriteSequence_InitFile SprLevel(LVL_BLOCK_FRAGILE), ImgDir$ + "/level/BlockFragile.png", 6, 5, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
 ' Hook (item)
 Dim SprHookOffset As Point
 Point_Set SprHookOffset, 0, -3

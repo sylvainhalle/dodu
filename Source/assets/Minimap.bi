@@ -75,4 +75,8 @@ SpriteSequence_InitFile SprMinimap(LVL_BOOTS), ImgDir$ + "/minimap/Boots.png",1,
 ' Ice cream
 SpriteSequence_InitFile SprMinimap(LVL_ICE_CREAM), ImgDir$ + "/minimap/IceCream.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
+' Fragile block
+SpriteSequence_InitFile SprMinimap(LVL_BLOCK_FRAGILE), ImgDir$ + "/minimap/BlockFragile.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+
 ' :mode=visualbasic:

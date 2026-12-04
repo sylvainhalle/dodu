@@ -45,7 +45,7 @@ Const LVL_BLOCK_HOOK_R = 22
 Const LVL_ROPE_H = 23
 Const LVL_BOOTS = 24
 Const LVL_ICE_CREAM = 25
-
+Const LVL_BLOCK_FRAGILE = 26
 
 Dim Shared ColorHighlight As Long, ColorHighlight2 As Long, ColorSnow As Long
 If ImgMode$ = IMG_MODE_EGA Then

@@ -128,7 +128,7 @@ SpriteSequence_InitFile GuiToolBar(3), "/home/sylvain/Workspaces/dodu/Source/ima
 Dim Shared GuiButtonIcon As SpriteSequence
 SpriteSequence_InitFile GuiButtonIcon, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
-Dim Shared PaletteButtons(18) As Integer
+Dim Shared PaletteButtons(20) As Integer
 Let PaletteButtons(0) = LVL_HAND
 Let PaletteButtons(1) = LVL_ERASER
 Let PaletteButtons(2) = LVL_MARK
@@ -147,8 +147,9 @@ Let PaletteButtons(14) = LVL_BLOCK_HOOK_L
 Let PaletteButtons(15) = LVL_BLOCK_HOOK_R
 Let PaletteButtons(16) = LVL_BOOTS
 Let PaletteButtons(17) = LVL_ICE_CREAM
+Let PaletteButtons(18) = LVL_BLOCK_FRAGILE
 
-Dim Shared PaletteShortcuts(18) As String
+Dim Shared PaletteShortcuts(20) As String
 Let PaletteShortcuts(0) = "H"
 Let PaletteShortcuts(1) = " "
 Let PaletteShortcuts(2) = "^"
@@ -167,6 +168,7 @@ Let PaletteShortcuts(14) = "<"
 Let PaletteShortcuts(15) = ">"
 Let PaletteShortcuts(16) = "b"
 Let PaletteShortcuts(17) = "i"
+Let PaletteShortcuts(18) = "="
 
 Dim Shared LvlSprites(MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
@@ -384,7 +386,7 @@ Sub MainLoop
 
         ' Are we switching to a new selection?
         Dim i As Integer
-        For i = 0 To 13
+        For i = 0 To 18
             If khit = Asc(PaletteShortcuts(i)) Or khit = Asc(LCase$(PaletteShortcuts(i))) Then
                 Dim s As Integer
                 Let selection = i
@@ -442,7 +444,7 @@ End Sub
 
 Sub HandleClickPalette (x As Single, y As Single)
     Dim i As Integer, x1 As Integer, y1 As Integer
-    For i = 0 To 17
+    For i = 0 To 18
         Let x1 = 2 + (i Mod 2) * GuiIconButtonSize.x
         Let y1 = (i \ 2) * GuiIconButtonSize.y
         If InRect(x, y, x1, y1, x1 + GuiIconButtonSize.x, y1 + GuiIconButtonSize.y) Then
@@ -912,7 +914,7 @@ Sub DrawPalette
     Viewport_Line PaletteBuffer, TRUE, PtOrigin, PaletteDims, COLOR_BG, TRUE, TRUE, 0
     Dim p As Point, i As Integer, x As Integer, y As Integer
     'Buttons
-    For i = 0 To 17
+    For i = 0 To 18
         Let x = 2 + (i Mod 2) * GuiIconButtonSize.x
         Let y = (i \ 2) * GuiIconButtonSize.y
         Point_Set p, x, y
@@ -920,7 +922,7 @@ Sub DrawPalette
         Point_Set p, x + 2, y + 2
         Viewport_PutSpriteSequence PaletteBuffer, TRUE, SprMinimap(PaletteButtons(i)), p, FALSE, 0
     Next
-    For i = 0 To 17
+    For i = 0 To 18
         If i = selection Then
             Let x = 2 + (i Mod 2) * GuiIconButtonSize.x
             Let y = (i \ 2) * GuiIconButtonSize.y

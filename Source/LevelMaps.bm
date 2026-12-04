@@ -43,6 +43,9 @@
 ' 16: XMas 2
 ' 17: clouds 2
 ' 18: igloo 1
+' 19: igloo 2
+' 20: Mondrian
+' 21: circles
 
 ' Songs
 ' -----
@@ -145,18 +148,21 @@ Data "LEVEL", "there_is_a_way"
 Data "LEVEL", "save_it_for_later"
 Data "LEVEL", "dont_lose_it"
 
-' ???, Ragtime
+' Igloo 1/2, Ragtime
 Data "SECTION", "icecream", 12
 Data "CUTSCENE", 9
 Data "BACKGROUNDS", 18, -1
 Data "LEVEL", "just_so_you_get_it"
 Data "LEVEL", "choices_choices"
+Data "BACKGROUNDS", 19, -1
 Data "LEVEL", "so_near_yet_so_far"
 Data "LEVEL", "can_you_avoid_it"
 
 ' ???, Ragtime
-
+Data "BACKGROUNDS", 20, 21
+Data "LEVEL", "take_three_again"
 Data "LEVEL", "tower_2"
+Data "LEVEL", "yes_you_can"
 
 Data "END"
 
