@@ -17,7 +17,7 @@
 '-----------------------------------------------------------------------------
 
 Dim Shared SfFont As BitmapFont, SmFont As BitmapFont
-BitmapFont_LoadFile SfFont, ImgDir$ + "/fonts/Font1.png"
-'BitmapFont_LoadFile SM_FONT, IMG_DIR$ + "/fonts/Font2.png"
+BitmapFont_LoadEmbedded SfFont, ImgDir$ + "/fonts/Font1.png"
+'BitmapFont_LoadEmbedded SM_FONT, IMG_DIR$ + "/fonts/Font2.png"
 
 ' :mode=visualbasic:

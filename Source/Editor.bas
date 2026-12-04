@@ -108,25 +108,25 @@ Dim Shared CurrentLevel As Integer ' The editor always works on level slot 0
 $ExeIcon:'/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Game_Icon.ico'
 
 Dim Shared GuiTopBar(3) As SpriteSequence
-SpriteSequence_InitFile GuiTopBar(0), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/TopBar_L.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiTopBar(1), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/TopBar_C.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiTopBar(2), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/TopBar_R.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiTopBar(0), "ega/gui/TopBar_L.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiTopBar(1), "ega/gui/TopBar_C.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiTopBar(2), "ega/gui/TopBar_R.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 Dim Shared GuiButton(3) As SpriteSequence
-SpriteSequence_InitFile GuiButton(0), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_L.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiButton(1), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_C.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiButton(2), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_R.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiButton(0), "ega/gui/Btn_L.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiButton(1), "ega/gui/Btn_C.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiButton(2), "ega/gui/Btn_R.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
 Dim Shared GuiTopBarDodu As SpriteSequence
-SpriteSequence_InitFile GuiTopBarDodu, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Dodu_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiTopBarDodu, "ega/gui/Dodu_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
 Dim Shared GuiToolBar(4) As SpriteSequence
-SpriteSequence_InitFile GuiToolBar(0), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_New.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiToolBar(1), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Load.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiToolBar(2), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Save.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
-SpriteSequence_InitFile GuiToolBar(3), "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Undo.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiToolBar(0), "ega/gui/Btn_New.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiToolBar(1), "ega/gui/Btn_Load.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiToolBar(2), "ega/gui/Btn_Save.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiToolBar(3), "ega/gui/Btn_Undo.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
 Dim Shared GuiButtonIcon As SpriteSequence
-SpriteSequence_InitFile GuiButtonIcon, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded GuiButtonIcon, "ega/gui/Btn_Icon.png", 1, 1, FALSE, FALSE, PtOrigin, PtOrigin, COLOR_TRANSPARENT
 
 Dim Shared PaletteButtons(20) As Integer
 Let PaletteButtons(0) = LVL_HAND
@@ -181,8 +181,8 @@ Let CFG_NEIGHBORS = FALSE
 'Other assets
 'Dim Shared ICN_MUSIC As SpriteSequence
 'Dim Shared ICN_BG As SpriteSequence
-'SpriteSequence_InitFile ICN_MUSIC, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Music.png", 1, 1, FALSE, FALSE, P_ORIGIN, P_ORIGIN, COLOR_TRANSPARENT
-'SpriteSequence_InitFile ICN_BG, "/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Image.png", 1, 1, FALSE, FALSE, P_ORIGIN, P_ORIGIN, COLOR_TRANSPARENT
+'SpriteSequence_InitEmbedded ICN_MUSIC, "ega/gui/Music.png", 1, 1, FALSE, FALSE, P_ORIGIN, P_ORIGIN, COLOR_TRANSPARENT
+'SpriteSequence_InitEmbedded ICN_BG, "ega/gui/Image.png", 1, 1, FALSE, FALSE, P_ORIGIN, P_ORIGIN, COLOR_TRANSPARENT
 
 
 ' --------------------------

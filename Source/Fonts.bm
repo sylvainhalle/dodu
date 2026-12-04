@@ -16,8 +16,8 @@
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
 
-Sub BitmapFont_LoadFile (b As BitmapFont, filename As String)
-    Let b.Content = _LoadImage(filename, 257)
+Sub BitmapFont_LoadEmbedded (b As BitmapFont, assetName As String)
+    Let b.Content = _LoadImage(EmbeddedImage$(assetName), 257, "memory")
     _ClearColor 0, b.Content
     Let b.Width = _Width(b.Content) \ 16
     Let b.Height = _Height(b.Content) \ 16

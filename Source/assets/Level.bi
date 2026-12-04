@@ -57,75 +57,75 @@ Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, has
 Declare Sub DrawThermometer (v As Viewport, layer As Integer)
 
 ' Blocks
-SpriteSequence_InitFile SprLevel(LVL_BLOCK_B), ImgDir$ + "/level/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_BLOCK_W), ImgDir$ + "/level/BlockWhite.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_WATER), ImgDir$ + "/level/Water.png",11, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_B), ImgDir$ + "/level/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_W), ImgDir$ + "/level/BlockWhite.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_WATER), ImgDir$ + "/level/Water.png",11, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 Dim Coffset As Point, Moffset As Point
 Point_Set Coffset, 0, -11
 
-SpriteSequence_InitFile SprLevel(LVL_SNOW_C), ImgDir$ + "/level/Snow_C.png",7, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_SNOW_L), ImgDir$ + "/level/Snow_L.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_SNOW_R), ImgDir$ + "/level/Snow_R.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_ROPE_M), ImgDir$ + "/level/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_ROPE_E), ImgDir$ + "/level/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_ROPE_H), ImgDir$ + "/level/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_C), ImgDir$ + "/level/Snow_C.png",7, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_L), ImgDir$ + "/level/Snow_L.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_R), ImgDir$ + "/level/Snow_R.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_M), ImgDir$ + "/level/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_E), ImgDir$ + "/level/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_H), ImgDir$ + "/level/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Goal post
 Dim PoleOffset As Point, PoleOffsetFlip As Point
 Point_Set PoleOffset, 1, -9
 Point_Set PoleOffsetFlip, -1, -9
-SpriteSequence_InitFile SprLevel(LVL_POLE), ImgDir$ + "/level/Pole.png",5, 3, TRUE, TRUE, PoleOffset, PoleOffsetFlip, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_POLE), ImgDir$ + "/level/Pole.png",5, 3, TRUE, TRUE, PoleOffset, PoleOffsetFlip, COLOR_TRANSPARENT
 
 ' Cookie
 Dim CookieOffset As Point
 Point_Set CookieOffset, 2, 2
-SpriteSequence_InitFile SprLevel(LVL_COOKIE), ImgDir$ + "/level/Cookie.png",8, 3, TRUE, TRUE, CookieOffset, CookieOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_COOKIE), ImgDir$ + "/level/Cookie.png",8, 3, TRUE, TRUE, CookieOffset, CookieOffset, COLOR_TRANSPARENT
 
 ' Coffee
 Dim Shared Coffee As SpriteSequence
 Dim CoffeeOffset As Point
 Point_Set CoffeeOffset, 1, 1
-SpriteSequence_InitFile SprLevel(LVL_COFFEE), ImgDir$ + "/level/Coffee.png",4, 3, TRUE, TRUE, CoffeeOffset, CoffeeOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_COFFEE), ImgDir$ + "/level/Coffee.png",4, 3, TRUE, TRUE, CoffeeOffset, CoffeeOffset, COLOR_TRANSPARENT
 
 ' Mittens
 Dim Shared SprMittens As SpriteSequence
 Dim SprMittensOffset As Point
 Point_Set SprMittensOffset, -2, 2
-SpriteSequence_InitFile SprLevel(LVL_MITTENS), ImgDir$ + "/level/Mittens.png",1, 1, TRUE, TRUE, SprMittensOffset, SprMittensOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_MITTENS), ImgDir$ + "/level/Mittens.png",1, 1, TRUE, TRUE, SprMittensOffset, SprMittensOffset, COLOR_TRANSPARENT
 
 ' Tuque
 Dim Shared SprTuque As SpriteSequence
 Dim SprTuqueOffset As Point
 Point_Set SprTuqueOffset, 1, -3
-SpriteSequence_InitFile SprLevel(LVL_TUQUE), ImgDir$ + "/level/Tuque.png",1, 1, TRUE, TRUE, SprTuqueOffset, SprTuqueOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_TUQUE), ImgDir$ + "/level/Tuque.png",1, 1, TRUE, TRUE, SprTuqueOffset, SprTuqueOffset, COLOR_TRANSPARENT
 
 ' Thermometer
-SpriteSequence_InitFile SprLevel(LVL_THERMO), ImgDir$ + "/level/Thermometer.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_THERMO), ImgDir$ + "/level/Thermometer.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Mark
-SpriteSequence_InitFile SprLevel(LVL_MARK), ImgDir$ + "/level/Mark.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_MARK), ImgDir$ + "/level/Mark.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Boots
-SpriteSequence_InitFile SprLevel(LVL_BOOTS), ImgDir$ + "/level/Boots.png",4, 10, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BOOTS), ImgDir$ + "/level/Boots.png",4, 10, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Ice cream
-SpriteSequence_InitFile SprLevel(LVL_ICE_CREAM), ImgDir$ + "/level/IceCream.png",25, 2, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_ICE_CREAM), ImgDir$ + "/level/IceCream.png",25, 2, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Fragile block
-SpriteSequence_InitFile SprLevel(LVL_BLOCK_FRAGILE), ImgDir$ + "/level/BlockFragile.png", 6, 5, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_FRAGILE), ImgDir$ + "/level/BlockFragile.png", 6, 5, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Hook (item)
 Dim SprHookOffset As Point
 Point_Set SprHookOffset, 0, -3
-SpriteSequence_InitFile SprLevel(LVL_HOOK_ITEM), ImgDir$ + "/level/Hook_Item.png",1, 1, TRUE, TRUE, SprHookOffset, SprHookOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_HOOK_ITEM), ImgDir$ + "/level/Hook_Item.png",1, 1, TRUE, TRUE, SprHookOffset, SprHookOffset, COLOR_TRANSPARENT
 
 ' Hook on ice block
 Dim SprBlockHookOffset As Point, SprBlockHookOffsetRev As Point
 Point_Set SprBlockHookOffset, 0, -5
 Point_Set SprBlockHookOffsetRev, 0, -5
-SpriteSequence_InitFile SprLevel(LVL_BLOCK_HOOK_L), ImgDir$ + "/level/BlockBlue_hook_L.png",1, 1, TRUE, TRUE, SprBlockHookOffset, SprBlockHookOffsetRev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprLevel(LVL_BLOCK_HOOK_R), ImgDir$ + "/level/BlockBlue_hook_R.png",1, 1, TRUE, TRUE, SprBlockHookOffset, SprBlockHookOffsetRev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_HOOK_L), ImgDir$ + "/level/BlockBlue_hook_L.png",1, 1, TRUE, TRUE, SprBlockHookOffset, SprBlockHookOffsetRev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_HOOK_R), ImgDir$ + "/level/BlockBlue_hook_R.png",1, 1, TRUE, TRUE, SprBlockHookOffset, SprBlockHookOffsetRev, COLOR_TRANSPARENT
 
 ' Ropes
 Dim Shared SprThrownRope(3) As SpriteSequence
@@ -138,9 +138,9 @@ Point_Set SprRopeOffset2, -38, -33
 Point_Set SprRopeOffset2Rev, -6, -33
 Point_Set SprRopeOffset3, -49, -33
 Point_Set SprRopeOffset3Rev, -6, -33
-SpriteSequence_InitFile SprThrownRope(0), ImgDir$ + "/level/Hook_Thrown_1.png",20, 1, TRUE, FALSE, SprRopeOffset1, SprRopeOffset1Rev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprThrownRope(1), ImgDir$ + "/level/Hook_Thrown_2.png",20, 1, TRUE, FALSE, SprRopeOffset2, SprRopeOffset2Rev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprThrownRope(2), ImgDir$ + "/level/Hook_Thrown_3.png",20, 1, TRUE, FALSE, SprRopeOffset3, SprRopeOffset3Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprThrownRope(0), ImgDir$ + "/level/Hook_Thrown_1.png",20, 1, TRUE, FALSE, SprRopeOffset1, SprRopeOffset1Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprThrownRope(1), ImgDir$ + "/level/Hook_Thrown_2.png",20, 1, TRUE, FALSE, SprRopeOffset2, SprRopeOffset2Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprThrownRope(2), ImgDir$ + "/level/Hook_Thrown_3.png",20, 1, TRUE, FALSE, SprRopeOffset3, SprRopeOffset3Rev, COLOR_TRANSPARENT
 
 ' Coordinate 1 = length of rope - 1
 ' Coordinate 2 = pulled from the hook or the other end
@@ -154,12 +154,12 @@ Point_Set SprPullOffset2, -6, -33
 Point_Set SprPullOffset2Rev, -38, -33
 Point_Set SprPullOffset3, -6, -33
 Point_Set SprPullOffset3Rev, -44, -33
-SpriteSequence_InitFile SprPulledRope(0, 0), ImgDir$ + "/level/NoHook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset1, SprPullOffset1Rev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprPulledRope(0, 1), ImgDir$ + "/level/Hook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset1Rev, SprPullOffset1, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprPulledRope(1, 0), ImgDir$ + "/level/NoHook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset2, SprPullOffset2Rev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprPulledRope(1, 1), ImgDir$ + "/level/Hook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset2Rev, SprPullOffset2, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprPulledRope(2, 0), ImgDir$ + "/level/NoHook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3, SprPullOffset3Rev, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprPulledRope(2, 1), ImgDir$ + "/level/Hook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3Rev, SprPullOffset3, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(0, 0), ImgDir$ + "/level/NoHook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset1, SprPullOffset1Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(0, 1), ImgDir$ + "/level/Hook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset1Rev, SprPullOffset1, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(1, 0), ImgDir$ + "/level/NoHook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset2, SprPullOffset2Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(1, 1), ImgDir$ + "/level/Hook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset2Rev, SprPullOffset2, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(2, 0), ImgDir$ + "/level/NoHook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3, SprPullOffset3Rev, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprPulledRope(2, 1), ImgDir$ + "/level/Hook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3Rev, SprPullOffset3, COLOR_TRANSPARENT
 
 ' Thermometer colors
 Dim Shared ThermoRed&, ThermoBlue&, HighlightColor&

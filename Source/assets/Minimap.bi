@@ -19,64 +19,64 @@
 Dim Shared SprMinimap(32) As SpriteSequence
 
 ' Player
-SpriteSequence_InitFile SprMinimap(LVL_PLAYER), ImgDir$ + "/minimap/Player.png", 1,  1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_PLAYER), ImgDir$ + "/minimap/Player.png", 1,  1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Blocks
-SpriteSequence_InitFile SprMinimap(LVL_BLOCK_B), ImgDir$ + "/minimap/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_BLOCK_W), ImgDir$ + "/minimap/BlockWhite.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_WATER), ImgDir$ + "/minimap/Water.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_ROPE_M), ImgDir$ + "/minimap/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_ROPE_E), ImgDir$ + "/minimap/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_ROPE_E), ImgDir$ + "/minimap/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BLOCK_B), ImgDir$ + "/minimap/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BLOCK_W), ImgDir$ + "/minimap/BlockWhite.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_WATER), ImgDir$ + "/minimap/Water.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ROPE_M), ImgDir$ + "/minimap/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ROPE_E), ImgDir$ + "/minimap/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ROPE_E), ImgDir$ + "/minimap/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Pole
 Dim MiniPoleOffset As Point, MiniPoleOffsetFlip As Point
 Point_Set MiniPoleOffset, 1, -2
 Point_Set MiniPoleOffsetFlip, 1, 2
-SpriteSequence_InitFile SprMinimap(LVL_POLE), ImgDir$ + "/minimap/Pole.png",1, 1, TRUE, TRUE, MiniPoleOffset, MiniPoleOffsetFlip, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_POLE), ImgDir$ + "/minimap/Pole.png",1, 1, TRUE, TRUE, MiniPoleOffset, MiniPoleOffsetFlip, COLOR_TRANSPARENT
 
 ' Cookie
-SpriteSequence_InitFile SprMinimap(LVL_COOKIE), ImgDir$ + "/minimap/Cookie.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_COOKIE), ImgDir$ + "/minimap/Cookie.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Coffee
-SpriteSequence_InitFile SprMinimap(LVL_COFFEE), ImgDir$ + "/minimap/Coffee.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_COFFEE), ImgDir$ + "/minimap/Coffee.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Mittens
-SpriteSequence_InitFile SprMinimap(LVL_MITTENS), ImgDir$ + "/minimap/Mitten.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_MITTENS), ImgDir$ + "/minimap/Mitten.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Tuque
-SpriteSequence_InitFile SprMinimap(LVL_TUQUE), ImgDir$ + "/minimap/Tuque.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_TUQUE), ImgDir$ + "/minimap/Tuque.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Snow
-SpriteSequence_InitFile SprMinimap(LVL_SNOW_C), ImgDir$ + "/minimap/Snow_C.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_SNOW_C), ImgDir$ + "/minimap/Snow_C.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Eraser
-SpriteSequence_InitFile SprMinimap(LVL_ERASER), ImgDir$ + "/minimap/Eraser.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ERASER), ImgDir$ + "/minimap/Eraser.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Hand
-SpriteSequence_InitFile SprMinimap(LVL_HAND), ImgDir$ + "/minimap/Hand.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_HAND), ImgDir$ + "/minimap/Hand.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Mark
-SpriteSequence_InitFile SprMinimap(LVL_MARK), ImgDir$ + "/minimap/Mark.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_MARK), ImgDir$ + "/minimap/Mark.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Hook
-SpriteSequence_InitFile SprMinimap(LVL_HOOK_ITEM), ImgDir$ + "/minimap/Hook_Item.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_HOOK_ITEM), ImgDir$ + "/minimap/Hook_Item.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Rope
-SpriteSequence_InitFile SprMinimap(LVL_ROPE_H), ImgDir$ + "/minimap/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ROPE_H), ImgDir$ + "/minimap/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Block with hook
-SpriteSequence_InitFile SprMinimap(LVL_BLOCK_HOOK_L), ImgDir$ + "/minimap/BlockHook_L.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile SprMinimap(LVL_BLOCK_HOOK_R), ImgDir$ + "/minimap/BlockHook_R.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BLOCK_HOOK_L), ImgDir$ + "/minimap/BlockHook_L.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BLOCK_HOOK_R), ImgDir$ + "/minimap/BlockHook_R.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Boots
-SpriteSequence_InitFile SprMinimap(LVL_BOOTS), ImgDir$ + "/minimap/Boots.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BOOTS), ImgDir$ + "/minimap/Boots.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Ice cream
-SpriteSequence_InitFile SprMinimap(LVL_ICE_CREAM), ImgDir$ + "/minimap/IceCream.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_ICE_CREAM), ImgDir$ + "/minimap/IceCream.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Fragile block
-SpriteSequence_InitFile SprMinimap(LVL_BLOCK_FRAGILE), ImgDir$ + "/minimap/BlockFragile.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprMinimap(LVL_BLOCK_FRAGILE), ImgDir$ + "/minimap/BlockFragile.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 
 ' :mode=visualbasic:

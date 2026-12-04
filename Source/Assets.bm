@@ -16,6 +16,7 @@
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
 
+'$Include:'assets/Images.bm'
 '$Include:'assets/Level.bm'
 '$Include:'assets/Counter.bm'
 '$Include:'assets/Sounds.bm'

@@ -23,14 +23,16 @@ Type BitmapFont
 End Type
 
 '**
-'* Loads a bitmap font from an image file. The image must contain a
-'* 16x16 grid of glyphs, ordered by ASCII code; color 0 is transparent.
+'* Loads a bitmap font from an image embedded in the executable, identified
+'* by its path relative to images/ (see EmbeddedImage$). The image must
+'* contain a 16x16 grid of glyphs, ordered by ASCII code; color 0 is
+'* transparent.
 '**
-Declare Sub BitmapFont_LoadFile (b As BitmapFont, filename As String)
+Declare Sub BitmapFont_LoadEmbedded (b As BitmapFont, assetName As String)
 
 '**
 '* Initializes a bitmap font from an already-loaded image handle h
-'* (same 16x16 glyph grid layout as BitmapFont_LoadFile).
+'* (same 16x16 glyph grid layout as BitmapFont_LoadEmbedded).
 '**
 Declare Sub BitmapFont_LoadHandle (b As BitmapFont, h As Long)
 

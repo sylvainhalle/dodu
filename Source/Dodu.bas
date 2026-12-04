@@ -232,7 +232,7 @@ End If
 
 ' Application icon
 $ExeIcon:'/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Game_Icon.ico'
-_Icon _LoadImage("/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Game_Icon.ico")
+_Icon _LoadImage(EmbeddedImage$("ega/gui/Game_Icon.ico"), 32, "memory")
 _Title "Dodu!"
 
 ' --------------------------

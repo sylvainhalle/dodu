@@ -159,10 +159,12 @@ End Type
 Declare Sub SpriteSequence_Init (s As SpriteSequence, content As Long, frames As Integer, spd As Integer, animate As Integer, isloop As Integer, offsetL As Point, offsetR As Point, clr As _Unsigned Long)
 
 '**
-'* Initializes a sprite sequence from an image file (see SpriteSequence_Init
-'* for the other parameters). Raises error 97 if the file cannot be loaded.
+'* Initializes a sprite sequence from an image embedded in the executable,
+'* identified by its path relative to images/ (see EmbeddedImage$; see
+'* SpriteSequence_Init for the other parameters). Raises error 97 if no such
+'* image is embedded or it cannot be decoded.
 '**
-Declare Sub SpriteSequence_InitFile (s As SpriteSequence, filename As String, frames As Integer, spd As Integer, animate As Integer, isloop As Integer, offsetL As Point, offsetR As Point, clr As _Unsigned Long)
+Declare Sub SpriteSequence_InitEmbedded (s As SpriteSequence, assetName As String, frames As Integer, spd As Integer, animate As Integer, isloop As Integer, offsetL As Point, offsetR As Point, clr As _Unsigned Long)
 
 '**
 '* Advances the sprite sequence by one tick.

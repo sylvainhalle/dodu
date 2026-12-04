@@ -19,6 +19,8 @@
 ' DependsOn: 'Sprites.bi'
 ' DependsOn: 'Sound.bi'
 
+'$Include:'assets/Images.bi'
+
 Const LVL_PLAYER = 0
 Const LVL_BLOCK_B = 1
 Const LVL_BLOCK_W = 2
@@ -71,7 +73,9 @@ ElseIf ImgMode$ = IMG_MODE_MCGA Then
 End If
 
 Dim Shared ImgDir As String, FntDir As String, SndDir As String
-Let ImgDir$ = "/home/sylvain/Workspaces/dodu/Source/images/" + ImgMode$
+' Images are embedded in the executable (see assets/Images.bm) and looked up
+' by their path relative to images/, so ImgDir$ is just the video mode folder
+Let ImgDir$ = ImgMode$
 Let FntDir$ = "/home/sylvain/Workspaces/dodu/Source/fonts"
 Let SndDir$ = "/home/sylvain/Workspaces/dodu/Source/music"
 
@@ -102,22 +106,22 @@ End If
 
 ' Splash screen
 Dim Shared SplashScreen As SpriteSequence
-SpriteSequence_InitFile SplashScreen, ImgDir$ + "/splash/Title" + SizeSuffix, 15, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SplashScreen, ImgDir$ + "/splash/Title" + SizeSuffix, 15, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 Dim Shared LifSplash As SpriteSequence
-SpriteSequence_InitFile LifSplash, ImgDir$ + "/splash/LIF" + SizeSuffix, 24, 1, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded LifSplash, ImgDir$ + "/splash/LIF" + SizeSuffix, 24, 1, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' ---------------------
 ' Cut scenes
 ' ---------------------
 Dim Shared CutScenes(10) As SpriteSequence
-SpriteSequence_InitFile CutScenes(0), ImgDir$ + "/cutscenes/Cutscene_0" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(1), ImgDir$ + "/cutscenes/Cutscene_1" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(2), ImgDir$ + "/cutscenes/Cutscene_2" + SizeSuffix,4, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(3), ImgDir$ + "/cutscenes/Cutscene_3" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(4), ImgDir$ + "/cutscenes/Cutscene_4" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(5), ImgDir$ + "/cutscenes/Cutscene_5" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(6), ImgDir$ + "/cutscenes/Cutscene_6" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitFile CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_7" + SizeSuffix,6, 25, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(0), ImgDir$ + "/cutscenes/Cutscene_0" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(1), ImgDir$ + "/cutscenes/Cutscene_1" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(2), ImgDir$ + "/cutscenes/Cutscene_2" + SizeSuffix,4, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(3), ImgDir$ + "/cutscenes/Cutscene_3" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(4), ImgDir$ + "/cutscenes/Cutscene_4" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(5), ImgDir$ + "/cutscenes/Cutscene_5" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(6), ImgDir$ + "/cutscenes/Cutscene_6" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_7" + SizeSuffix,6, 25, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' :mode=visualbasic:
