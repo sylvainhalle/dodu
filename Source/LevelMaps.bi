@@ -3,6 +3,7 @@ LevelData:
 Data "just_walk"
 Data 0, -1, -1, 0
 Data 2, 2, 0, 0
+Data 0
 Data "@               @"
 Data "@               @"
 Data "@ *             @"
@@ -15,6 +16,7 @@ Data "x"
 Data "choose_side"
 Data 1, 0, -1, 0
 Data 2, 2, 0, 0
+Data 0
 Data "@                 @"
 Data "@                 @"
 Data "@        *        @"
@@ -33,6 +35,7 @@ Data "x"
 Data "choose_again"
 Data 0, 0, -1, 0
 Data 2, 2, 0, 0
+Data 0
 Data "@@@               @@@"
 Data "@                   @"
 Data "@                   @"
@@ -52,6 +55,7 @@ Data "x"
 Data "mini_maze"
 Data 1, 0, -1, 0
 Data 2, 2, 0, 0
+Data 0
 Data "@                     @"
 Data "@                     @"
 Data "@         *           @"
@@ -73,6 +77,7 @@ Data "x"
 Data "take_one"
 Data 6, -1, -1, 2
 Data 2, 2, 0, 0
+Data 0
 Data "@@           @@"
 Data "@             @"
 Data "@@           @@"
@@ -86,6 +91,7 @@ Data "x"
 Data "take_two"
 Data 7, -1, -1, 2
 Data 2, 2, 0, 0
+Data 0
 Data "@                 @"
 Data "@                 @"
 Data "@                 @"
@@ -98,6 +104,7 @@ Data "x"
 Data "go_up"
 Data 6, 0, -1, 2
 Data 2, 2, 0, 0
+Data 0
 Data "@             @"
 Data "@             @"
 Data "@      !      @"
@@ -111,6 +118,7 @@ Data "x"
 Data "take_three"
 Data 7, -1, -1, 2
 Data 2, 2, 0, 0
+Data 0
 Data "@                    @"
 Data "@                    @"
 Data "@                    @"
@@ -122,6 +130,7 @@ Data "x"
 Data "little_help"
 Data 13, -1, -1, 1
 Data 2, 2, 0, 0
+Data 0
 Data "   @                            "
 Data "   @                     @      "
 Data "   @                   ! @      "
@@ -135,6 +144,7 @@ Data "x"
 Data "take_it"
 Data 14, -1, -1, 1
 Data 2, 2, 0, 0
+Data 0
 Data "@                                         "
 Data "@                                         "
 Data "@                                         "
@@ -149,6 +159,7 @@ Data "x"
 Data "leapfrog"
 Data 13, -1, -1, 1
 Data 2, 2, 0, 0
+Data 0
 Data "#                              @"
 Data "@                              #"
 Data "#                              @"
@@ -163,6 +174,7 @@ Data "x"
 Data "now_two"
 Data 14, 0, -1, 1
 Data 2, 2, 0, 0
+Data 0
 Data "@                               @"
 Data "@                               @"
 Data "@                 *             @"
@@ -181,6 +193,7 @@ Data "x"
 Data "first_mitts"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
+Data 0
 Data "@                             "
 Data "@                             "
 Data "@                             "
@@ -195,6 +208,7 @@ Data "x"
 Data "the_island"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
+Data 0
 Data "      @                                    "
 Data "     @@                                    "
 Data "    @@@                                   @"
@@ -205,6 +219,7 @@ Data "x"
 Data "the_wall"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
+Data 0
 Data "@                @"
 Data "@                @"
 Data "@                @"
@@ -223,6 +238,7 @@ Data "x"
 Data "go_for_it"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
+Data 0
 Data "@                                  @"
 Data "@                                  @"
 Data "@                                  @"
@@ -238,6 +254,7 @@ Data "x"
 Data "climb"
 Data 5, 0, -1, 6
 Data 2, 2, 0, 0
+Data 0
 Data "               @"
 Data "               @"
 Data "             ! @"
@@ -250,6 +267,7 @@ Data "x"
 Data "up_to_you"
 Data 5, 0, -1, 6
 Data 2, 2, 0, 0
+Data 0
 Data "@                             @"
 Data "@                             @"
 Data "@                             @"
@@ -266,6 +284,7 @@ Data "x"
 Data "left_or_right"
 Data 5, 0, -1, 6
 Data 2, 2, 0, 0
+Data 0
 Data "@           @"
 Data "@           @"
 Data "@  m  *  #  @"
@@ -301,6 +320,7 @@ Data "x"
 Data "climb_again"
 Data 9, 0, -1, 6
 Data 2, 2, 0, 0
+Data 0
 Data "#                        #"
 Data "#                        #"
 Data "#!                       #"
@@ -314,6 +334,7 @@ Data "x"
 Data "the_tunnel"
 Data 8, 0, -1, 10
 Data 2, 2, 0, 0
+Data 0
 Data "@                      @"
 Data "@                      @"
 Data "@                      @"
@@ -330,6 +351,7 @@ Data "x"
 Data "mittens_or_not"
 Data 8, 0, -1, 10
 Data 2, 2, 0, 0
+Data 0
 Data "                                    @    "
 Data "                                    @    "
 Data "                                    @    "
@@ -347,6 +369,7 @@ Data "x"
 Data "tower_1"
 Data 8, 0, -1, 10
 Data 2, 2, 0, 0
+Data 0
 Data "          @@          "
 Data "         @##@         "
 Data "        @#  #@        "
@@ -377,6 +400,7 @@ Data "x"
 Data "low_ceiling"
 Data 8, 0, -1, 10
 Data 2, 2, 0, 0
+Data 0
 Data " @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ "
 Data "@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@"
 Data "@@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@#@@"
@@ -393,6 +417,7 @@ Data "x"
 Data "make_a_bridge"
 Data 15, 0, -1, 11
 Data 2, 2, 0, 0
+Data 0
 Data "@                      @"
 Data "@                      @"
 Data "@            ?         @"
@@ -403,6 +428,7 @@ Data "x"
 Data "climb_then_turn"
 Data 16, 0, -1, 11
 Data 2, 2, 0, 0
+Data 0
 Data "@                     "
 Data "@                    @"
 Data "@           c      ? @"
@@ -417,6 +443,7 @@ Data "x"
 Data "small_reward"
 Data 15, 0, -1, 11
 Data 2, 2, 0, 0
+Data 0
 Data "@                      @"
 Data "@                      @"
 Data "@                      @"
@@ -430,6 +457,7 @@ Data "x"
 Data "leapfrog_2"
 Data 16, 0, -1, 11
 Data 2, 2, 0, 0
+Data 0
 Data "  @                               @  "
 Data " @ @                             @ @ "
 Data "@                                   @"
@@ -445,6 +473,7 @@ Data "x"
 Data "think_before_you_drop"
 Data 3, 0, -1, 9
 Data 2, 2, 0, 0
+Data 0
 Data "@@@@@@@@@                                    @"
 Data "@       @                                    @"
 Data "@       @       f     #    #    #          ? @"
@@ -461,6 +490,7 @@ Data "x"
 Data "one_way_path"
 Data 4, 0, -1, 9
 Data 2, 2, 0, 0
+Data 0
 Data "                         #"
 Data "                         #"
 Data "         *             ! #"
@@ -473,6 +503,7 @@ Data "x"
 Data "gotta_let_go"
 Data 3, 0, -1, 9
 Data 2, 2, 0, 0
+Data 0
 Data "                                 @"
 Data "                                 @"
 Data "                                 @"
@@ -491,6 +522,7 @@ Data "x"
 Data "the_lock"
 Data 4, 0, -1, 9
 Data 2, 2, 0, 0
+Data 0
 Data "@                            "
 Data "@                            "
 Data "@                            "
@@ -510,6 +542,7 @@ Data "x"
 Data "snow_wall"
 Data 3, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "@                        "
 Data "@                        "
 Data "@                        "
@@ -532,6 +565,7 @@ Data "x"
 Data "there_is_a_way"
 Data 4, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "                  SS                  "
 Data "                SS@@SS                "
 Data "              SS@@  @@SS              "
@@ -558,6 +592,7 @@ Data "x"
 Data "save_it_for_later"
 Data 3, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "          #                  #       "
 Data "         #                  #        "
 Data "         #                  #        "
@@ -582,6 +617,7 @@ Data "x"
 Data "dont_lose_it"
 Data 4, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "#                               #"
 Data "#                               #"
 Data "#                               #"
@@ -604,6 +640,7 @@ Data "x"
 Data "just_so_you_get_it"
 Data 18, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "@                     @"
 Data "@                     @"
 Data "@                     @"
@@ -619,6 +656,7 @@ Data "x"
 Data "choices_choices"
 Data 18, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "               @               "
 Data "                               "
 Data "                               "
@@ -645,6 +683,7 @@ Data "x"
 Data "so_near_yet_so_far"
 Data 19, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "                @@@@@@@@@@@@@@      @"
 Data "                                    @"
 Data " !                                  @"
@@ -659,6 +698,7 @@ Data "x"
 Data "can_you_avoid_it"
 Data 19, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "                                   #"
 Data "                                   #"
 Data "                                   #"
@@ -675,8 +715,9 @@ Data "   @@@@@@@@@@@@@@@@@@@@@            "
 Data "x"
 
 Data "take_three_again"
-Data 20, -1, -1, 12
+Data 22, -1, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "@                    @"
 Data "@                    @"
 Data "@                    @"
@@ -686,8 +727,9 @@ Data "@@@@@@##########@@@@@@"
 Data "x"
 
 Data "tower_2"
-Data 21, 0, -1, 12
+Data 22, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "             SS             "
 Data "            S@@S            "
 Data "           S@@@@S           "
@@ -719,8 +761,9 @@ Data "       @@@@@@@@@@@@@@       "
 Data "x"
 
 Data "yes_you_can"
-Data 20, 0, -1, 12
+Data 22, 0, -1, 12
 Data 2, 2, 0, 0
+Data 0
 Data "     @@@@@                "
 Data "    @SSSSS@               "
 Data "    @SSSSS@               "

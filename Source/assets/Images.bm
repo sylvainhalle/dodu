@@ -138,6 +138,8 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Pizza_1.png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Pizza_2.png','egaBackgroundsPizza2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Snow_1_stacked.png','egaBackgroundsSnow1StackedPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Snow_2b.png','egaBackgroundsSnow2bPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Spring.png','egaBackgroundsSpringPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Sun.png','egaBackgroundsSunPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/Veil.png','egaBackgroundsVeilPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/XMas1.png','egaBackgroundsXMas1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/backgrounds/XMas2.png','egaBackgroundsXMas2Png'
@@ -185,6 +187,12 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_6.png
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_6_160.png','egaCutscenesCutscene6160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_7.png','egaCutscenesCutscene7Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_7_160.png','egaCutscenesCutscene7160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_8.png','egaCutscenesCutscene8Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_8_160.png','egaCutscenesCutscene8160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_9.png','egaCutscenesCutscene9Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_9_160.png','egaCutscenesCutscene9160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_10.png','egaCutscenesCutscene10Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/cutscenes/Cutscene_10_160.png','egaCutscenesCutscene10160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/fonts/Font1.png','egaFontsFont1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_C.png','egaGuiBtnCPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/gui/Btn_Icon.png','egaGuiBtnIconPng'
@@ -707,6 +715,10 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("egaBackgroundsPizza2Png")
         Case "ega/backgrounds/Snow_1_stacked.png"
             Let EmbeddedImage$ = _Embedded$("egaBackgroundsSnow1StackedPng")
+        Case "ega/backgrounds/Spring.png"
+            Let EmbeddedImage$ = _Embedded$("egaBackgroundsSpringPng")
+        Case "ega/backgrounds/Sun.png"
+            Let EmbeddedImage$ = _Embedded$("egaBackgroundsSunPng")
         Case "ega/backgrounds/Snow_2b.png"
             Let EmbeddedImage$ = _Embedded$("egaBackgroundsSnow2bPng")
         Case "ega/backgrounds/Veil.png"
@@ -803,6 +815,18 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene7Png")
         Case "ega/cutscenes/Cutscene_7_160.png"
             Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene7160Png")
+        Case "ega/cutscenes/Cutscene_8.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene8Png")
+        Case "ega/cutscenes/Cutscene_8_160.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene8160Png")
+        Case "ega/cutscenes/Cutscene_9.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene9Png")
+        Case "ega/cutscenes/Cutscene_9_160.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene9160Png")
+        Case "ega/cutscenes/Cutscene_10.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene10Png")
+        Case "ega/cutscenes/Cutscene_10_160.png"
+            Let EmbeddedImage$ = _Embedded$("egaCutscenesCutscene10160Png")
         Case "ega/fonts/Font1.png"
             Let EmbeddedImage$ = _Embedded$("egaFontsFont1Png")
         Case "ega/gui/Btn_C.png"

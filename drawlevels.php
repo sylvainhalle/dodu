@@ -41,12 +41,17 @@ foreach (explode("\n", $sections) as $line)
     {
         $section_index = 0;
         $section_bgs = array(-1, -1);
+        $section_sun = 0;
         $current_song = $matches[1];
         echo "CURRENT SONG: $current_song";
     }
     elseif (preg_match('/^Data "BACKGROUNDS",\s*(-?\d+),\s*(-?\d+)/i', $line, $matches))
     {
         $section_bgs = array((int)$matches[1], (int)$matches[2]);
+    }
+    elseif (preg_match('/^Data "SUN",\s*(-?\d+)/i', $line, $matches))
+    {
+        $section_sun = (int) $matches[1];
     }
     elseif (preg_match('/^Data "LEVEL",\s*"([^"]+)"/i', $line, $matches))
     {
@@ -59,6 +64,7 @@ foreach (explode("\n", $sections) as $line)
         {
         	$level_bgs[$id] = $section_bgs[$section_index % 2 - 1];
         }
+        $level_sun[$id] = $section_sun;
         $level_songs[$id] = $current_song;
         $level_order[] = $id;
         $section_index++;
@@ -116,7 +122,8 @@ foreach (explode("\n", $contents) as $line)
             "map" => array(),
             "fg" => -1,
             "cutscene" => -1,
-            "songindex" => -1
+            "songindex" => -1,
+            "withsun" => 0
         );
     }
     else
@@ -216,6 +223,7 @@ $backgrounds = array(
     array("data" => imagecreatefrompng($BG_FOLDER . "Igloo2.png"), "offset" => array(0, 0), "size" => array(44, 44)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Mondrian1.png"), "offset" => array(0, 0), "size" => array(80, 80)),
     array("data" => imagecreatefrompng($BG_FOLDER . "Circles.png"), "offset" => array(0, 0), "size" => array(40, 40)),
+    array("data" => imagecreatefrompng($BG_FOLDER . "Spring.png"), "offset" => array(0, 0), "size" => array(160, 128)),
 );
 
 // ------------------------------------------------------------
@@ -243,7 +251,10 @@ $sprites = array(
     "$" => array("data" => imagecreatefrompng($LVL_FOLDER . "Rope_H.png"), "offset" => array(0, 0), "size" => array(11, 11)),
     "b" => array("data" => imagecreatefrompng($LVL_FOLDER . "Boots.png"), "offset" => array(0, 0), "size" => array(11, 11)),
     "i" => array("data" => imagecreatefrompng($LVL_FOLDER . "IceCream.png"), "offset" => array(0, 0), "size" => array(11, 11)),
-    "=" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockFragile.png"), "offset" => array(0, 0), "size" => array(11, 11))
+    "=" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockFragile.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "1" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockFragile.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "2" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockFragile.png"), "offset" => array(0, 0), "size" => array(11, 11)),
+    "3" => array("data" => imagecreatefrompng($LVL_FOLDER . "BlockFragile.png"), "offset" => array(0, 0), "size" => array(11, 11)),
 );
 
 // Set sprite transparency
@@ -637,6 +648,7 @@ for ($l = 0; $l < count($levels); $l++)
 	$outfile .= sprintf("Data \"%s\"\n", $level["id"]);
 	$outfile .= sprintf("Data %d, %d, %d, %d\n", $level["bg"], $level["fg"], $level["cutscene"], $level_songs[$level["id"]]);
 	$outfile .= "Data 2, 2, 0, 0\n";
+	$outfile .= sprintf("Data %d\n", $level["withsun"]);
 	foreach ($level["map"] as $mapline)
 	{
 		$outfile .= sprintf("Data \"%s\"\n", implode("", $mapline));

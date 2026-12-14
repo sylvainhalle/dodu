@@ -44,6 +44,9 @@ Const TILE_BLOCK_HOOK_R = ">"
 Const TILE_BOOTS = "b"
 Const TILE_ICE_CREAM = "i"
 Const TILE_BLOCK_FRAGILE = "="
+Const TILE_BLOCK_MELTING3 = "3"
+Const TILE_BLOCK_MELTING2 = "2"
+Const TILE_BLOCK_MELTING1 = "1"
 
 Type Square
     col As Integer
@@ -94,6 +97,7 @@ Type LevelMap
     BackgroundOffset As Point
     PanX As Integer
     PanY As Integer
+    WithSun As Integer
 End Type
 
 Const SLOPE_NONE% = 0
@@ -213,6 +217,7 @@ Type GameSection
     FirstLevel As Integer
     LastLevel As Integer
     Backgrounds(2) As Integer
+    WithSun As Integer
 End Type
 
 Declare Function FindMap% (levelId As String)

@@ -206,6 +206,7 @@ Sub LoadLevel (mapid As String, l As LevelMap)
     Read bgp_y
     Read bgo_x
     Read bgo_y
+    Read l.WithSun
     Point_Set l.BackgroundParallax, bgp_x, bgp_y
     Point_Set l.BackgroundOffset, bgo_x, bgo_y
     Let l.Background = bg
@@ -311,6 +312,10 @@ Sub LoadSections
                 Let GameSections(s).Backgrounds(0) = -1
                 Let GameSections(s).Backgrounds(1) = -1
                 Let pendingCutscene = -1
+                Let GameSections(s).WithSun = FALSE
+                
+            Case "SUN"
+            	Read GameSections(s).WithSun
 
             Case "CUTSCENE"
                 Read pendingCutscene

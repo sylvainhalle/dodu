@@ -161,6 +161,7 @@ Data "LEVEL", "can_you_avoid_it"
 
 ' ???, Ragtime
 Data "SECTION", "sun", 12
+Data "SUN", -1
 Data "CUTSCENE", 10
 Data "BACKGROUNDS", 22, -1
 Data "LEVEL", "take_three_again"
