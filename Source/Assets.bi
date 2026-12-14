@@ -123,5 +123,8 @@ SpriteSequence_InitEmbedded CutScenes(4), ImgDir$ + "/cutscenes/Cutscene_4" + Si
 SpriteSequence_InitEmbedded CutScenes(5), ImgDir$ + "/cutscenes/Cutscene_5" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded CutScenes(6), ImgDir$ + "/cutscenes/Cutscene_6" + SizeSuffix,1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_7" + SizeSuffix,6, 25, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_8" + SizeSuffix,8, 4, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_9" + SizeSuffix,4, 4, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_10" + SizeSuffix,5, 35, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' :mode=visualbasic:

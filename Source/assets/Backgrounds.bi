@@ -42,9 +42,13 @@ SpriteSequence_InitEmbedded Backgrounds(18), ImgDir$ + "/backgrounds/Igloo1.png"
 SpriteSequence_InitEmbedded Backgrounds(19), ImgDir$ + "/backgrounds/Igloo2.png", 22, 10, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded Backgrounds(20), ImgDir$ + "/backgrounds/Mondrian1.png", 1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded Backgrounds(21), ImgDir$ + "/backgrounds/Circles.png", 1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded Backgrounds(22), ImgDir$ + "/backgrounds/Spring.png", 104, 5, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 Dim Shared Veil As SpriteSequence
 SpriteSequence_InitEmbedded Veil, ImgDir$ + "/backgrounds/Veil.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+Dim Shared Sun As SpriteSequence
+SpriteSequence_InitEmbedded Veil, ImgDir$ + "/backgrounds/Sun.png",8, 32, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' ---------------------
 ' Foregrounds
