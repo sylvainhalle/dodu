@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÃ©
+'    Copyright (C) 1994-2026  Sylvain Hall‚
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -19,6 +19,7 @@
 Option Base 0
 Option _Explicit
 $ErrorLocation:On
+$Console
 
 ' --------------------------
 ' Includes (declarations)
@@ -26,10 +27,8 @@ $ErrorLocation:On
 '$IncludeOnce
 '$Include:'Utils.bi'
 
-Dim dummy As String
-
 ' --------------------------
-' Program constants
+' Program constants (configurable at compile time)
 ' --------------------------
 
 ' Frame rate
@@ -38,52 +37,110 @@ Const FPS% = 25
 ' Window scaling factor
 Const SCALE% = 6
 
-' Number of frames between ticks of the thermometer
+' Number of frames between ticks of the thermometer...
+
+' ...during normal gameplay
 Const THERMO_TICK_NORMAL% = 100
+
+' ...when Dodu wears a tuque
 Const THERMO_TICK_NORMAL_TUQUE% = 150
+
+' ...when Dodu holds a block
 Const THERMO_TICK_FAST% = 35
+
+' ...when Dodu holds a block with mittens
 Const THERMO_TICK_FAST_MITTENS% = 70
+
+' ...?
 Const THERMO_TICK_STEPS% = 10
+
+' Number of frames during which Dodu is slipping when he stops walking
 Const SLIP_TICK_STEPS% = 6
 
 ' Number of frames between ticks of the slip ticker
 Const SLIP_TICK_NORMAL% = 2
 
-' Number of steps when panning back
-Const PANBACK_STEPS% = 8
-
 ' Number of *seconds* of the pan at the start of a level
 Const INIT_SCROLL_DURATION% = 3
 
-' Location of level number
-Dim Shared PtLevelNb As Point
-Point_Set PtLevelNb, 2, 20
+' Number of steps when panning back
+Const PANBACK_STEPS% = 8
 
+' Temperature threshold when Dodu starts freezing
+Const THERMO_FREEZING% = 3
+
+' Number of screen pixels per frame Dodu moves when walking on normal ground
+Const WALKING_SPEED# = 1
+
+' Number of screen pixels per frame Dodu moves when walking in snow
+Const WALKING_SPEED_SNOW# = 0.5
+
+' --------------------------
+' "Semi-constants"
+' Since QB does not allow non-primitive constants, these values
+' are defined as shared variables but are not expected to be changed
+' --------------------------
+
+' The "unit" point, defined here as it is repeatedly used
 Dim Shared PtUnit As Point
 Point_Set PtUnit, 1, 1
 
-' Number of screen pixels per frame
-' Currently, can only be an integer
-Const WALKING_SPEED# = 1
-Const WALKING_SPEED_SNOW# = 0.5
+' Position of level number on screen
+Dim Shared PtLevelNb As Point
+Point_Set PtLevelNb, 2, 20
+
+' --------------------------
+' Configurable parameters (at runtime)
+' --------------------------
+
+' Play music
+Dim PlayMusic As Integer
+
+' Show LIF splash screen
+Dim Shared CfgSplash As Integer
+
+' Show start screen
+Dim Shared CfgIntroduction As Integer
+
+' Show cutscenes
+Dim Shared CfgCutscenes As Integer
+
+' Tick the thermometer
+Dim Shared CfgThermo As Integer
+
+' Defaults
+Let PlayMusic = TRUE
+Let CfgCutscenes = TRUE
+Let CfgSplash = TRUE
+Let CfgThermo = TRUE
+Let CfgIntroduction = TRUE
+
+' --------------------------
+' Global "objects"
+' Declared as shared variables to avoid passing them to every Sub
+' --------------------------
+
+' Dummy variable, only used for debugging as the target of Input statements
+Dim dummy As String
 
 Dim Shared WalkingTicker As Ticker
 Ticker_Init WalkingTicker, Ceil%(1 / WALKING_SPEED), 1, TRUE
 
-Dim PlayMusic As Integer
-Let PlayMusic = TRUE
+' The current level being played
+Dim Shared CurrentLevel As Integer
 
-Dim Shared CfgCutscenes As Integer
-Let CfgCutscenes = TRUE
+' The last level successfully completed by the player
+Dim Shared LastLevel As Integer
 
-Dim Shared CfgSplash As Integer
-Let CfgSplash = TRUE
+' Whether Dodu has had a tuque since the start of the game
+Dim Shared LastTuque As Integer
 
-Dim Shared CfgThermo As Integer
-Let CfgThermo = TRUE
+' Whether Dodu has had mittens since the start of the game
+Dim Shared LastMittens As Integer
 
-Dim Shared CfgIntroduction As Integer
-Let CfgIntroduction = TRUE
+' The offset to apply to screen coordinates (depending on whether screen size
+' is PC or Gamebuino)
+Dim Shared ScreenOffset As Point
 
 ' --------------------------
 ' Other includes (declarations)
@@ -100,28 +157,32 @@ Let CfgIntroduction = TRUE
 '$Include:'Passwords.bi'
 
 ' --------------------------
-' Levels
+' Level and password data
 ' --------------------------
 LoadLevels
-PrintConsole "DONE"
 LoadSections
-Dim Shared CurrentLevel As Integer, LastLevel As Integer
-Dim Shared LastTuque As Integer, LastMittens As Integer
+LoadPasswords
+
+' --------------------------
+' Initial state
+' --------------------------
+
 Let CurrentLevel = 0
 Let LastLevel = -1
 Let LastTuque = FALSE
 Let LastMittens = FALSE
-
-' --------------------------
-' Command line arguments
-' --------------------------
-
 Let Dodu.HasBlock = FALSE
 Let Dodu.IsClimbing = 0
 Let Dodu.Temp = 10
 Let Dodu.HasMittens = FALSE
 Let Dodu.HasTuque = FALSE
 Let Dodu.HasBackpack = 0
+Point_Set ScreenOffset, 0, 0
+
+' --------------------------
+' Command line arguments
+' Used to override defaults
+' --------------------------
 
 Dim argc As Integer, toset As String
 For argc = 1 To _CommandCount
@@ -168,7 +229,7 @@ For argc = 1 To _CommandCount
             Select Case toset
                 Case "level"
                     Let CurrentLevel = Val(Command$(argc)) - 1
-                    PrintConsole "LEVEL" + Str$(CurrentLevel)
+                    'PrintConsole "LEVEL" + Str$(CurrentLevel)
                 Case "width"
                     Point_Set ScreenDims, Val(Command$(argc)) - 1, ScreenDims.y
                 Case "height"
@@ -221,11 +282,9 @@ Else
     Point_Set ScreenActualDims, ScreenDims.x, ScreenDims.y
 End If
 
-Dim Shared ScreenOffset As Point
 If ScreenDims.x = SCREEN_PC_X Then
     Point_Set ScreenOffset, (SCREEN_PC_X - SCREEN_GAMEBUINO_X) \ 2, (SCREEN_PC_Y - SCREEN_GAMEBUINO_Y) \ 2
 End If
-
 
 ' Loading assets
 '$Include:'Assets.bi'
@@ -251,14 +310,9 @@ Dim Shared CurrentTrajectory As Integer
 Let CurrentTrajectory% = -1
 Dim Shared CurrentSprite(5) As SpriteSequence
 
-Dim Shared parallax As Point
-Point_Set parallax, 2, 2
-
 Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 
-LoadPasswords
 MainLoop
-$Console
 
 Sub MainLoop
     Do
@@ -318,6 +372,12 @@ End Sub
 
 Sub DoLevel
     Let CurrentTrajectory = -1
+
+    ' --------------------------
+    ' Level-local state variables
+    ' --------------------------
+
+    ' If the Ctrl key is pressed
     Dim CtrlPressed As Integer
     Dim panback_ticker As Ticker
     Dim dod_lastgrab As Point
@@ -326,6 +386,11 @@ Sub DoLevel
     Dim trjP As Point, lp As Point, moveP As Point, panP As Point
     Dim gfp As Interval
 
+    ' --------------------------
+    ' Squares of interest;
+    ' determine wheter there is a valid square where Dodu can
+    ' climb, take, drop, etc.
+    ' --------------------------
     Dim climbP As Square, takeP As Square, dropP As Square
     Dim unclimbP As Square, blockingP As Square, poleP As Square
     Dim mittensP As Square, tuqueP As Square, cookieP As Square
@@ -334,6 +399,7 @@ Sub DoLevel
     Dim bootsP As Square, ropeP As Square
     Square_Set hookSquare, -1, -1
 
+    ' Defaults
     Let CtrlPressed = FALSE
     Player_Reset Dodu
     Player_Reset DoduPast
@@ -382,6 +448,8 @@ Sub DoLevel
     DrawThermometer ImgBuffer, DEPTH_CONTROLS
     DrawLevelNumber ImgBuffer, DEPTH_CONTROLS
     Viewport_FadeIn MainScreen, Ceil%(0.5 * FPS)
+
+    ' Panning of the level; enabled only if "splash screen" is enabled
     If CfgSplash Then
         'Viewport_Wait ImgBuffer, MainScreen, 0.8, FPS%
         Viewport_ScrollCenter ImgBuffer, center, INIT_SCROLL_DURATION * FPS
@@ -425,18 +493,11 @@ Sub DoLevel
             Ticker_Tick Dodu.ThermoTick
 
             If Dodu.ThermoTick.TickCnt = 0 Or _
-                    (Dodu.Temp < 3 And Dodu.ThermoTick.TickCnt Mod FPS = 0) Then
+                    (Dodu.Temp < THERMO_FREEZING And Dodu.ThermoTick.TickCnt Mod FPS = 0) Then
                 SoundPlayer_PlayEffect Audio, SND_THERMO
             End If
 
             If Dodu.ThermoTick.TickCnt = 0 Then
-
-    PrintConsole "Temp=" + Str$(Dodu.Temp) + _
-        " Running=" + Str$(Dodu.ThermoTick.Running) + _
-        " Speed=" + Str$(Dodu.ThermoTick.Speed) + _
-        " Index=" + Str$(Dodu.ThermoTick.Index) + _
-        " Loop=" + Str$(Dodu.ThermoTick.Loop)
-
                 Let Dodu.Temp = Dodu.Temp - 1
                 If CurrentTrajectory < 0 Then
                     Let CurrentTrajectory = TRJ_LOOKING_THERMO
@@ -942,12 +1003,15 @@ PrintConsole "Fall ended at: " + _
         DrawThermometer ImgBuffer, IMG_DEPTH - 1
         DrawLevelNumber ImgBuffer, IMG_DEPTH - 1
 
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), takeP, HighlightColor&
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), throwP, COLOR_PINK
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), pullP, COLOR_GREEN
-        HighlightBlock ImgBuffer, Levels(CurrentLevel), feetP, COLOR_WHITE
-
+        'HighlightBlock ImgBuffer, Levels(CurrentLevel), takeP, HighlightColor&
+        'HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
+        'HighlightBlock ImgBuffer, Levels(CurrentLevel), throwP, COLOR_PINK
+        'HighlightBlock ImgBuffer, Levels(CurrentLevel), pullP, COLOR_GREEN
+        'HighlightBlock ImgBuffer, Levels(CurrentLevel), feetP, COLOR_WHITE
+        HighlightBlockKey ImgBuffer, Levels(CurrentLevel), takeP, TRUE
+        HighlightBlockKey ImgBuffer, Levels(CurrentLevel), dropP, FALSE
+        HighlightBlockKey ImgBuffer, Levels(CurrentLevel), throwP, FALSE
+        HighlightBlockKey ImgBuffer, Levels(CurrentLevel), pullP, TRUE
 
         Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
         Viewport_Copy ImgBuffer, MainScreen, EYE_RIGHT

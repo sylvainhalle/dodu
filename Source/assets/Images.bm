@@ -1,3 +1,4 @@
+':encoding=windows-1252:
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
 '    Copyright (C) 1994-2026  Sylvain Hallé
@@ -222,6 +223,8 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Hook_Thrown_1.png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Hook_Thrown_2.png','egaLevelHookThrown2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Hook_Thrown_3.png','egaLevelHookThrown3Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/IceCream.png','egaLevelIceCreamPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/K_Down.png','egaLevelKdownPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/K_Up.png','egaLevelKupPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Mark.png','egaLevelMarkPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Mittens.png','egaLevelMittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/NoHook_Retrieved_2.png','egaLevelNoHookRetrieved2Png'
@@ -885,6 +888,10 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("egaLevelHookThrown3Png")
         Case "ega/level/IceCream.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelIceCreamPng")
+        Case "ega/level/K_Down.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelKdownPng")
+        Case "ega/level/K_Up.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelKupPng")
         Case "ega/level/Mark.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelMarkPng")
         Case "ega/level/Mittens.png"
@@ -1408,4 +1415,4 @@ Function EmbeddedImage$ (assetName As String)
     End Select
 End Function
 
-' :mode=visualbasic:
+' :mode=qb64:

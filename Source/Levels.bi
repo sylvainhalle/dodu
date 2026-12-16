@@ -229,4 +229,4 @@ Let NumLevels = -1
 Let NumSections = -1
 Let NumMaps = -1
 
-' :mode=visualbasic:folding=explicit:wrap=none:
+' :mode=qb64:folding=explicit:wrap=none:

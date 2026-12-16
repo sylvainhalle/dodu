@@ -103,6 +103,9 @@ End Sub
 
 Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
   Dim col, row As Integer, layer As Integer
+  If m.WithSun Then
+  	  'TODO
+  End If
   For layer = 0 To IMG_DEPTH - 1
     For row = m.Height - 1 To 0 Step -1
       For col = 0 To m.Width - 1
@@ -197,13 +200,23 @@ Sub DrawMinimap (v As Viewport, m As LevelMap)
   Viewport_PutSpriteSequence v, FALSE, SprMinimap(LVL_PLAYER), dod_p, FALSE, 0
 End Sub
 
-Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c~&)
+Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c As _Unsigned Long)
   If Square_IsValid(s) Then
     Dim p1 As Point, p2 As Point
     Square_ToPoint s, p1
     Point_Set p2, p1.x + BLOCK_SIZE - 1, p1.y + BLOCK_SIZE - 1
     Viewport_Line v, FALSE, p1, p2, c~&, TRUE, FALSE, 1
   End If
+End Sub
+
+Sub HighlightBlockKey (v As Viewport, m As LevelMap, s As Square, up As Integer)
+	Dim p As Point
+	Square_ToPoint s, p
+	If up Then
+		Viewport_PutSpriteSequence v, FALSE, KbUp, p, FALSE, DEPTH_KEYS
+	Else
+		Viewport_PutSpriteSequence v, FALSE, KbDown, p, FALSE, DEPTH_KEYS
+	End If
 End Sub
 
 Sub DropBlock (m As LevelMap, p As Square)
@@ -235,13 +248,13 @@ End Sub
 ' Player drawing
 ' --------------------------
 Sub DrawPlayer (v As Viewport, seqs() As SpriteSequence)
-  Dim s As SpriteSequence
-  Viewport_PutSpriteSequence v, FALSE, seqs(0), Dodu.LevPos, seqs(0).Flipped, DEPTH_PLAYER
-  Viewport_PutSpriteSequence v, FALSE, seqs(1), Dodu.LevPos, seqs(1).Flipped, DEPTH_PLAYER
-  Viewport_PutSpriteSequence v, FALSE, seqs(2), Dodu.LevPos, seqs(2).Flipped, DEPTH_PLAYER
-  Viewport_PutSpriteSequence v, FALSE, seqs(3), Dodu.LevPos, seqs(3).Flipped, DEPTH_PLAYER
-  Viewport_PutSpriteSequence v, FALSE, seqs(4), Dodu.LevPos, seqs(4).Flipped, DEPTH_PLAYER
+	Dim s As SpriteSequence
+	Viewport_PutSpriteSequence v, FALSE, seqs(0), Dodu.LevPos, seqs(0).Flipped, DEPTH_PLAYER
+	Viewport_PutSpriteSequence v, FALSE, seqs(1), Dodu.LevPos, seqs(1).Flipped, DEPTH_PLAYER
+	Viewport_PutSpriteSequence v, FALSE, seqs(2), Dodu.LevPos, seqs(2).Flipped, DEPTH_PLAYER
+	Viewport_PutSpriteSequence v, FALSE, seqs(3), Dodu.LevPos, seqs(3).Flipped, DEPTH_PLAYER
+	Viewport_PutSpriteSequence v, FALSE, seqs(4), Dodu.LevPos, seqs(4).Flipped, DEPTH_PLAYER
 End Sub
 
 
-' :mode=visualbasic:
+' :mode=qb64:indentSize=4:tabWidth=4:

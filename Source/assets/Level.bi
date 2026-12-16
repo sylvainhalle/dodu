@@ -37,6 +37,7 @@ Const DEPTH_MARK% = 2
 Const DEPTH_SNOW_BACK% = 1
 Const DEPTH_SNOW_FRONT% = 3
 Const DEPTH_CONTROLS% = 3
+Const DEPTH_KEYS% = 3
 
 Declare Sub PrepareLevel (m As LevelMap, isfront As Integer)
 Declare Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
@@ -46,7 +47,8 @@ Declare Sub PrepareRope (m As LevelMap, col As Integer, row As Integer)
 Declare Sub PrepareSnow (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
 Declare Sub DrawPlayer (v As Viewport, seqs() As SpriteSequence)
 Declare Sub DrawMinimap (v As Viewport, m As LevelMap)
-Declare Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c~&)
+Declare Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c As _Unsigned Long)
+Declare Sub HighlightBlockKey (v As Viewport, m As LevelMap, s As Square, up As Integer)
 Declare Sub DropBlock (m As LevelMap, p As Square)
 Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
 
@@ -160,6 +162,11 @@ SpriteSequence_InitEmbedded SprPulledRope(1, 0), ImgDir$ + "/level/NoHook_Retrie
 SpriteSequence_InitEmbedded SprPulledRope(1, 1), ImgDir$ + "/level/Hook_Retrieved_2.png",6, 4, TRUE, FALSE, SprPullOffset2Rev, SprPullOffset2, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprPulledRope(2, 0), ImgDir$ + "/level/NoHook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3, SprPullOffset3Rev, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprPulledRope(2, 1), ImgDir$ + "/level/Hook_Retrieved_3.png",6, 4, TRUE, FALSE, SprPullOffset3Rev, SprPullOffset3, COLOR_TRANSPARENT
+
+' Keyboard suggestions
+Dim Shared KbUp As SpriteSequence, KbDown As SpriteSequence
+SpriteSequence_InitEmbedded KbDown, ImgDir$ + "/level/K_Down.png",1, 1, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded KbUp, ImgDir$ + "/level/K_Up.png",1, 1, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Thermometer colors
 Dim Shared ThermoRed&, ThermoBlue&, HighlightColor&
