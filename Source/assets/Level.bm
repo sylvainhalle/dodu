@@ -86,7 +86,6 @@ Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As I
       Case TILE_ICE_CREAM
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_ICE_CREAM)
       Case TILE_BLOCK_FRAGILE
-      	PrintConsole "HERE"
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_FRAGILE)
   End Select
 End Sub
@@ -103,9 +102,28 @@ Sub PrepareRope (m As LevelMap, col As Integer, row As Integer)
 End Sub
 
 Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
-  Dim col, row As Integer, layer As Integer
+  Dim col As Integer, row As Integer, layer As Integer
+  Dim sunp As Point, y As Integer
   If m.WithSun Then
-  	  'TODO
+  	  Dim pl As Point, pr As Point, onedown As Point
+  	  Point_Set onedown, 0, 1
+  	  Point_Set sunp, Dodu.LevPos.x - v.Pan.x, 0
+  	  Viewport_PutSpriteSequence v, TRUE, Sun, sunp, FALSE, DEPTH_SUN
+  	  _Dest v.Layers(DEPTH_SUN).Buffer
+  	  For y = 10 To 80 Step 4
+  	  	  Point_Set pl, sunp.x, y
+  	  	  Point_Set pr, sunp.x + 30, y
+  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B1010101010101010, DEPTH_SUN
+  	  	  Point_Add pl, onedown
+  	  	  Point_Add pr, onedown
+  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B0100010001000100, DEPTH_SUN
+  	  	  Point_Add pl, onedown
+  	  	  Point_Add pr, onedown
+  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B1010101010101010, DEPTH_SUN
+  	  	  Point_Add pl, onedown
+  	  	  Point_Add pr, onedown
+  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B0001000100010001, DEPTH_SUN
+  	  Next
   End If
   For layer = 0 To IMG_DEPTH - 1
     For row = m.Height - 1 To 0 Step -1

@@ -97,6 +97,7 @@ Data "LEVEL", "now_two"
 ' Sunset 1/2, Brubeck
 Data "SECTION", "mittens", 7
 Data "CUTSCENE", 3
+Data "SUN", -1
 Data "BACKGROUNDS", 11, -1
 Data "LEVEL", "first_mitts"
 Data "LEVEL", "the_island"

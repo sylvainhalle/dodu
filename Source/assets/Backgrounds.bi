@@ -48,9 +48,6 @@ SpriteSequence_InitEmbedded Backgrounds(22), ImgDir$ + "/backgrounds/Spring.png"
 Dim Shared Veil As SpriteSequence
 SpriteSequence_InitEmbedded Veil, ImgDir$ + "/backgrounds/Veil.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
-Dim Shared Sun As SpriteSequence
-SpriteSequence_InitEmbedded Veil, ImgDir$ + "/backgrounds/Sun.png",8, 32, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-
 ' ---------------------
 ' Foregrounds
 ' ---------------------

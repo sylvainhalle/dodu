@@ -193,7 +193,7 @@ Data "x"
 Data "first_mitts"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "@                             "
 Data "@                             "
 Data "@                             "
@@ -201,14 +201,14 @@ Data "@              @@@            "
 Data "@             @@@@@           "
 Data "@            @@@@@@@          "
 Data "@           @@@@@@@@@   @    @"
-Data "@ m    #   @@@@@@@@@@@  @  ! @"
+Data "@ m *  #   @@@@@@@@@@@  @  ! @"
 Data "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@"
 Data "x"
 
 Data "the_island"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "      @                                    "
 Data "     @@                                    "
 Data "    @@@                                   @"
@@ -219,7 +219,7 @@ Data "x"
 Data "the_wall"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "@                @"
 Data "@                @"
 Data "@                @"
@@ -238,7 +238,7 @@ Data "x"
 Data "go_for_it"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "@                                  @"
 Data "@                                  @"
 Data "@                                  @"
@@ -717,7 +717,7 @@ Data "x"
 Data "take_three_again"
 Data 22, -1, -1, 12
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "@                    @"
 Data "@                    @"
 Data "@                    @"
@@ -729,7 +729,7 @@ Data "x"
 Data "tower_2"
 Data 22, 0, -1, 12
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "             SS             "
 Data "            S@@S            "
 Data "           S@@@@S           "
@@ -763,7 +763,7 @@ Data "x"
 Data "yes_you_can"
 Data 22, 0, -1, 12
 Data 2, 2, 0, 0
-Data 0
+Data -1
 Data "     @@@@@                "
 Data "    @SSSSS@               "
 Data "    @SSSSS@               "

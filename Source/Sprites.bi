@@ -356,6 +356,12 @@ Declare Sub Viewport_Line (v As Viewport, absolute As Integer, p1 As Point, p2 A
 Declare Sub Viewport_LineC (v As Viewport, absolute As Integer, x1 As Integer, y1 As Integer, x2 As Integer, y2 As Integer, clr As Long, box As Integer, filled As Integer, layer As Integer)
 
 '**
+'* Equivalent of the LINE command for a viewport.
+'**
+Declare Sub Viewport_LineS (v As Viewport, absolute As Integer, x1 As Integer, y1 As Integer, x2 As Integer, y2 As Integer, clr As Long, style As Long, layer As Integer)
+
+
+'**
 '* Equivalent of the SCREEN command for a viewport.
 '**
 Declare Sub Viewport_Screen (v As Viewport)

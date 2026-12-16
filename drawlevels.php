@@ -32,7 +32,9 @@ $pwsymbols[] = "tuque";
 $pwsymbols[] = "both";
 
 $level_songs = array();
+$level_sun = array();
 $current_song = -1;
+$section_sun = 0;
 foreach (explode("\n", $sections) as $line)
 {
     $line = trim($line);
@@ -43,6 +45,7 @@ foreach (explode("\n", $sections) as $line)
         $section_bgs = array(-1, -1);
         $section_sun = 0;
         $current_song = $matches[1];
+        $section_sun = 0;
         echo "CURRENT SONG: $current_song";
     }
     elseif (preg_match('/^Data "BACKGROUNDS",\s*(-?\d+),\s*(-?\d+)/i', $line, $matches))
@@ -52,6 +55,7 @@ foreach (explode("\n", $sections) as $line)
     elseif (preg_match('/^Data "SUN",\s*(-?\d+)/i', $line, $matches))
     {
         $section_sun = (int) $matches[1];
+        echo "SUN IS ".$section_sun."\n";
     }
     elseif (preg_match('/^Data "LEVEL",\s*"([^"]+)"/i', $line, $matches))
     {
@@ -74,7 +78,6 @@ foreach (explode("\n", $sections) as $line)
 // ------------------------------------------------------------
 // Parse individual maps
 // ------------------------------------------------------------
-//$contents = file_get_contents("Source/LevelMaps.bi");
 $maps = array();
 $lvl = null;
 
@@ -123,7 +126,7 @@ foreach (explode("\n", $contents) as $line)
             "fg" => -1,
             "cutscene" => -1,
             "songindex" => -1,
-            "withsun" => 0
+            "withsun" => $level_sun[$str],
         );
     }
     else

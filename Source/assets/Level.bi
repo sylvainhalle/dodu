@@ -39,6 +39,7 @@ Const DEPTH_SNOW_BACK% = 1
 Const DEPTH_SNOW_FRONT% = 3
 Const DEPTH_CONTROLS% = 3
 Const DEPTH_KEYS% = 3
+Const DEPTH_SUN% = 1
 
 Declare Sub PrepareLevel (m As LevelMap, isfront As Integer)
 Declare Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
@@ -168,6 +169,10 @@ SpriteSequence_InitEmbedded SprPulledRope(2, 1), ImgDir$ + "/level/Hook_Retrieve
 Dim Shared KbUp As SpriteSequence, KbDown As SpriteSequence
 SpriteSequence_InitEmbedded KbDown, ImgDir$ + "/level/K_Down.png",1, 1, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded KbUp, ImgDir$ + "/level/K_Up.png",1, 1, FALSE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Sun
+Dim Shared Sun As SpriteSequence
+SpriteSequence_InitEmbedded Sun, ImgDir$ + "/backgrounds/Sun.png",8, 32, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 
 ' Thermometer colors
 Dim Shared ThermoRed&, ThermoBlue&, HighlightColor&

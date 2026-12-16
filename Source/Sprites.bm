@@ -319,6 +319,17 @@ Sub Viewport_LineC (v As Viewport, absolute As Integer, x1 As Integer, y1 As Int
     End If
 End Sub
 
+Sub Viewport_LineS (v As Viewport, absolute As Integer, p1 As Point, p2 As Point, clr As Long, style As Long, layer As Integer)
+    _Dest v.Layers(layer).Buffer
+    If Not absolute Then
+        Point_Subtract p1, v.Pan
+        Point_Subtract p2, v.Pan
+    End If
+    Point_Scale p1, v.Scale
+    Point_Scale p2, v.Scale
+    Line (p1.x, p1.y) - (p2.x, p2.y), clr, , style
+End Sub
+
 Sub Viewport_Line (v As Viewport, absolute As Integer, p1 As Point, p2 As Point, clr As Long, box As Integer, filled As Integer, layer As Integer)
     Viewport_LineC v, absolute, p1.x, p1.y, p2.x, p2.y, clr, box, filled, layer
 End Sub
