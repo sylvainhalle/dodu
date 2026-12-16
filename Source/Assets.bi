@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain Hall√©
+'    Copyright (C) 1994-2026  Sylvain Hall…
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -15,6 +15,7 @@
 '    You should have received a copy of the GNU General Public License
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
+' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
 ' DependsOn: 'Sprites.bi'
 ' DependsOn: 'Sound.bi'
@@ -126,5 +127,3 @@ SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_7" + Si
 SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_8" + SizeSuffix,8, 4, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_9" + SizeSuffix,4, 4, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded CutScenes(7), ImgDir$ + "/cutscenes/Cutscene_10" + SizeSuffix,5, 35, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-
-' :mode=visualbasic:

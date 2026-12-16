@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain Hall√©
+'    Copyright (C) 1994-2026  Sylvain Hall…
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -15,6 +15,7 @@
 '    You should have received a copy of the GNU General Public License
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
+' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
 Dim Shared SprCard As SpriteSequence
 Dim Shared SprCardsSuits(4) As SpriteSequence
@@ -42,6 +43,3 @@ SpriteSequence_InitEmbedded SprCardsDigits(9), ImgDir$ + "/cards/Digit_10.gif",1
 SpriteSequence_InitEmbedded SprCardsDigits(10), ImgDir$ + "/cards/Digit_J.gif",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprCardsDigits(11), ImgDir$ + "/cards/Digit_Q.gif",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprCardsDigits(12), ImgDir$ + "/cards/Digit_K.gif",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-
-
-' :mode=visualbasic:

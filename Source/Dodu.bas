@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain Hall‚
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -15,6 +15,7 @@
 '    You should have received a copy of the GNU General Public License
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
+' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
 Option Base 0
 Option _Explicit
@@ -1526,4 +1527,3 @@ End Sub
 '$Include:'Gameplay.bm'
 '$Include:'Passwords.bm'
 '$Include:'Assets.bm'
-' :mode=visualbasic:folding=explicit:wrap=none:
