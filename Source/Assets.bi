@@ -50,26 +50,35 @@ Const LVL_BOOTS = 24
 Const LVL_ICE_CREAM = 25
 Const LVL_BLOCK_FRAGILE = 26
 
-Dim Shared ColorHighlight As Long, ColorHighlight2 As Long, ColorSnow As Long
+Dim Shared ColorHighlight As _Unsigned Long
+Dim Shared ColorHighlight2 As _Unsigned Long
+Dim Shared ColorSnow As _Unsigned Long
+Dim Shared ColorSun As _Unsigned Long
+
 If ImgMode$ = IMG_MODE_EGA Then
     Let ColorHighlight = COLOR_RED
     Let ColorHighlight2 = COLOR_YELLOW
     Let ColorSnow = COLOR_WHITE
+    Let ColorSun = _RGB32(255, 255, 170)
 ElseIf ImgMode$ = IMG_MODE_CGA Then
     Let ColorHighlight = COLOR_PINK
     Let ColorHighlight2 = COLOR_CYAN
     Let ColorSnow = COLOR_WHITE
+    Let ColorSun = COLOR_WHITE
 ElseIf ImgMode$ = IMG_MODE_HER Then
     Let ColorHighlight = COLOR_BLACK
     Let ColorHighlight2 = COLOR_BLACK
     Let ColorSnow = COLOR_WHITE
+    Let ColorSun = COLOR_WHITE
 ElseIf ImgMode$ = IMG_MODE_TI83 Then
     Let ColorHighlight = COLOR_BLACK
     Let ColorHighlight2 = COLOR_BLACK
     Let ColorSnow = COLOR_TI83
+    Let ColorSun = COLOR_WHITE
 ElseIf ImgMode$ = IMG_MODE_MCGA Then
     Let ColorHighlight = COLOR_GREEN_HI
     Let ColorHighlight2 = COLOR_GREEN_MD
+    Let ColorSnow = COLOR_GREEN_HI
     Let ColorSnow = COLOR_GREEN_HI
 End If
 

@@ -43,28 +43,27 @@ Point_Set ScreenActualDims, ScreenDims.x, ScreenDims.y
 ' --------------------------
 ' Colors
 ' --------------------------
-Const COLOR_BLACK& = _RGB32(0, 0, 0)
-Const COLOR_WHITE& = _RGB32(255, 255, 255)
-Const COLOR_RED& = _RGB32(255, 0, 0)
-Const COLOR_GREEN& = _RGB32(0, 255, 0)
-Const COLOR_YELLOW& = _RGB32(255, 255, 0)
-Const COLOR_BLACK& = _RGB32(0, 0, 0)
-Const COLOR_PINK& = _RGB32(255, 0, 255)
-Const COLOR_CYAN& = _RGB32(0, 255, 255)
-Const COLOR_DARKGREEN& = _RGB32(0, 128, 0)
-Const COLOR_TI83& = _RGB32(151, 166, 99)
-Const COLOR_TI83_SCANLINE& = _RGB32(151, 166, 99, 128)
+Const COLOR_BLACK~& = _RGB32(0, 0, 0)
+Const COLOR_WHITE~& = _RGB32(255, 255, 255)
+Const COLOR_RED~& = _RGB32(255, 0, 0)
+Const COLOR_GREEN~& = _RGB32(0, 255, 0)
+Const COLOR_YELLOW~& = _RGB32(255, 255, 0)
+Const COLOR_PINK~& = _RGB32(255, 0, 255)
+Const COLOR_CYAN~& = _RGB32(0, 255, 255)
+Const COLOR_DARKGREEN~& = _RGB32(0, 128, 0)
+Const COLOR_TI83~& = _RGB32(151, 166, 99)
+Const COLOR_TI83_SCANLINE~& = _RGB32(151, 166, 99, 128)
 Const COLOR_TRANSPARENT = _RGB32(52, 52, 52) ' Hex: 343434
-Const COLOR_GREEN_HI = _RGB32(0, 255, 0)
-Const COLOR_GREEN_MD = _RGB32(0, 170, 0)
-Const COLOR_GREEN_LO = _RGB32(0, 85, 0)
+Const COLOR_GREEN_HI~& = _RGB32(0, 255, 0)
+Const COLOR_GREEN_MD~& = _RGB32(0, 170, 0)
+Const COLOR_GREEN_LO~& = _RGB32(0, 85, 0)
 
 ' --------------------------
 ' Scanline settings
 ' --------------------------
 Dim Shared Scanlines As Integer
 Let Scanlines = FALSE
-Dim Shared ScanlineColor As Long
+Dim Shared ScanlineColor As _Unsigned Long
 Let ScanlineColor = _RGB32(0, 0, 0, 56)
 Dim Shared ScanlineWidth As Integer
 Let ScanlineWidth = 1

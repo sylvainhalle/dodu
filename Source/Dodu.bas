@@ -76,6 +76,9 @@ Const WALKING_SPEED# = 1
 ' Number of screen pixels per frame Dodu moves when walking in snow
 Const WALKING_SPEED_SNOW# = 0.5
 
+' Number of *seconds* it takes for a melting block to change state
+Const MELTING_TIME% = 3
+
 ' --------------------------
 ' "Semi-constants"
 ' Since QB does not allow non-primitive constants, these values
@@ -230,7 +233,6 @@ For argc = 1 To _CommandCount
             Select Case toset
                 Case "level"
                     Let CurrentLevel = Val(Command$(argc)) - 1
-                    'PrintConsole "LEVEL" + Str$(CurrentLevel)
                 Case "width"
                     Point_Set ScreenDims, Val(Command$(argc)) - 1, ScreenDims.y
                 Case "height"
@@ -313,6 +315,9 @@ Dim Shared CurrentSprite(5) As SpriteSequence
 
 Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 
+' Array of tickers keeping track of melting blocks
+Dim Shared MeltingTickers(MAP_HEIGHT, MAP_WIDTH) As Ticker
+
 MainLoop
 
 Sub MainLoop
@@ -322,7 +327,6 @@ Sub MainLoop
         Viewport_Init_Default ImgBuffer, ScreenDims, ScreenDims, IMG_DEPTH
         Dim rst As RestorePoint
         Screen MainScreen.Layers(0).Buffer
-        PrintConsole Point_ToString(ScreenActualDims)
         Let MainScreen.Scanlines = Scanlines
         Let MainScreen.ScanlineWidth = ScanlineWidth
         Let MainScreen.ScanlineColor = ScanlineColor
@@ -411,6 +415,7 @@ Sub DoLevel
     Ticker_Init Dodu.ThermoTick, 1, THERMO_TICK_NORMAL, TRUE
     Ticker_Init Dodu.SlipTick, SLIP_TICK_STEPS, SLIP_TICK_NORMAL, FALSE
     Ticker_Init panback_ticker, PANBACK_STEPS, 1, FALSE
+    InitializeMeltingTickers
 
     Viewport_SetBackground ImgBuffer, _
         Backgrounds(Levels(CurrentLevel%).Background), Levels(CurrentLevel%).BackgroundParallax
@@ -638,19 +643,14 @@ Sub DoLevel
                     Let Dodu.IsThrowing = FALSE
                 Else
                     If Not IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel)) Then
-                        PrintConsole "CONTINUING FALL"
                         Let CurrentTrajectory% = -1
                         '   Not reached the ground: fall
                         Initiate_Trajectory TRJ_FALLING, Dodu.ToLeft
                         Let hasfallen = TRUE
                     Else
-                        PrintConsole "STOPPED FALL"
                         Let CurrentTrajectory% = -1
                         Let Dodu.IsPanting = FALSE
                         Let Dodu.IsLooking = FALSE
-PrintConsole "Fall ended at: " + _
-    Str$(Dodu.LevPos.x) + "," + Str$(Dodu.LevPos.y) + _
-    " Ground=" + Str$(IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel)))
                     End If
                 End If
             End If
@@ -945,7 +945,7 @@ PrintConsole "Fall ended at: " + _
         ' 8b. Make sure we detect
         ' ---------------------------------------
 
-        If CurrentTrajectory% = -1 Then
+        If CurrentTrajectory = -1 Then
             If Not IsOnGround%(Dodu.ToLeft, Dodu.LevPos, Levels(CurrentLevel)) Then
                 Initiate_Trajectory TRJ_UNCLIMBING, Dodu.ToLeft
             End If
@@ -1001,14 +1001,9 @@ PrintConsole "Fall ended at: " + _
 
         DrawPlayer ImgBuffer, CurrentSprite()
         'DrawLevel ImgBuffer, Levels(CurrentLevel), TRUE
-        DrawThermometer ImgBuffer, IMG_DEPTH - 1
-        DrawLevelNumber ImgBuffer, IMG_DEPTH - 1
+        DrawThermometer ImgBuffer, DEPTH_CONTROLS
+        DrawLevelNumber ImgBuffer, DEPTH_CONTROLS
 
-        'HighlightBlock ImgBuffer, Levels(CurrentLevel), takeP, HighlightColor&
-        'HighlightBlock ImgBuffer, Levels(CurrentLevel), dropP, HighlightColor&
-        'HighlightBlock ImgBuffer, Levels(CurrentLevel), throwP, COLOR_PINK
-        'HighlightBlock ImgBuffer, Levels(CurrentLevel), pullP, COLOR_GREEN
-        'HighlightBlock ImgBuffer, Levels(CurrentLevel), feetP, COLOR_WHITE
         HighlightBlockKey ImgBuffer, Levels(CurrentLevel), takeP, TRUE
         HighlightBlockKey ImgBuffer, Levels(CurrentLevel), dropP, FALSE
         HighlightBlockKey ImgBuffer, Levels(CurrentLevel), throwP, FALSE
@@ -1016,8 +1011,6 @@ PrintConsole "Fall ended at: " + _
 
         Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
         Viewport_Copy ImgBuffer, MainScreen, EYE_RIGHT
-        Viewport_Print MainScreen, Square_ToString(throwP), PtOrigin, 0
-        'Viewport_Print MainScreen, Square_ToString(feetP) + Square_ToString(pullP), PtOrigin, 0
         Viewport_Display MainScreen, EYE_NONE
         Viewport_Tick ImgBuffer
         Viewport_Tick MainScreen
@@ -1059,7 +1052,6 @@ End Sub
 Sub DoGameOver
     SoundPlayer_StopSong Audio
     SoundPlayer_PlayEffect Audio, SND_GAMEOVER
-    'Cls
     Dim pw As Password
     GetPassword pw, CurrentLevel, LastMittens, LastTuque
     Viewport_PutSpriteSequence ImgBuffer, TRUE, Veil, PtOrigin, FALSE, 1
@@ -1178,6 +1170,36 @@ Sub TickLevel (m As LevelMap)
             Next
         Next
     Next
+    If m.WithSun Then
+        SpriteSequence_Tick Sun
+        ' Update melting tickers only if the sun is there
+        Dim sq As Square
+        For col = 0 To m.Width - 1
+            For row = 0 To m.Height - 1
+                If IsInSun(col, row, m) And CanMelt(col, row, m) Then
+                    Square_Set sq, col, row
+                    If Not Ticker_IsRunning(MeltingTickers(col, row)) Then
+                        Ticker_Start MeltingTickers(col, row)
+                        Let m.Topo(col, row) = TILE_BLOCK_MELTING3
+                        ClearSpriteSquare sq
+                        SetSpriteSquare Levels(CurrentLevel), FALSE, col, row, Levels(CurrentLevel).Topo(col, row)
+                    Else
+                        Ticker_Tick MeltingTickers(col, row)
+                        If Ticker_IsFinished(MeltingTickers(col, row)) Then
+                            Select Case m.Topo(col, row)
+                                Case TILE_BLOCK_MELTING3
+                                    Let m.Topo(col, row) = TILE_BLOCK_MELTING2
+                                Case TILE_BLOCK_MELTING2
+                                    Let m.Topo(col, row) = TILE_BLOCK_MELTING1
+                                Case TILE_BLOCK_MELTING1
+                                    Let m.Topo(col, row) = TILE_NOTHING
+                            End Select
+                        End If
+                    End If
+                End If
+            Next
+        Next
+    End If
 End Sub
 
 Sub MovePlayer (v As Viewport, p_to As Point)
@@ -1258,7 +1280,6 @@ Sub GetDoduSprite (s() As SpriteSequence, DoduNow As Player, DoduPast As Player)
         If DoduNow.IsThrowing Then
             SpriteSequence_Stop s(2)
             SpriteSequence_Start s(2)
-            'PrintConsole "STARTED"
         End If
         'Backpack
         If DoduNow.IsThrowing Then
@@ -1330,8 +1351,6 @@ Sub DoPasswordInput (rst As RestorePoint)
             Point_Set q, p.x + 16, p.y + 22
             Viewport_Line PwBuffer, FALSE, p, q, ColorHighlight2, TRUE, FALSE, 1
         Next
-
-        'Viewport_Print PwBuffer, Str$(selection(0)) + Str$(selection(1)) + Str$(selection(2)) + Str$(selection(3)), P_ORIGIN
 
         ' Show selected card
         Point_Set p, coord_col * 18 + 5, coord_row * 22
@@ -1509,6 +1528,16 @@ Sub Tick_Trajectory (p As Point)
     If CurrentTrajectory% >= 0 And CurrentTrajectory% < 100 Then
         Trajectory_Tick Trajectories(CurrentTrajectory), p
     End If
+End Sub
+
+Sub InitializeMeltingTickers
+    Dim col As Integer, row As Integer
+    For row = 0 To MAP_HEIGHT - 1
+        For col = 0 To MAP_WIDTH - 1
+            Ticker_Init MeltingTickers(col, row), MELTING_TIME, FPS, FALSE
+            Ticker_Stop MeltingTickers(col, row)
+        Next
+    Next
 End Sub
 
 ' --------------------------

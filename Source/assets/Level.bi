@@ -17,11 +17,12 @@
 '-----------------------------------------------------------------------------
 ' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
-Const LAYER_THERMO% = 2
-
 Dim Shared SprLevel(32) As SpriteSequence
 Dim Shared CFG_NEIGHBORS As Integer
 Let CFG_NEIGHBORS = FALSE
+
+' The size of the square sprite of the Sun
+Const SUN_SIZE% = 28
 
 ' --------------------------
 ' Depth settings
@@ -53,6 +54,8 @@ Declare Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c As _Uns
 Declare Sub HighlightBlockKey (v As Viewport, m As LevelMap, s As Square, up As Integer)
 Declare Sub DropBlock (m As LevelMap, p As Square)
 Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
+
+Declare Function IsInSun% (col As Integer, row As Integer, m As LevelMap)
 
 '**
 '* Draws the thermometer showing the player's temperature on the given

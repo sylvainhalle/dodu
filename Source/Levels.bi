@@ -173,7 +173,7 @@ Declare Function IsTuqueAt (col As Integer, row As Integer, l As LevelMap)
 '**
 '* Returns TRUE if the square (col, row) of level l contains snow.
 '**
-Declare Function IsSnowAt (col As Integer, row As Integer, l As LevelMap)
+Declare Function IsSnowAt% (col As Integer, row As Integer, l As LevelMap)
 
 '**
 '* Returns the shape of the snow at square (col, row): SLOPE_C if it is
@@ -181,6 +181,10 @@ Declare Function IsSnowAt (col As Integer, row As Integer, l As LevelMap)
 '* SLOPE_NONE otherwise.
 '**
 Declare Function GetSnowSlopeAt (col As Integer, row As Integer, m As LevelMap)
+
+Declare Function SunOcclusionY% (m As LevelMap, col As Integer)
+
+Declare Function CanMelt% (col As Integer, row As Integer, l As LevelMap)
 
 '**
 '* Reads the next level from the DATA statements into l (background,

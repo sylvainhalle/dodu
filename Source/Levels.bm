@@ -250,6 +250,24 @@ Sub LoadLevels()
     Let NumMaps = n
 End Sub
 
+Function SunOcclusionY (m As LevelMap, col As Integer)
+    Dim row As Integer
+
+    Let SunOcclusionY = 256 ' Larger than any window height
+
+    If col < 0 Or col >= m.Width Then Exit Function
+
+    For row = 0 To m.Height - 1
+        If IsObstacleAt(col, row, m) Then
+            Let SunOcclusionY = row * BLOCK_SIZE
+            Exit Function
+        End If
+    Next
+End Function
+	
+Function CanMelt% (col As Integer, row As Integer, l As LevelMap)
+	Let CanMelt = (l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_MELTING1  Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3)
+End Function
 
 ' --------------------------
 ' Prints a level as characters onscreen

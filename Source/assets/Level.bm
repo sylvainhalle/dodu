@@ -103,27 +103,8 @@ End Sub
 
 Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
   Dim col As Integer, row As Integer, layer As Integer
-  Dim sunp As Point, y As Integer
   If m.WithSun Then
-  	  Dim pl As Point, pr As Point, onedown As Point
-  	  Point_Set onedown, 0, 1
-  	  Point_Set sunp, Dodu.LevPos.x - v.Pan.x, 0
-  	  Viewport_PutSpriteSequence v, TRUE, Sun, sunp, FALSE, DEPTH_SUN
-  	  _Dest v.Layers(DEPTH_SUN).Buffer
-  	  For y = 10 To 80 Step 4
-  	  	  Point_Set pl, sunp.x, y
-  	  	  Point_Set pr, sunp.x + 30, y
-  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B1010101010101010, DEPTH_SUN
-  	  	  Point_Add pl, onedown
-  	  	  Point_Add pr, onedown
-  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B0100010001000100, DEPTH_SUN
-  	  	  Point_Add pl, onedown
-  	  	  Point_Add pr, onedown
-  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B1010101010101010, DEPTH_SUN
-  	  	  Point_Add pl, onedown
-  	  	  Point_Add pr, onedown
-  	  	  Viewport_LineS v, TRUE, pl, pr, COLOR_RED, &B0001000100010001, DEPTH_SUN
-  	  Next
+  	  DrawSun v, m
   End If
   For layer = 0 To IMG_DEPTH - 1
     For row = m.Height - 1 To 0 Step -1
@@ -141,6 +122,57 @@ Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
   Next
 End Sub
 
+Sub DrawSun (v As Viewport, m As LevelMap)
+    Dim sunp As Point, pl As Point, pr As Point
+    Dim sx As Integer, ex As Integer
+    Dim c As Integer, y As Integer
+    Dim x1 As Integer, x2 As Integer
+    Dim ymax As Integer
+    Dim mask As _Unsigned Integer
+
+    ' Sun position in level coordinates
+    sx = Dodu.LevPos.x
+    ex = sx + SUN_SIZE - 1
+
+    Point_Set sunp, sx - v.Pan.x, 0
+
+    ' Iterate over intersecting map columns
+    For c = sx \ 11 To ex \ 11
+
+        ' Clip the beam to the current column
+        x1 = c * 11
+        x2 = x1 + 10
+
+        If x1 < sx Then x1 = sx
+        If x2 > ex Then x2 = ex
+
+        ' Find the first obstacle in this column
+        ymax = SunOcclusionY(m, c)
+
+        ' Draw the clipped beam
+        For y = SUN_SIZE \ 2 To ymax - 1
+
+            Select Case (y - SUN_SIZE \ 2) Mod 4
+                Case 0, 2
+                    mask = &B1010101010101010
+                Case 1
+                    mask = &B0100010001000100
+                Case 3
+                    mask = &B0001000100010001
+            End Select
+
+            Point_Set pl, x1 - v.Pan.x, y
+            Point_Set pr, x2 - v.Pan.x, y
+
+            Viewport_LineS v, TRUE, pl, pr, _
+                ColorSun, mask, DEPTH_SUN
+        Next
+    Next
+
+    Viewport_PutSpriteSequence v, TRUE, _
+        Sun, sunp, FALSE, DEPTH_SUN
+End Sub
+
 Sub PrepareSnow (m As LevelMap, isfront As Integer, col As Integer, row As Integer, hasrackets As Integer)
 	SelectSnowSprite m, col, row, hasrackets
 	If CFG_NEIGHBORS Then
@@ -150,6 +182,29 @@ Sub PrepareSnow (m As LevelMap, isfront As Integer, col As Integer, row As Integ
 		If row < MAP_HEIGHT - 1 Then SelectSnowSprite m, col, row + 1, hasrackets
 	End If
 End Sub
+	
+Function IsInSun (col As Integer, row As Integer, m As LevelMap)
+    Dim sx As Integer, ex As Integer
+    Dim bx As Integer
+
+    IsInSun = FALSE
+
+    If Not m.WithSun Then Exit Function
+
+    sx = Dodu.LevPos.x
+    ex = sx + SUN_SIZE - 1
+
+    bx = col * 11
+
+    ' Block must be entirely within the beam
+    If bx < sx Then Exit Function
+    If bx + 10 > ex Then Exit Function
+
+    ' Block must be the first obstacle in its column
+    If SunOcclusionY(m, col) <> row * 11 Then Exit Function
+
+    IsInSun = TRUE
+End Function
 
 Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
   If m.Topo(col, row) <> TILE_SNOW Then Exit Sub
