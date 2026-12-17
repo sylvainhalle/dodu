@@ -49,6 +49,9 @@ Const LVL_ROPE_H = 23
 Const LVL_BOOTS = 24
 Const LVL_ICE_CREAM = 25
 Const LVL_BLOCK_FRAGILE = 26
+Const LVL_BLOCK_MELT1 = 27
+Const LVL_BLOCK_MELT2 = 28
+Const LVL_BLOCK_MELT3 = 29
 
 Dim Shared ColorHighlight As _Unsigned Long
 Dim Shared ColorHighlight2 As _Unsigned Long

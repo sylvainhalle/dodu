@@ -211,6 +211,9 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockBlue.png','eg
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockBlue_hook_L.png','egaLevelBlockBlueHookLPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockBlue_hook_R.png','egaLevelBlockBlueHookRPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockFragile.png','egaLevelBlockFragilePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting1.png','egaLevelBlockMelting1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting2.png','egaLevelBlockMelting2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting3.png','egaLevelBlockMelting3Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockWhite.png','egaLevelBlockWhitePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Boots.png','egaLevelBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Coffee.png','egaLevelCoffeePng'
@@ -865,6 +868,12 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockBlueHookRPng")
         Case "ega/level/BlockFragile.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockFragilePng")
+        Case "ega/level/BlockMelting1.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting1Png")
+        Case "ega/level/BlockMelting2.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting2Png")
+        Case "ega/level/BlockMelting3.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting3Png")
         Case "ega/level/BlockWhite.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockWhitePng")
         Case "ega/level/Boots.png"

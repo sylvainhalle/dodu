@@ -17,7 +17,7 @@
 '-----------------------------------------------------------------------------
 ' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
-Dim Shared SprLevel(32) As SpriteSequence
+Dim Shared SprLevel(36) As SpriteSequence
 Dim Shared CFG_NEIGHBORS As Integer
 Let CFG_NEIGHBORS = FALSE
 
@@ -55,8 +55,6 @@ Declare Sub HighlightBlockKey (v As Viewport, m As LevelMap, s As Square, up As 
 Declare Sub DropBlock (m As LevelMap, p As Square)
 Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
 
-Declare Function IsInSun% (col As Integer, row As Integer, m As LevelMap)
-
 '**
 '* Draws the thermometer showing the player's temperature on the given
 '* layer. The mercury flashes blue and red when the temperature is 2 or less.
@@ -74,6 +72,9 @@ SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_C), ImgDir$ + "/level/Snow_C.png",
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_L), ImgDir$ + "/level/Snow_L.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_R), ImgDir$ + "/level/Snow_R.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1), ImgDir$ + "/level/BlockMelting1.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2), ImgDir$ + "/level/BlockMelting2.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3), ImgDir$ + "/level/BlockMelting3.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_M), ImgDir$ + "/level/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_E), ImgDir$ + "/level/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_H), ImgDir$ + "/level/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT

@@ -22,7 +22,13 @@ Const CLIMB_THRESHOLD% = 1
 Const TAKE_THRESHOLD% = 5
 Const DROP_THRESHOLD% = 5
 Const UNCLIMB_THRESHOLD% = 5
+
 Const SLIP_AMOUNT% = 1
+
+'**
+'* The number of pixels of a block that need to be covered by
+'* the Sun for it to melt.
+Const SUN_THRESHOLD% = 10
 
 ' --------------------------
 ' Player

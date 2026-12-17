@@ -1176,24 +1176,28 @@ Sub TickLevel (m As LevelMap)
         Dim sq As Square
         For col = 0 To m.Width - 1
             For row = 0 To m.Height - 1
+                Square_Set sq, col, row
                 If IsInSun(col, row, m) And CanMelt(col, row, m) Then
-                    Square_Set sq, col, row
                     If Not Ticker_IsRunning(MeltingTickers(col, row)) Then
                         Ticker_Start MeltingTickers(col, row)
-                        Let m.Topo(col, row) = TILE_BLOCK_MELTING3
+                        Let m.Topo(col, row) = TILE_BLOCK_MELTING1
                         ClearSpriteSquare sq
                         SetSpriteSquare Levels(CurrentLevel), FALSE, col, row, Levels(CurrentLevel).Topo(col, row)
                     Else
                         Ticker_Tick MeltingTickers(col, row)
                         If Ticker_IsFinished(MeltingTickers(col, row)) Then
+                            Ticker_Reset MeltingTickers(col, row)
                             Select Case m.Topo(col, row)
-                                Case TILE_BLOCK_MELTING3
+                                Case TILE_BLOCK_MELTING1
                                     Let m.Topo(col, row) = TILE_BLOCK_MELTING2
                                 Case TILE_BLOCK_MELTING2
-                                    Let m.Topo(col, row) = TILE_BLOCK_MELTING1
-                                Case TILE_BLOCK_MELTING1
+                                    Let m.Topo(col, row) = TILE_BLOCK_MELTING3
+                                Case TILE_BLOCK_MELTING3
                                     Let m.Topo(col, row) = TILE_NOTHING
                             End Select
+                            ClearSpriteSquare sq
+                            SetSpriteSquare Levels(CurrentLevel), FALSE, col, row, Levels(CurrentLevel).Topo(col, row)
+                            Ticker_Start MeltingTickers(col, row)
                         End If
                     End If
                 End If

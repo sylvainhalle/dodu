@@ -74,7 +74,12 @@ Declare Function Square_ToString$ (s As Square)
 '* Returns TRUE if either of the player's feet, at level position lp, rests
 '* on a snow square.
 '**
-Declare Function IsPlayerInSnow (lp As Point, l As LevelMap)
+Declare Function IsPlayerInSnow% (lp As Point, l As LevelMap)
+
+'**
+'* Returns TRUE if a block is under the sun's rays.
+'**
+Declare Function IsInSun% (col As Integer, row As Integer, m As LevelMap)
 
 '**
 '* Converts the coordinate of a square in the level map to the x,y

@@ -69,7 +69,7 @@ Function IsEmptyAt (col As Integer, row As Integer, l As LevelMap)
 End Function
 
 Function IsBlockAt (col As Integer, row As Integer, l As LevelMap)
-    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_HOOK Then
+    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
         Let IsBlockAt = TRUE
     Else
         Let IsBlockAt = FALSE
@@ -102,7 +102,7 @@ Function IsRopeAt (col As Integer, row As Integer, l As LevelMap)
 End Function
 
 Function IsObstacleAt (col As Integer, row As Integer, l As LevelMap)
-    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_POLE Then
+    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_POLE Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
         Let IsObstacleAt = TRUE
     Else
         Let IsObstacleAt = FALSE
@@ -194,7 +194,6 @@ End Function
 ' Loads a level
 ' --------------------------
 Sub LoadLevel (mapid As String, l As LevelMap)
-	PrintConsole "LOADING"
     Dim lline As String, idx As Integer, char As String, row As Integer
     Dim bg As Integer, fg As Integer, cutscene As Integer, songindex As Integer
     Dim bgp_x As Integer, bgp_y As Integer, bgo_x As Integer, bgo_y As Integer
@@ -266,7 +265,10 @@ Function SunOcclusionY (m As LevelMap, col As Integer)
 End Function
 	
 Function CanMelt% (col As Integer, row As Integer, l As LevelMap)
-	Let CanMelt = (l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_MELTING1  Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3)
+	Let CanMelt = FALSE
+	If l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_MELTING1  Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
+		Let CanMelt = TRUE
+	End If
 End Function
 
 ' --------------------------
@@ -286,6 +288,30 @@ Sub PrintLevel (m As LevelMap)
         Print
     Next
 End Sub
+
+Function IsInSun (col As Integer, row As Integer, m As LevelMap)
+    Dim sx As Integer, ex As Integer
+    Dim bx As Integer
+
+    Let IsInSun = FALSE
+
+    If Not m.WithSun Then Exit Function
+
+    ' Left and right boundaries of the sun
+    Let sx = Dodu.LevPos.x
+    Let ex = sx + SUN_SIZE - 1
+
+    Let bx = col * BLOCK_SIZE
+
+    ' Block must be entirely within the beam
+    If bx < (sx - SUN_THRESHOLD) Then Exit Function
+    If bx + (BLOCK_SIZE - 1) > (ex + SUN_THRESHOLD) Then Exit Function
+
+    ' Block must be the first obstacle in its column
+    If SunOcclusionY(m, col) <> row * BLOCK_SIZE Then Exit Function
+
+    Let IsInSun = TRUE
+End Function
 
 Sub PrintLevelConsole (m As LevelMap)
 	Dim prev As Long

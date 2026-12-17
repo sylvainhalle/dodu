@@ -87,6 +87,12 @@ Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As I
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_ICE_CREAM)
       Case TILE_BLOCK_FRAGILE
       	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_FRAGILE)
+      Case TILE_BLOCK_MELTING1
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_MELT1)
+      Case TILE_BLOCK_MELTING2
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_MELT2)
+      Case TILE_BLOCK_MELTING3
+      	SpriteSequence_Copy SpriteLevel(DEPTH_LEVEL, col, row), SprLevel(LVL_BLOCK_MELT3)
   End Select
 End Sub
 
@@ -182,29 +188,6 @@ Sub PrepareSnow (m As LevelMap, isfront As Integer, col As Integer, row As Integ
 		If row < MAP_HEIGHT - 1 Then SelectSnowSprite m, col, row + 1, hasrackets
 	End If
 End Sub
-	
-Function IsInSun (col As Integer, row As Integer, m As LevelMap)
-    Dim sx As Integer, ex As Integer
-    Dim bx As Integer
-
-    IsInSun = FALSE
-
-    If Not m.WithSun Then Exit Function
-
-    sx = Dodu.LevPos.x
-    ex = sx + SUN_SIZE - 1
-
-    bx = col * 11
-
-    ' Block must be entirely within the beam
-    If bx < sx Then Exit Function
-    If bx + 10 > ex Then Exit Function
-
-    ' Block must be the first obstacle in its column
-    If SunOcclusionY(m, col) <> row * 11 Then Exit Function
-
-    IsInSun = TRUE
-End Function
 
 Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
   If m.Topo(col, row) <> TILE_SNOW Then Exit Sub
