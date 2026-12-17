@@ -28,7 +28,12 @@ Const SLIP_AMOUNT% = 1
 '**
 '* The number of pixels of a block that need to be covered by
 '* the Sun for it to melt.
-Const SUN_THRESHOLD% = 10
+Const SUN_THRESHOLD% = 5
+
+'**
+'* The maximum horizontal distance (in px) between the player and the Sun.
+'* The Sun moves towards the player past this threshold.
+Const SUN_DISTANCE% = 30
 
 ' --------------------------
 ' Player

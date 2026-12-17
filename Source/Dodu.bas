@@ -146,6 +146,9 @@ Dim Shared LastMittens As Integer
 ' is PC or Gamebuino)
 Dim Shared ScreenOffset As Point
 
+' The (absolute) position of the Sun in the window
+Dim Shared SunPosition As Point
+
 ' --------------------------
 ' Other includes (declarations)
 ' --------------------------

@@ -129,7 +129,7 @@ Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
 End Sub
 
 Sub DrawSun (v As Viewport, m As LevelMap)
-    Dim sunp As Point, pl As Point, pr As Point
+    Dim pl As Point, pr As Point
     Dim sx As Integer, ex As Integer
     Dim c As Integer, y As Integer
     Dim x1 As Integer, x2 As Integer
@@ -137,17 +137,28 @@ Sub DrawSun (v As Viewport, m As LevelMap)
     Dim mask As _Unsigned Integer
 
     ' Sun position in level coordinates
-    sx = Dodu.LevPos.x
-    ex = sx + SUN_SIZE - 1
-
-    Point_Set sunp, sx - v.Pan.x, 0
+    Dim dx As Integer
+	Let dx = (Dodu.LevPos.x + PLAYER_WIDTH \ 2) _
+		- (SunPosition.x + SUN_SIZE \ 2)
+	
+	If dx > SUN_DISTANCE Then
+		Let SunPosition.x = SunPosition.x + dx - SUN_DISTANCE
+	ElseIf dx < -SUN_DISTANCE Then
+		Let SunPosition.x = SunPosition.x + dx + SUN_DISTANCE
+	End If
+	
+	Let sx = SunPosition.x
+	Let ex = sx + SUN_SIZE - 1
+	
+	'Point_Set SunPosition, sx - v.Pan.x, 0
+	Viewport_Print v, Point_ToString(SunPosition), PtOrigin, 3
 
     ' Iterate over intersecting map columns
-    For c = sx \ 11 To ex \ 11
+    For c = sx \ BLOCK_SIZE To ex \ BLOCK_SIZE
 
         ' Clip the beam to the current column
-        x1 = c * 11
-        x2 = x1 + 10
+        x1 = c * BLOCK_SIZE
+        x2 = x1 + BLOCK_SIZE - 1
 
         If x1 < sx Then x1 = sx
         If x2 > ex Then x2 = ex
@@ -174,7 +185,8 @@ Sub DrawSun (v As Viewport, m As LevelMap)
                 ColorSun, mask, DEPTH_SUN
         Next
     Next
-
+    Dim sunp As Point
+    Point_Set sunp, SunPosition.x - v.Pan.x, 0
     Viewport_PutSpriteSequence v, TRUE, _
         Sun, sunp, FALSE, DEPTH_SUN
 End Sub

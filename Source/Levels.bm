@@ -298,7 +298,7 @@ Function IsInSun (col As Integer, row As Integer, m As LevelMap)
     If Not m.WithSun Then Exit Function
 
     ' Left and right boundaries of the sun
-    Let sx = Dodu.LevPos.x
+    Let sx = SunPosition.x
     Let ex = sx + SUN_SIZE - 1
 
     Let bx = col * BLOCK_SIZE
