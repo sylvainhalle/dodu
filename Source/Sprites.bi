@@ -392,7 +392,15 @@ Declare Sub Viewport_PutSpriteSequence (v As Viewport, absolute As Integer, s As
 Declare Sub Viewport_SetFont (v As Viewport, font As _Unsigned Long)
 
 '**
-'* Sets a point as the center of the viewport
+'* Restricts a pan position p so that viewport v stays within the world
+'* boundaries. Along an axis where the world is smaller than the viewport,
+'* the pan is always 0.
+'**
+Declare Sub Viewport_ClampPan (v As Viewport, p As Point)
+
+'**
+'* Sets a point as the center of the viewport (clamped to the world
+'* boundaries).
 '**
 Declare Sub Viewport_SetCenter (v As Viewport, p As Point)
 

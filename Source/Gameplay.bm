@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -21,6 +21,8 @@ Sub TakeBlock (m As LevelMap, p As Square)
     Let m.Topo(p.col, p.row) = TILE_NOTHING
     Let Dodu.HasBlock = TRUE
     ClearSpriteSquare p
+	Ticker_Stop MeltingTickers(p.col, p.row)
+	Ticker_Reset MeltingTickers(p.col, p.row)
 End Sub
 
 Sub ThrowRope (m As LevelMap, p As Square, flipped As Integer)

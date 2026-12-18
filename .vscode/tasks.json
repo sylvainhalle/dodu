@@ -1,0 +1,145 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Dodu",
+            "detail": "Compile Dodu.bas with QB64pe",
+            "type": "process",
+            "command": "${userHome}/qb64pe/qb64pe",
+            "args": [
+                "-x",
+                "-m",
+                "${workspaceFolder}/Source/Dodu.bas",
+                "-o",
+                "${workspaceFolder}/Source/Dodu"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/Source"
+            },
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": {
+                "owner": "qb64pe",
+                "source": "QB64pe",
+                "severity": "error",
+                "fileLocation": [
+                    "autoDetect",
+                    "${workspaceFolder}/Source"
+                ],
+                "pattern": {
+                    "regexp": "^(.+?)\\x01? in line (\\d+) of (.+?) (?:auto-)?included\\b.*$",
+                    "message": 1,
+                    "line": 2,
+                    "file": 3
+                }
+            }
+        },
+        {
+            "label": "Run Dodu",
+            "detail": "Compile, then launch the game",
+            "type": "process",
+            "command": "${workspaceFolder}/Source/Dodu",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}/Source"
+            },
+            "dependsOn": "Build Dodu",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Dodu (dev, choose level)",
+            "detail": "Compile, then skip music, splash, intro and cutscenes",
+            "type": "process",
+            "command": "${workspaceFolder}/Source/Dodu",
+            "args": [
+                "--dev",
+                "--level",
+                "${input:level}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/Source"
+            },
+            "dependsOn": "Build Dodu",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Build Editor",
+            "detail": "Compile Editor.bas with QB64pe",
+            "type": "process",
+            "command": "${userHome}/qb64pe/qb64pe",
+            "args": [
+                "-x",
+                "-m",
+                "${workspaceFolder}/Source/Editor.bas",
+                "-o",
+                "${workspaceFolder}/Source/Editor"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}/Source"
+            },
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared",
+                "clear": true
+            },
+            "problemMatcher": {
+                "owner": "qb64pe",
+                "source": "QB64pe",
+                "severity": "error",
+                "fileLocation": [
+                    "autoDetect",
+                    "${workspaceFolder}/Source"
+                ],
+                "pattern": {
+                    "regexp": "^(.+?)\\x01? in line (\\d+) of (.+?) (?:auto-)?included\\b.*$",
+                    "message": 1,
+                    "line": 2,
+                    "file": 3
+                }
+            }
+        },
+        {
+            "label": "Run Editor",
+            "detail": "Compile, then launch the level editor",
+            "type": "process",
+            "command": "${workspaceFolder}/Source/Editor",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}/Source"
+            },
+            "dependsOn": "Build Editor",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "problemMatcher": []
+        }
+    ],
+    "inputs": [
+        {
+            "id": "level",
+            "type": "promptString",
+            "description": "Level to start at",
+            "default": "1"
+        }
+    ]
+}

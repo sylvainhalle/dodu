@@ -61,23 +61,30 @@ Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, has
 '**
 Declare Sub DrawThermometer (v As Viewport, layer As Integer)
 
-' Blocks
+' Regular blocks
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_B), ImgDir$ + "/level/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_W), ImgDir$ + "/level/BlockWhite.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_WATER), ImgDir$ + "/level/Water.png",11, 3, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Snow
 Dim Coffset As Point, Moffset As Point
 Point_Set Coffset, 0, -11
-
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_C), ImgDir$ + "/level/Snow_C.png",7, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_L), ImgDir$ + "/level/Snow_L.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_R), ImgDir$ + "/level/Snow_R.png",6, 2, TRUE, TRUE, Coffset, Coffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1), ImgDir$ + "/level/BlockMelting1.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Melting blocks
+Dim meltsq1 As Point, meltsq2 As Point, meltsq3 As Point
+Point_Set meltsq1, -4, -1
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1), ImgDir$ + "/level/BlockMelting1.png",2, 3, TRUE, TRUE, meltsq1, meltsq1, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2), ImgDir$ + "/level/BlockMelting2.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3), ImgDir$ + "/level/BlockMelting3.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1_COLD), ImgDir$ + "/level/BlockMelting1-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1_COLD), ImgDir$ + "/level/BlockMelting1-cold.png",5, 19, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2_COLD), ImgDir$ + "/level/BlockMelting2-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3_COLD), ImgDir$ + "/level/BlockMelting3-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+
+' Rope
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_M), ImgDir$ + "/level/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_E), ImgDir$ + "/level/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_H), ImgDir$ + "/level/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT

@@ -1,0 +1,51 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Dodu",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "./Dodu",
+            "cwd": "${workspaceFolder}/Source",
+            "preLaunchTask": "Build Dodu"
+        },
+        {
+            "name": "Run Dodu (dev, choose level)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "./Dodu --dev --level ${input:level}",
+            "cwd": "${workspaceFolder}/Source",
+            "preLaunchTask": "Build Dodu"
+        },
+        {
+            "name": "Run Editor",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "./Editor",
+            "cwd": "${workspaceFolder}/Source",
+            "preLaunchTask": "Build Editor"
+        },
+        {
+            "name": "Run Dodu (ask for arguments)",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "./Dodu ${input:gameArgs}",
+            "cwd": "${workspaceFolder}/Source",
+            "preLaunchTask": "Build Dodu"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "level",
+            "type": "promptString",
+            "description": "Level to start at",
+            "default": "1"
+        },
+        {
+            "id": "gameArgs",
+            "type": "promptString",
+            "description": "Arguments for Dodu",
+            "default": "--level 1 --dev --screen pc --scanlines vert"
+        }
+    ]
+}
