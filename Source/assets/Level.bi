@@ -76,11 +76,11 @@ SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",
 
 ' Melting blocks
 Dim meltsq1 As Point, meltsq2 As Point, meltsq3 As Point
-Point_Set meltsq1, -4, -1
+Point_Set meltsq1, -1, -5
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1), ImgDir$ + "/level/BlockMelting1.png",2, 3, TRUE, TRUE, meltsq1, meltsq1, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2), ImgDir$ + "/level/BlockMelting2.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3), ImgDir$ + "/level/BlockMelting3.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
-SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1_COLD), ImgDir$ + "/level/BlockMelting1-cold.png",5, 19, TRUE, FALSE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1_COLD), ImgDir$ + "/level/BlockMelting1-cold.png",5, 19, FALSE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2_COLD), ImgDir$ + "/level/BlockMelting2-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3_COLD), ImgDir$ + "/level/BlockMelting3-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 

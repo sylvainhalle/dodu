@@ -169,8 +169,8 @@ Sub DrawSun (v As Viewport, m As LevelMap)
         If x1 < sx Then x1 = sx
         If x2 > ex Then x2 = ex
 
-        ' Find the first obstacle in this column
-        ymax = SunOcclusionY(m, c)
+        ' Find the first obstacle in this column (in screen coordinates)
+        ymax = _Min(SunOcclusionY(m, c) - v.Pan.y, v.Size.y)
 
         ' Draw the clipped beam
         For y = SUN_SIZE \ 2 To ymax - 1

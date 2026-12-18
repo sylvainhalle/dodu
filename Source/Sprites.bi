@@ -394,7 +394,7 @@ Declare Sub Viewport_SetFont (v As Viewport, font As _Unsigned Long)
 '**
 '* Restricts a pan position p so that viewport v stays within the world
 '* boundaries. Along an axis where the world is smaller than the viewport,
-'* the pan is always 0.
+'* the world is centered (the pan is then negative).
 '**
 Declare Sub Viewport_ClampPan (v As Viewport, p As Point)
 

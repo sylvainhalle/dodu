@@ -252,7 +252,7 @@ End Sub
 Function SunOcclusionY (m As LevelMap, col As Integer)
     Dim row As Integer
 
-    Let SunOcclusionY = 256 ' Larger than any window height
+    Let SunOcclusionY = MAP_HEIGHT * BLOCK_SIZE ' Below any level
 
     If col < 0 Or col >= m.Width Then Exit Function
 

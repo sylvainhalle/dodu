@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -100,10 +100,10 @@ Sub TakeableSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
     If row < 1 Or row >= MAP_HEIGHT Then Exit Sub
 
     ' There must be a block beside Dodu
-    If Not IsWhiteBlockAt(col, row, m) Then Exit Sub
+    If Not (m.Topo(col, row) = TILE_BLOCK_W Or m.Topo(col, row) = TILE_BLOCK_MELTING1 Or m.Topo(col, row) = TILE_BLOCK_MELTING1_COLD) Then Exit Sub
 
     ' And no block may be resting on it
-    If IsWhiteBlockAt(col, row - 1, m) Then Exit Sub
+    If IsBlockAt(col, row - 1, m) Then Exit Sub
 
     Let p.col = col
     Let p.row = row

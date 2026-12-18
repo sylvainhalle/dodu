@@ -450,8 +450,17 @@ Sub Viewport_PutViewport (dst As Viewport, absolute As Integer, src As Viewport,
 End Sub
 
 Sub Viewport_ClampPan (v As Viewport, p As Point)
-    Let p.x = Clamp%(p.x, 0, _Max(0, v.WorldSize.x - v.Size.x))
-    Let p.y = Clamp%(p.y, 0, _Max(0, v.WorldSize.y - v.Size.y))
+    ' World smaller than the viewport: center it (negative pan)
+    If v.WorldSize.x < v.Size.x Then
+        Let p.x = (v.WorldSize.x - v.Size.x) \ 2
+    Else
+        Let p.x = Clamp%(p.x, 0, v.WorldSize.x - v.Size.x)
+    End If
+    If v.WorldSize.y < v.Size.y Then
+        Let p.y = (v.WorldSize.y - v.Size.y) \ 2
+    Else
+        Let p.y = Clamp%(p.y, 0, v.WorldSize.y - v.Size.y)
+    End If
 End Sub
 
 Sub Viewport_SetCenter (v As Viewport, p As Point)
