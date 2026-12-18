@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -214,6 +214,9 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockFragile.png',
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting1.png','egaLevelBlockMelting1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting2.png','egaLevelBlockMelting2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting3.png','egaLevelBlockMelting3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting1-cold.png','egaLevelBlockMelting1ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting2-cold.png','egaLevelBlockMelting2ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockMelting3-cold.png','egaLevelBlockMelting3ColdPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/BlockWhite.png','egaLevelBlockWhitePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Boots.png','egaLevelBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ega/level/Coffee.png','egaLevelCoffeePng'
@@ -874,6 +877,12 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting2Png")
         Case "ega/level/BlockMelting3.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting3Png")
+        case "ega/level/BlockMelting1-cold.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting1ColdPng")
+        case "ega/level/BlockMelting2-cold.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting2ColdPng")
+        case "ega/level/BlockMelting3-cold.png"
+            Let EmbeddedImage$ = _Embedded$("egaLevelBlockMelting3ColdPng")
         Case "ega/level/BlockWhite.png"
             Let EmbeddedImage$ = _Embedded$("egaLevelBlockWhitePng")
         Case "ega/level/Boots.png"

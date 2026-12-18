@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -75,6 +75,9 @@ SpriteSequence_InitEmbedded SprLevel(LVL_SNOW_M), ImgDir$ + "/level/Snow_M.png",
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1), ImgDir$ + "/level/BlockMelting1.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2), ImgDir$ + "/level/BlockMelting2.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3), ImgDir$ + "/level/BlockMelting3.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT1_COLD), ImgDir$ + "/level/BlockMelting1-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT2_COLD), ImgDir$ + "/level/BlockMelting2-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
+SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_MELT3_COLD), ImgDir$ + "/level/BlockMelting3-cold.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_M), ImgDir$ + "/level/Rope_M.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_E), ImgDir$ + "/level/Rope_E.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLevel(LVL_ROPE_H), ImgDir$ + "/level/Rope_H.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT

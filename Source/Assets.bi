@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -52,6 +52,9 @@ Const LVL_BLOCK_FRAGILE = 26
 Const LVL_BLOCK_MELT1 = 27
 Const LVL_BLOCK_MELT2 = 28
 Const LVL_BLOCK_MELT3 = 29
+Const LVL_BLOCK_MELT1_COLD = 30
+Const LVL_BLOCK_MELT2_COLD = 31
+Const LVL_BLOCK_MELT3_COLD = 32
 
 Dim Shared ColorHighlight As _Unsigned Long
 Dim Shared ColorHighlight2 As _Unsigned Long

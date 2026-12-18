@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -69,7 +69,7 @@ Function IsEmptyAt (col As Integer, row As Integer, l As LevelMap)
 End Function
 
 Function IsBlockAt (col As Integer, row As Integer, l As LevelMap)
-    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
+    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING1_COLD Or l.Topo(col, row) = TILE_BLOCK_MELTING2_COLD Then
         Let IsBlockAt = TRUE
     Else
         Let IsBlockAt = FALSE
@@ -102,7 +102,7 @@ Function IsRopeAt (col As Integer, row As Integer, l As LevelMap)
 End Function
 
 Function IsObstacleAt (col As Integer, row As Integer, l As LevelMap)
-    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_POLE Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
+    If l.Topo(col, row) = TILE_BLOCK_B Or l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_BLOCK_HOOK Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_POLE Or l.Topo(col, row) = TILE_BLOCK_MELTING1 Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING1_COLD Or l.Topo(col, row) = TILE_BLOCK_MELTING2_COLD Then
         Let IsObstacleAt = TRUE
     Else
         Let IsObstacleAt = FALSE
@@ -266,7 +266,7 @@ End Function
 	
 Function CanMelt% (col As Integer, row As Integer, l As LevelMap)
 	Let CanMelt = FALSE
-	If l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_MELTING1  Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Then
+	If l.Topo(col, row) = TILE_BLOCK_W Or l.Topo(col, row) = TILE_SNOW Or l.Topo(col, row) = TILE_BLOCK_MELTING1  Or l.Topo(col, row) = TILE_BLOCK_MELTING2 Or l.Topo(col, row) = TILE_BLOCK_MELTING3 Or l.Topo(col,row) = TILE_BLOCK_MELTING1_COLD Or l.Topo(col,row) = TILE_BLOCK_MELTING2_COLD Or l.Topo(col,row) = TILE_BLOCK_MELTING3_COLD Then
 		Let CanMelt = TRUE
 	End If
 End Function

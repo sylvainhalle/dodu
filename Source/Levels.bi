@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -48,6 +48,9 @@ Const TILE_BLOCK_FRAGILE = "="
 Const TILE_BLOCK_MELTING3 = "3"
 Const TILE_BLOCK_MELTING2 = "2"
 Const TILE_BLOCK_MELTING1 = "1"
+Const TILE_BLOCK_MELTING3_COLD = "6"
+Const TILE_BLOCK_MELTING2_COLD = "5"
+Const TILE_BLOCK_MELTING1_COLD = "4"
 
 Type Square
     col As Integer
