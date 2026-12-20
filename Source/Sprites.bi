@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -31,14 +31,23 @@ Let ImgMode = IMG_MODE_EGA ' EGA by default
 ' --------------------------
 ' Screen dimensions
 ' --------------------------
+
+' ** Screen dimensions for Gamebuino and PC versions.
 Const SCREEN_GAMEBUINO_X% = 80
 Const SCREEN_GAMEBUINO_Y% = 64
 Const SCREEN_PC_X% = 160
 Const SCREEN_PC_Y% = 128
+
+' ** Screen dimensions for the current platform.
 Dim Shared ScreenDims As Point
 Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
 Dim Shared ScreenActualDims As Point
 Point_Set ScreenActualDims, ScreenDims.x, ScreenDims.y
+
+' The offset to apply to screen coordinates (depending on whether screen size
+' is PC or Gamebuino)
+Dim Shared ScreenOffset As Point
+Point_Set ScreenOffset, 0, 0
 
 ' --------------------------
 ' Colors

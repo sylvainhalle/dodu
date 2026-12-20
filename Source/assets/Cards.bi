@@ -1,6 +1,6 @@
 '-----------------------------------------------------------------------------
 '    Dodu, an old-school QuickBasic game
-'    Copyright (C) 1994-2026  Sylvain HallÉ
+'    Copyright (C) 1994-2026  Sylvain Hallï¿½
 '
 '    This program is free software: you can redistribute it and/or modify
 '    it under the terms of the GNU General Public License as published by
@@ -16,6 +16,10 @@
 '    along with this program.  If not, see <https://www.gnu.org/licenses/>.
 '-----------------------------------------------------------------------------
 ' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
+
+' ** Card dimensions
+Const CARD_WIDTH% = 16
+Const CARD_HEIGHT% = 22
 
 Dim Shared SprCard As SpriteSequence
 Dim Shared SprCardsSuits(4) As SpriteSequence

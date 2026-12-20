@@ -142,10 +142,6 @@ Dim Shared LastTuque As Integer
 ' Whether Dodu has had mittens since the start of the game
 Dim Shared LastMittens As Integer
 
-' The offset to apply to screen coordinates (depending on whether screen size
-' is PC or Gamebuino)
-Dim Shared ScreenOffset As Point
-
 ' The (absolute) position of the Sun in the window
 Dim Shared SunPosition As Point
 
@@ -238,8 +234,10 @@ For argc = 1 To _CommandCount
                     Let CurrentLevel = Val(Command$(argc)) - 1
                 Case "width"
                     Point_Set ScreenDims, Val(Command$(argc)) - 1, ScreenDims.y
+                    Point_Set ScreenOffset, (SCREEN_PC_X - ScreenDims.x) \ 2, ScreenOffset.y
                 Case "height"
                     Point_Set ScreenDims, ScreenDims.x, Val(Command$(argc)) - 1
+                    Point_Set ScreenOffset, ScreenOffset.x, (SCREEN_PC_Y - ScreenDims.y) \ 2
                 Case "outfile"
                     Let CfgStereoTempfile = Command$(argc) + ".tmp.jpg"
                     Let CfgStereoOutfile = Command$(argc) + ".jpg"
@@ -267,6 +265,7 @@ For argc = 1 To _CommandCount
                             Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
                         Case "PC"
                             Point_Set ScreenDims, SCREEN_PC_X, SCREEN_PC_Y
+                            Point_Set ScreenOffset, (SCREEN_PC_X - SCREEN_GAMEBUINO_X) \ 2, (SCREEN_PC_Y - SCREEN_GAMEBUINO_Y) \ 2
                     End Select
                 Case "scanlines"
                     Select Case UCase$(Command$(argc))
@@ -275,7 +274,7 @@ For argc = 1 To _CommandCount
                         Case "VERT"
                             Let Scanlines = SCANLINES_VERT
                         Case "GRID"
-                            Let Scanlines = SCANLINES_GRID
+                            Let Scanlines = SCASNLINES_GRID
                     End Select
             End Select
     End Select
@@ -1345,7 +1344,7 @@ Sub DoPasswordInput (rst As RestorePoint)
     Point_Set ws, ScreenDims.x, 1000
     Viewport_Init_Default PwBuffer, ScreenDims, ws, IMG_DEPTH
     Viewport_Clear PwBuffer
-    Dim prlx As Point
+    Dim prlx As Point, scroffset As Point
     Point_Set prlx, 2, 2
     Viewport_SetBackground PwBuffer, Backgrounds(2), prlx
     Dim x As Integer, y As Integer, p As Point, q As Point
@@ -1367,7 +1366,7 @@ Sub DoPasswordInput (rst As RestorePoint)
         Point_Set down, 0, 4
         For y = 0 To 12
             For x = 0 To 3
-                Point_Set p, x * 18 + 5, y * 22
+                Point_Set p, ScreenOffset.x + x * (CARD_WIDTH + 2) + 5, ScreenOffset.y + y * CARD_HEIGHT
                 DisplayCard PwBuffer, FALSE, p, x * 13 + y
             Next
         Next
@@ -1377,14 +1376,14 @@ Sub DoPasswordInput (rst As RestorePoint)
         For n = 0 To selindex - 1
             Let scr = selection(n) Mod 13
             Let scc = selection(n) \ 13
-            Point_Set p, scc * 18 + 5, scr * 22
-            Point_Set q, p.x + 16, p.y + 22
+            Point_Set p, ScreenOffset.x + scc * (CARD_WIDTH + 2) + 5, ScreenOffset.y + scr * CARD_HEIGHT
+            Point_Set q, ScreenOffset.x + p.x + CARD_WIDTH, ScreenOffset.y + p.y + CARD_HEIGHT
             Viewport_Line PwBuffer, FALSE, p, q, ColorHighlight2, TRUE, FALSE, 1
         Next
 
         ' Show selected card
-        Point_Set p, coord_col * 18 + 5, coord_row * 22
-        Point_Set q, p.x + 16, p.y + 22
+        Point_Set p, ScreenOffset.x + coord_col * (CARD_WIDTH + 2) + 5, ScreenOffset.y + coord_row * CARD_HEIGHT
+        Point_Set q, ScreenOffset.x + p.x + CARD_WIDTH, ScreenOffset.y + p.y + CARD_HEIGHT
         Viewport_Line PwBuffer, FALSE, p, q, ColorHighlight, TRUE, FALSE, 1
 
         Viewport_Copy PwBuffer, MainScreen, EYE_NONE
@@ -1414,7 +1413,7 @@ Sub DoPasswordInput (rst As RestorePoint)
             Let moves = TRUE
         End If
         If moves Then
-            Point_Set p, coord_col * 18 + 5, coord_row * 22
+            Point_Set p, ScreenOffset.x + coord_col * (CARD_WIDTH + 2) + 5, ScreenOffset.y + coord_row * 22
             Viewport_ScrollCenter PwBuffer, p, 6
         End If
         If _KeyDown(KEY_ENTER) Then
