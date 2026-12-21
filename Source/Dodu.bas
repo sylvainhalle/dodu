@@ -266,6 +266,9 @@ For argc = 1 To _CommandCount
                         Case "PC"
                             Point_Set ScreenDims, SCREEN_PC_X, SCREEN_PC_Y
                             Point_Set ScreenOffset, (SCREEN_PC_X - SCREEN_GAMEBUINO_X) \ 2, (SCREEN_PC_Y - SCREEN_GAMEBUINO_Y) \ 2
+                        Case "SSD1306"
+                            Point_Set ScreenDims, SCREEN_SSD1306_X, SCREEN_SSD1306_Y
+                            Point_Set ScreenOffset, (SCREEN_SSD1306_X - SCREEN_GAMEBUINO_X) \ 2, (SCREEN_SSD1306_Y - SCREEN_GAMEBUINO_Y) \ 2
                     End Select
                 Case "scanlines"
                     Select Case UCase$(Command$(argc))

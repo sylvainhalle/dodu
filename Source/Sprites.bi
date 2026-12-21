@@ -32,15 +32,28 @@ Let ImgMode = IMG_MODE_EGA ' EGA by default
 ' Screen dimensions
 ' --------------------------
 
-' ** Screen dimensions for Gamebuino and PC versions.
+' ** Screen dimensions for Gamebuino, SSD1306 and PC versions.
 Const SCREEN_GAMEBUINO_X% = 80
 Const SCREEN_GAMEBUINO_Y% = 64
+Const SCREEN_SSD1306_X% = 128
+Const SCREEN_SSD1306_Y% = 64
 Const SCREEN_PC_X% = 160
 Const SCREEN_PC_Y% = 128
 
 ' ** Screen dimensions for the current platform.
 Dim Shared ScreenDims As Point
-Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
+Select Case ImgMode
+    Case IMG_MODE_CGA
+        Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
+    Case IMG_MODE_MCGA
+        Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
+    Case IMG_MODE_EGA
+        Point_Set ScreenDims, SCREEN_GAMEBUINO_X, SCREEN_GAMEBUINO_Y
+    Case IMG_MODE_HER
+        Point_Set ScreenDims, SCREEN_SSD1306_X, SCREEN_SSD1306_Y
+    Case IMG_MODE_TI83
+        Point_Set ScreenDims, SCREEN_PC_X, SCREEN_PC_Y
+End Select
 Dim Shared ScreenActualDims As Point
 Point_Set ScreenActualDims, ScreenDims.x, ScreenDims.y
 
