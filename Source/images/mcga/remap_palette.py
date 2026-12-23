@@ -10,6 +10,7 @@ reported and left untouched.
 import sys
 from pathlib import Path
 from PIL import Image
+from PIL.ExifTags import Base
 
 PALETTE = ["000000", "005500", "00aa00", "00ff00", "343434"]
 RGB = [tuple(bytes.fromhex(c)) for c in PALETTE]
@@ -38,7 +39,8 @@ def convert(path, dry_run):
     if not dry_run:
         new = Image.frombytes("P", rgba.size, bytes(out))
         new.putpalette([v for c in RGB for v in c])
-        new.save(path, bits=4, transparency=CLEAR)
+        new.getexif()[Base.UserComment] = 'VideoMode: MCGA'
+        new.save(path, bits=3, transparency=CLEAR)
     print(f"{'would convert' if dry_run else 'converted'} {path}"
           + (f" ({made_clear} opaque #343434 pixels become transparent)" if made_clear else ""))
     return True
