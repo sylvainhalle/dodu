@@ -28,34 +28,34 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Pizza_1.png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Pizza_2.png','cgaBackgroundsPizza2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Snow_2b.png','cgaBackgroundsSnow2bPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Veil.png','cgaBackgroundsVeilPng'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Card.gif','cgaCardsCardGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Clubs.gif','cgaCardsClubsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Diamonds.gif','cgaCardsDiamondsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_10.gif','cgaCardsDigit10Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_2.gif','cgaCardsDigit2Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_3.gif','cgaCardsDigit3Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_4.gif','cgaCardsDigit4Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_5.gif','cgaCardsDigit5Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_6.gif','cgaCardsDigit6Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_7.gif','cgaCardsDigit7Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_8.gif','cgaCardsDigit8Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_9.gif','cgaCardsDigit9Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_A.gif','cgaCardsDigitAGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_J.gif','cgaCardsDigitJGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_K.gif','cgaCardsDigitKGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_Q.gif','cgaCardsDigitQGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Hearts.gif','cgaCardsHeartsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Spades.gif','cgaCardsSpadesGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_0.gif','cgaCounterDg0Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_1.gif','cgaCounterDg1Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_2.gif','cgaCounterDg2Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_3.gif','cgaCounterDg3Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_4.gif','cgaCounterDg4Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_5.gif','cgaCounterDg5Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_6.gif','cgaCounterDg6Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_7.gif','cgaCounterDg7Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_8.gif','cgaCounterDg8Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_9.gif','cgaCounterDg9Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Card.png','cgaCardsCardGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Clubs.png','cgaCardsClubsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Diamonds.png','cgaCardsDiamondsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_10.png','cgaCardsDigit10Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_2.png','cgaCardsDigit2Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_3.png','cgaCardsDigit3Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_4.png','cgaCardsDigit4Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_5.png','cgaCardsDigit5Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_6.png','cgaCardsDigit6Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_7.png','cgaCardsDigit7Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_8.png','cgaCardsDigit8Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_9.png','cgaCardsDigit9Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_A.png','cgaCardsDigitAGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_J.png','cgaCardsDigitJGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_K.png','cgaCardsDigitKGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Digit_Q.png','cgaCardsDigitQGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Hearts.png','cgaCardsHeartsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Spades.png','cgaCardsSpadesGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_0.png','cgaCounterDg0Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_1.png','cgaCounterDg1Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_2.png','cgaCounterDg2Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_3.png','cgaCounterDg3Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_4.png','cgaCounterDg4Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_5.png','cgaCounterDg5Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_6.png','cgaCounterDg6Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_7.png','cgaCounterDg7Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_8.png','cgaCounterDg8Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/counter/Dg_9.png','cgaCounterDg9Gif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_0.png','cgaCutscenesCutscene0Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_0_160.png','cgaCutscenesCutscene0160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_1.png','cgaCutscenesCutscene1Png'
@@ -368,34 +368,34 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Digits.png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Pizza_1.png','mcgaBackgroundsPizza1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Pizza_2.png','mcgaBackgroundsPizza2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Veil.png','mcgaBackgroundsVeilPng'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Card.gif','mcgaCardsCardGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Clubs.gif','mcgaCardsClubsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Diamonds.gif','mcgaCardsDiamondsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_10.gif','mcgaCardsDigit10Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_2.gif','mcgaCardsDigit2Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_3.gif','mcgaCardsDigit3Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_4.gif','mcgaCardsDigit4Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_5.gif','mcgaCardsDigit5Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_6.gif','mcgaCardsDigit6Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_7.gif','mcgaCardsDigit7Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_8.gif','mcgaCardsDigit8Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_9.gif','mcgaCardsDigit9Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_A.gif','mcgaCardsDigitAGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_J.gif','mcgaCardsDigitJGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_K.gif','mcgaCardsDigitKGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_Q.gif','mcgaCardsDigitQGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Hearts.gif','mcgaCardsHeartsGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Spades.gif','mcgaCardsSpadesGif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_0.gif','mcgaCounterDg0Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_1.gif','mcgaCounterDg1Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_2.gif','mcgaCounterDg2Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_3.gif','mcgaCounterDg3Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_4.gif','mcgaCounterDg4Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_5.gif','mcgaCounterDg5Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_6.gif','mcgaCounterDg6Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_7.gif','mcgaCounterDg7Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_8.gif','mcgaCounterDg8Gif'
-$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_9.gif','mcgaCounterDg9Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Card.png','mcgaCardsCardGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Clubs.png','mcgaCardsClubsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Diamonds.png','mcgaCardsDiamondsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_10.png','mcgaCardsDigit10Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_2.png','mcgaCardsDigit2Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_3.png','mcgaCardsDigit3Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_4.png','mcgaCardsDigit4Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_5.png','mcgaCardsDigit5Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_6.png','mcgaCardsDigit6Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_7.png','mcgaCardsDigit7Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_8.png','mcgaCardsDigit8Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_9.png','mcgaCardsDigit9Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_A.png','mcgaCardsDigitAGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_J.png','mcgaCardsDigitJGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_K.png','mcgaCardsDigitKGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Digit_Q.png','mcgaCardsDigitQGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Hearts.png','mcgaCardsHeartsGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Spades.png','mcgaCardsSpadesGif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_0.png','mcgaCounterDg0Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_1.png','mcgaCounterDg1Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_2.png','mcgaCounterDg2Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_3.png','mcgaCounterDg3Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_4.png','mcgaCounterDg4Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_5.png','mcgaCounterDg5Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_6.png','mcgaCounterDg6Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_7.png','mcgaCounterDg7Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_8.png','mcgaCounterDg8Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_9.png','mcgaCounterDg9Gif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Coffee.png','mcgaLevelCoffeePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Cookie.png','mcgaLevelCookiePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Pole.png','mcgaLevelPolePng'
@@ -507,61 +507,61 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsSnow2bPng")
         Case "cga/backgrounds/Veil.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsVeilPng")
-        Case "cga/cards/Card.gif"
+        Case "cga/cards/Card.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsCardGif")
-        Case "cga/cards/Clubs.gif"
+        Case "cga/cards/Clubs.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsClubsGif")
-        Case "cga/cards/Diamonds.gif"
+        Case "cga/cards/Diamonds.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDiamondsGif")
-        Case "cga/cards/Digit_10.gif"
+        Case "cga/cards/Digit_10.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit10Gif")
-        Case "cga/cards/Digit_2.gif"
+        Case "cga/cards/Digit_2.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit2Gif")
-        Case "cga/cards/Digit_3.gif"
+        Case "cga/cards/Digit_3.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit3Gif")
-        Case "cga/cards/Digit_4.gif"
+        Case "cga/cards/Digit_4.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit4Gif")
-        Case "cga/cards/Digit_5.gif"
+        Case "cga/cards/Digit_5.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit5Gif")
-        Case "cga/cards/Digit_6.gif"
+        Case "cga/cards/Digit_6.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit6Gif")
-        Case "cga/cards/Digit_7.gif"
+        Case "cga/cards/Digit_7.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit7Gif")
-        Case "cga/cards/Digit_8.gif"
+        Case "cga/cards/Digit_8.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit8Gif")
-        Case "cga/cards/Digit_9.gif"
+        Case "cga/cards/Digit_9.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit9Gif")
-        Case "cga/cards/Digit_A.gif"
+        Case "cga/cards/Digit_A.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitAGif")
-        Case "cga/cards/Digit_J.gif"
+        Case "cga/cards/Digit_J.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitJGif")
-        Case "cga/cards/Digit_K.gif"
+        Case "cga/cards/Digit_K.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitKGif")
-        Case "cga/cards/Digit_Q.gif"
+        Case "cga/cards/Digit_Q.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitQGif")
-        Case "cga/cards/Hearts.gif"
+        Case "cga/cards/Hearts.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsHeartsGif")
-        Case "cga/cards/Spades.gif"
+        Case "cga/cards/Spades.png"
             Let EmbeddedImage$ = _Embedded$("cgaCardsSpadesGif")
-        Case "cga/counter/Dg_0.gif"
+        Case "cga/counter/Dg_0.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg0Gif")
-        Case "cga/counter/Dg_1.gif"
+        Case "cga/counter/Dg_1.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg1Gif")
-        Case "cga/counter/Dg_2.gif"
+        Case "cga/counter/Dg_2.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg2Gif")
-        Case "cga/counter/Dg_3.gif"
+        Case "cga/counter/Dg_3.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg3Gif")
-        Case "cga/counter/Dg_4.gif"
+        Case "cga/counter/Dg_4.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg4Gif")
-        Case "cga/counter/Dg_5.gif"
+        Case "cga/counter/Dg_5.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg5Gif")
-        Case "cga/counter/Dg_6.gif"
+        Case "cga/counter/Dg_6.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg6Gif")
-        Case "cga/counter/Dg_7.gif"
+        Case "cga/counter/Dg_7.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg7Gif")
-        Case "cga/counter/Dg_8.gif"
+        Case "cga/counter/Dg_8.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg8Gif")
-        Case "cga/counter/Dg_9.gif"
+        Case "cga/counter/Dg_9.png"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg9Gif")
         Case "cga/cutscenes/Cutscene_0.png"
             Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene0Png")
@@ -1181,61 +1181,61 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsPizza2Png")
         Case "mcga/backgrounds/Veil.png"
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsVeilPng")
-        Case "mcga/cards/Card.gif"
+        Case "mcga/cards/Card.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsCardGif")
-        Case "mcga/cards/Clubs.gif"
+        Case "mcga/cards/Clubs.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsClubsGif")
-        Case "mcga/cards/Diamonds.gif"
+        Case "mcga/cards/Diamonds.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDiamondsGif")
-        Case "mcga/cards/Digit_10.gif"
+        Case "mcga/cards/Digit_10.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit10Gif")
-        Case "mcga/cards/Digit_2.gif"
+        Case "mcga/cards/Digit_2.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit2Gif")
-        Case "mcga/cards/Digit_3.gif"
+        Case "mcga/cards/Digit_3.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit3Gif")
-        Case "mcga/cards/Digit_4.gif"
+        Case "mcga/cards/Digit_4.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit4Gif")
-        Case "mcga/cards/Digit_5.gif"
+        Case "mcga/cards/Digit_5.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit5Gif")
-        Case "mcga/cards/Digit_6.gif"
+        Case "mcga/cards/Digit_6.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit6Gif")
-        Case "mcga/cards/Digit_7.gif"
+        Case "mcga/cards/Digit_7.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit7Gif")
-        Case "mcga/cards/Digit_8.gif"
+        Case "mcga/cards/Digit_8.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit8Gif")
-        Case "mcga/cards/Digit_9.gif"
+        Case "mcga/cards/Digit_9.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit9Gif")
-        Case "mcga/cards/Digit_A.gif"
+        Case "mcga/cards/Digit_A.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitAGif")
-        Case "mcga/cards/Digit_J.gif"
+        Case "mcga/cards/Digit_J.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitJGif")
-        Case "mcga/cards/Digit_K.gif"
+        Case "mcga/cards/Digit_K.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitKGif")
-        Case "mcga/cards/Digit_Q.gif"
+        Case "mcga/cards/Digit_Q.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitQGif")
-        Case "mcga/cards/Hearts.gif"
+        Case "mcga/cards/Hearts.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsHeartsGif")
-        Case "mcga/cards/Spades.gif"
+        Case "mcga/cards/Spades.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsSpadesGif")
-        Case "mcga/counter/Dg_0.gif"
+        Case "mcga/counter/Dg_0.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg0Gif")
-        Case "mcga/counter/Dg_1.gif"
+        Case "mcga/counter/Dg_1.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg1Gif")
-        Case "mcga/counter/Dg_2.gif"
+        Case "mcga/counter/Dg_2.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg2Gif")
-        Case "mcga/counter/Dg_3.gif"
+        Case "mcga/counter/Dg_3.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg3Gif")
-        Case "mcga/counter/Dg_4.gif"
+        Case "mcga/counter/Dg_4.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg4Gif")
-        Case "mcga/counter/Dg_5.gif"
+        Case "mcga/counter/Dg_5.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg5Gif")
-        Case "mcga/counter/Dg_6.gif"
+        Case "mcga/counter/Dg_6.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg6Gif")
-        Case "mcga/counter/Dg_7.gif"
+        Case "mcga/counter/Dg_7.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg7Gif")
-        Case "mcga/counter/Dg_8.gif"
+        Case "mcga/counter/Dg_8.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg8Gif")
-        Case "mcga/counter/Dg_9.gif"
+        Case "mcga/counter/Dg_9.png"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg9Gif")
         Case "mcga/level/Coffee.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelCoffeePng")
