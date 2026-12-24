@@ -133,9 +133,6 @@ Ticker_Init WalkingTicker, Ceil%(1 / WALKING_SPEED), 1, TRUE
 ' The current level being played
 Dim Shared CurrentLevel As Integer
 
-' The last level successfully completed by the player
-Dim Shared LastLevel As Integer
-
 ' Whether Dodu has had a tuque since the start of the game
 Dim Shared LastTuque As Integer
 
@@ -171,7 +168,6 @@ LoadPasswords
 ' --------------------------
 
 Let CurrentLevel = 0
-Let LastLevel = -1
 Let LastTuque = FALSE
 Let LastMittens = FALSE
 Let Dodu.HasBlock = FALSE
@@ -277,7 +273,7 @@ For argc = 1 To _CommandCount
                         Case "VERT"
                             Let Scanlines = SCANLINES_VERT
                         Case "GRID"
-                            Let Scanlines = SCASNLINES_GRID
+                            Let Scanlines = SCANLINES_GRID
                     End Select
             End Select
     End Select
@@ -372,7 +368,6 @@ Sub MainLoop
             Else
                 Viewport_Wait ImgBuffer, MainScreen, 0.7, FPS
             End If
-            Let LastLevel = CurrentLevel
             Let CurrentLevel = CurrentLevel + 1
             Let LastMittens = Dodu.HasMittens
             Let LastTuque = Dodu.HasTuque

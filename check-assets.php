@@ -6,6 +6,7 @@ $modes = ["cga"];//, "mcga", "her"];
 // Process command line arguments
 $to_set = "";
 $copy = false;
+$toloc = false;
 $dryrun = false;
 foreach ($argv as $arg)
 {
@@ -13,6 +14,9 @@ foreach ($argv as $arg)
 	{
 		case "--copy":
 				$copy = true;
+				break;
+		case "--toloc":
+				$toloc = true;
 				break;
 		case "--dryrun":
 				$dryrun = true;
@@ -72,7 +76,8 @@ $fallbacks = array(
 	"her" => array("cga", "ega"),
 	"mcga" => array("her", "cga", "ega"),
 );
-
+if (!$toloc)
+	mkdir("/tmp/sprites");
 foreach ($referenceAssets as $asset) {
     $missing = [];
     $wrong = [];
@@ -88,13 +93,19 @@ foreach ($referenceAssets as $asset) {
             	{
             		if (is_file("$root/$fbmode/$asset"))
             		{
+            			$asefile = str_replace("png", "ase", $asset);
+            			$target_file = $toloc ? "$root/$mode/$asset" : "/tmp/sprites/".basename($asset);
             			if ($dryrun)
             			{
-            				echo sprintf("%s -> %s\n", "$root/$fbmode/$asset", "$root/$mode/$asset");
+            				echo sprintf("%s -> %s\n", "$root/$fbmode/$asset", $target_file);
             			}
             			else
             			{
-            				copy("$root/$fbmode/$asset", "$root/$mode/$asset");
+            				copy("$root/$fbmode/$asset", $target_file);
+            				if (file_exists("$root/$fbmode/$asefile"))
+            				{
+            					copy("$root/$fbmode/$asefile", str_replace("png", "ase", $target_file));
+            				}
             			}
             			break;
             		}
