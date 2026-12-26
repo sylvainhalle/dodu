@@ -18,7 +18,8 @@
 ' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
 ' Music
-_MIDISoundBank ("/usr/share/sounds/sf2/default-GM.sf2")
+'_MIDISoundBank ("/usr/share/sounds/sf2/default-GM.sf2")
+_MIDISoundBank ("/usr/share/sounds/sf2/OPL-3_FM_128M.sf2")
 
 Dim Shared Audio As SoundPlayer
 SoundPlayer_Init Audio

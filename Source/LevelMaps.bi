@@ -193,7 +193,7 @@ Data "x"
 Data "first_mitts"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
-Data -1
+Data 0
 Data "@                             "
 Data "@                             "
 Data "@                             "
@@ -208,7 +208,7 @@ Data "x"
 Data "the_island"
 Data 11, 0, -1, 7
 Data 2, 2, 0, 0
-Data -1
+Data 0
 Data "      @                                    "
 Data "     @@                                    "
 Data "    @@@                                   @"
@@ -219,7 +219,7 @@ Data "x"
 Data "the_wall"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
-Data -1
+Data 0
 Data "@                @"
 Data "@                @"
 Data "@                @"
@@ -238,7 +238,7 @@ Data "x"
 Data "go_for_it"
 Data 17, 0, -1, 7
 Data 2, 2, 0, 0
-Data -1
+Data 0
 Data "@                                  @"
 Data "@                                  @"
 Data "@                                  @"
