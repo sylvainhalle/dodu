@@ -14,7 +14,9 @@
   Declare Sub Name (...)
   ```
   Declare lines mirror the actual .bm signatures (QB64 ignores non-library Declares, so stale ones don't cause errors — keep them in sync by hand).
-- Images (Dec 2026): all graphics are embedded with `$Embed` in assets/Images.bm. Each image is keyed by its path relative to images/ (e.g. `"ega/level/Pole.png"`); handle = that path in camelCase with separators dropped (`egaLevelPolePng`). `EmbeddedImage$(key)` maps key → `_Embedded$("handle")`; loaders are `SpriteSequence_InitEmbedded` and `BitmapFont_LoadEmbedded` (`_LoadImage(..., "memory")`). `ImgDir$` is just the video-mode folder name (`ImgMode$`). Adding an image = one `$Embed` line + one `Case` in Images.bm.
+- Images (Dec 2026): all graphics are embedded with `$Embed` in assets/Images.bm. Each image is keyed by its path relative to images/ (e.g. `"ega/level/Pole.png"`); handle = that path in camelCase with separators dropped (`egaLevelPolePng`). `EmbeddedImage$(key)` maps key → `_Embedded$("handle")`; loaders are `SpriteSequence_InitEmbedded` and `BitmapFont_LoadEmbedded` (`_LoadImage(..., "memory")`). `ImgDir$` is just the video-mode folder name (`ImgMode$`).
+- `assets/Images.bm` is generated (since 26 Dec 2026): never edit it by hand. Run `php images/generate-embeds.php` from Source/ after adding an image or a reference to one. It finds the images from `ImgDir$ + "/..."` (optionally `+ SizeSuffix`) and literal `"ega/..."` strings in the .bas/.bi/.bm files, uses `./images/...` paths, embeds a PNG in place of a GIF of the same name (and vice versa), and lists the missing images per mode. Options: `--check`, `--strict`, `--missing`.
+- Helper scripts: PHP preferred over Python.
 
 ---
 

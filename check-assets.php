@@ -1,14 +1,16 @@
 <?php
 $root = __DIR__ . "/Source/images";
-$reference = "ega";
-$modes = ["cga"];//, "mcga", "her"];
+$reference = "mcga";
+$modes = ["her"];//, "mcga", "her"];
 
-// Process command line arguments
+// Process command line arguments. The reference and the modes to check can be
+// given there instead of above, e.g.: check-assets.php --reference=ega cga mcga
 $to_set = "";
 $copy = false;
 $toloc = false;
 $dryrun = false;
-foreach ($argv as $arg)
+$arg_modes = [];
+foreach (array_slice($argv, 1) as $arg)
 {
 	switch ($arg)
 	{
@@ -21,7 +23,22 @@ foreach ($argv as $arg)
 		case "--dryrun":
 				$dryrun = true;
 				break;
+		default:
+				if (preg_match('/^--reference=(\w+)$/', $arg, $matches))
+					$reference = $matches[1];
+				elseif (preg_match('/^\w+$/', $arg))
+					$arg_modes[] = $arg;
+				else
+					exit("Unknown argument: $arg\n");
+				break;
 	}
+}
+if ($arg_modes)
+	$modes = $arg_modes;
+foreach (array_merge([$reference], $modes) as $mode)
+{
+	if (!is_dir("$root/$mode"))
+		exit("Unknown video mode: $mode\n");
 }
 
 function getAssets(string $directory): array
@@ -60,13 +77,35 @@ function getAssets(string $directory): array
     return $assets;
 }
 
+/**
+ * Returns the video mode written in the comment of a PNG file ("VideoMode: CGA"),
+ * in lowercase, or an empty string if there is none.
+ */
+function getVideoMode(string $filename): string
+{
+    $data = file_get_contents($filename);
+    $pos = 8; // Skip the PNG signature
+    while ($pos + 8 <= strlen($data)) {
+        $length = unpack("N", substr($data, $pos, 4))[1];
+        $type = substr($data, $pos + 4, 4);
+        if ($type === "tEXt" || $type === "iTXt") {
+            $text = substr($data, $pos + 8, $length);
+            if (preg_match('/^comment\0.*?Mode:\s*(\w+)/is', $text, $matches)) {
+                return strtolower($matches[1]);
+            }
+        }
+        $pos += $length + 12;
+    }
+    return "";
+}
+
 $referenceAssets = getAssets("$root/$reference");
 $missingCount = array_fill_keys($modes, 0);
 $wrongCount = array_fill_keys($modes, 0);
 
 printf("%-45s", "Asset");
 foreach ($modes as $mode) {
-    printf(" %-6s", strtoupper($mode));
+    printf(" %-7s", strtoupper($mode));
 }
 echo "\n", str_repeat("-", 70), "\n";
 
@@ -76,7 +115,7 @@ $fallbacks = array(
 	"her" => array("cga", "ega"),
 	"mcga" => array("her", "cga", "ega"),
 );
-if (!$toloc)
+if ($copy && !$toloc && !$dryrun && !is_dir("/tmp/sprites"))
 	mkdir("/tmp/sprites");
 foreach ($referenceAssets as $asset) {
     $missing = [];
@@ -119,16 +158,12 @@ foreach ($referenceAssets as $asset) {
         }
         else
         {
-        	if (!$missing)
+        	// The comment in the file must name the folder's video mode
+        	if (getVideoMode("$root/$mode/$asset") !== $mode)
         	{
-				$modeline = exec(sprintf("identify -verbose \"%s\" | grep -i Mode", "$root/$mode/$asset"));
-				list($dummy, $mode) = explode(":", $modeline);
-				if (trim(strtolower($mode)) !== $mode)
-				{
-					$wrongCount[$mode]++;
-					$wrong[$mode] = true;
-				}
-			}
+        		$wrongCount[$mode]++;
+        		$wrong[$mode] = true;
+        	}
         }
     }
 
@@ -153,9 +188,10 @@ echo "\nSummary:\n";
 
 foreach ($modes as $mode) {
     printf(
-        "  %-5s: %d / %d missing\n",
+        "  %-5s: %d missing, %d wrong, out of %d\n",
         strtoupper($mode),
         $missingCount[$mode],
+        $wrongCount[$mode],
         count($referenceAssets)
     );
 }

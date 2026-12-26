@@ -35,6 +35,23 @@ Const SUN_THRESHOLD% = 5
 '* The Sun moves towards the player past this threshold.
 Const SUN_DISTANCE% = 30
 
+' Number of frames between ticks of the thermometer...
+
+' ...during normal gameplay
+Const THERMO_TICK_NORMAL% = 100
+
+' ...when Dodu wears a tuque
+Const THERMO_TICK_NORMAL_TUQUE% = 150
+
+' ...when Dodu holds a block
+Const THERMO_TICK_FAST% = 35
+
+' ...when Dodu holds a block with mittens
+Const THERMO_TICK_FAST_MITTENS% = 70
+
+' ...?
+Const THERMO_TICK_STEPS% = 10
+
 ' --------------------------
 ' Player
 ' --------------------------
@@ -65,6 +82,9 @@ End Type
 ' Game state
 Dim Shared Dodu As Player, DoduPast As Player
 
+' Array of tickers keeping track of melting blocks
+Dim Shared MeltingTickers(MAP_HEIGHT, MAP_WIDTH) As Ticker
+
 '**
 '* Removes the block at square p from the map and gives it to the player.
 '**
@@ -81,11 +101,6 @@ Declare Sub TakeTuque(m As LevelMap, p As Square)
 '* The mittens slow down the thermometer when the player carries a block.
 '**
 Declare Sub TakeMittens (m As LevelMap, p As Square)
-
-'**
-'* Removes the hook at square p from the map and adds a backpack to the player.
-'**
-Declare Sub TakeBackpack (m As LevelMap, p As Square)
 
 '**
 '* Removes the cookie at square p from the map and raises the player's
@@ -121,6 +136,12 @@ Declare Sub ThrowRope (m As LevelMap, p As Square, flipped As Integer)
 '* square.
 '**
 Declare Sub DeployRope (m As LevelMap, p As Square)
+
+'**
+'* Pulls back the rope attached to the hook block at square hook_p, towards
+'* the player standing on square feet_p.
+'**
+Declare Sub PullRope (m As LevelMap, hook_p As Square, feet_p As Square, flipped As Integer)
 
 '**
 '* Resets a player to its initial state: full temperature, no block,

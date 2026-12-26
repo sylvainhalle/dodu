@@ -155,6 +155,9 @@ Declare Sub Point_Subtract (p1 As Point, vector As Point)
 '**
 Dim Shared PtOrigin As Point: Point_Set PtOrigin, 0, 0
 
+' The "unit" point, defined here as it is repeatedly used
+Dim Shared PtUnit As Point: Point_Set PtUnit, 1, 1
+
 ' }}}
 
 '**
@@ -379,7 +382,7 @@ Declare Sub Viewport_LineC (v As Viewport, absolute As Integer, x1 As Integer, y
 '**
 '* Equivalent of the LINE command for a viewport.
 '**
-Declare Sub Viewport_LineS (v As Viewport, absolute As Integer, x1 As Integer, y1 As Integer, x2 As Integer, y2 As Integer, clr As Long, style As Long, layer As Integer)
+Declare Sub Viewport_LineS (v As Viewport, absolute As Integer, p1 As Point, p2 As Point, clr As Long, style As Long, layer As Integer)
 
 
 '**
@@ -475,5 +478,9 @@ Declare Sub Viewport_FadeOut (v As Viewport, numticks As Integer)
 '* Asks the viewport to wait a number of frames.
 '**
 Declare Sub Viewport_Wait (src As Viewport, dst As Viewport, dur As Single, fps As Integer)
+
+' The window, and the buffer where each frame is drawn. Each program sets up
+' its own with Viewport_Init.
+Dim Shared MainScreen As Viewport, ImgBuffer As Viewport
 
 ' }}}

@@ -42,12 +42,15 @@ Const DEPTH_CONTROLS% = 3
 Const DEPTH_KEYS% = 3
 Const DEPTH_SUN% = 1
 
+' The sprite displayed on each square of the current level, for each depth
+Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
+
 Declare Sub PrepareLevel (m As LevelMap, isfront As Integer)
 Declare Sub DrawLevel (v As Viewport, m As LevelMap, isfront As Integer)
 Declare Sub SetSpriteSquare (m As LevelMap, isfront As Integer, col As Integer, row As Integer, e As String)
 Declare Sub ClearSpriteSquare (s As Square)
 Declare Sub PrepareRope (m As LevelMap, col As Integer, row As Integer)
-Declare Sub PrepareSnow (m As LevelMap, col As Integer, row As Integer, hasrackets As Integer)
+Declare Sub PrepareSnow (m As LevelMap, isfront As Integer, col As Integer, row As Integer, hasrackets As Integer)
 Declare Sub DrawPlayer (v As Viewport, seqs() As SpriteSequence)
 Declare Sub DrawMinimap (v As Viewport, m As LevelMap)
 Declare Sub HighlightBlock (v As Viewport, m As LevelMap, s As Square, c As _Unsigned Long)
@@ -60,6 +63,11 @@ Declare Sub SelectSnowSprite (m As LevelMap, col As Integer, row As Integer, has
 '* layer. The mercury flashes blue and red when the temperature is 2 or less.
 '**
 Declare Sub DrawThermometer (v As Viewport, layer As Integer)
+
+'**
+'* Draws the Sun and its rays, at position SunPosition.
+'**
+Declare Sub DrawSun (v As Viewport, m As LevelMap)
 
 ' Regular blocks
 SpriteSequence_InitEmbedded SprLevel(LVL_BLOCK_B), ImgDir$ + "/level/BlockBlue.png",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT

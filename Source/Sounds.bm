@@ -27,6 +27,15 @@ Sub SoundPlayer_Init (sp As SoundPlayer)
     Next
 End Sub
 
+Sub SoundPlayer_SetSoundBank (bank As Integer)
+    Select Case bank
+    	Case SNG_SOUNDBANK_GENERIC
+    			_MIDISoundBank ("/usr/share/sounds/sf2/default-GM.sf2")
+    	Case SNG_SOUNDBANK_OPL3
+    			_MIDISoundBank ("/usr/share/sounds/sf2/OPL-3_FM_128M.sf2")
+    End Select
+End Sub
+
 Sub SoundPlayer_AddSong (sp As SoundPlayer, index As Integer, ptr As _Unsigned Long, vol As Single)
     Let sp.Songs(index) = ptr
     _SndVol ptr, vol

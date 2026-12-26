@@ -20,7 +20,6 @@
 ' Dimensions
 Const PLAYER_HEIGHT% = 33
 Const PLAYER_WIDTH% = 19
-Const BLOCK_SIZE% = 11
 Const MINI_BLOCK_SIZE% = 6
 
 Const SPR_NOT_WALKING = 0

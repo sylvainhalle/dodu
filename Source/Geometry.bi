@@ -27,7 +27,7 @@ End Type
 
 Declare Function Interval_ToString$(i As Interval)
 
-Declare Sub GroundFootprint(side As Integer, lp As Point, threshold As Integer, interval As Integer)
+Declare Sub GroundFootprint(side As Integer, lp As Point, threshold As Integer, interval As Interval)
 
 Declare Function IsSupported% (i As Interval, row As Integer, m As LevelMap)
 
@@ -77,6 +77,16 @@ Declare Sub MittensSquare (side As Integer, lp As Point, m As LevelMap, p As Squ
 Declare Sub TuqueSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
 
 '**
+'* Determines if a square contains a hook to pick up.
+'**
+Declare Sub RopeSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
+
+'**
+'* Determines if a square contains boots.
+'**
+Declare Sub BootsSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
+
+'**
 '* Determines if a square contains a cookie.
 '**
 Declare Sub CookieSquare (side As Integer, lp As Point, m As LevelMap, p As Square)
@@ -115,4 +125,4 @@ Declare Sub GrappleSquare (side As Integer, lp As Point, backpack As Integer, pu
 '* Returns TRUE if the player at level position lp is standing on a block
 '* (checks both feet against the row directly below the player).
 '**
-Declare Function IsOnGround% (lp As Point, m As LevelMap)
+Declare Function IsOnGround% (side As Integer, lp As Point, m As LevelMap)

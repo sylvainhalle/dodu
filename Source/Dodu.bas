@@ -26,34 +26,14 @@ $Console
 ' Includes (declarations)
 ' --------------------------
 '$IncludeOnce
-'$Include:'Utils.bi'
+'$Include:'Common.bi'
 
 ' --------------------------
 ' Program constants (configurable at compile time)
 ' --------------------------
 
-' Frame rate
-Const FPS% = 25
-
 ' Window scaling factor
 Const SCALE% = 6
-
-' Number of frames between ticks of the thermometer...
-
-' ...during normal gameplay
-Const THERMO_TICK_NORMAL% = 100
-
-' ...when Dodu wears a tuque
-Const THERMO_TICK_NORMAL_TUQUE% = 150
-
-' ...when Dodu holds a block
-Const THERMO_TICK_FAST% = 35
-
-' ...when Dodu holds a block with mittens
-Const THERMO_TICK_FAST_MITTENS% = 70
-
-' ...?
-Const THERMO_TICK_STEPS% = 10
 
 ' Number of frames during which Dodu is slipping when he stops walking
 Const SLIP_TICK_STEPS% = 6
@@ -70,28 +50,11 @@ Const PANBACK_STEPS% = 8
 ' Temperature threshold when Dodu starts freezing
 Const THERMO_FREEZING% = 3
 
-' Number of screen pixels per frame Dodu moves when walking on normal ground
-Const WALKING_SPEED# = 1
-
 ' Number of screen pixels per frame Dodu moves when walking in snow
 Const WALKING_SPEED_SNOW# = 0.5
 
 ' Number of *seconds* it takes for a melting block to change state
 Const MELTING_TIME% = 3
-
-' --------------------------
-' "Semi-constants"
-' Since QB does not allow non-primitive constants, these values
-' are defined as shared variables but are not expected to be changed
-' --------------------------
-
-' The "unit" point, defined here as it is repeatedly used
-Dim Shared PtUnit As Point
-Point_Set PtUnit, 1, 1
-
-' Position of level number on screen
-Dim Shared PtLevelNb As Point
-Point_Set PtLevelNb, 2, 20
 
 ' --------------------------
 ' Configurable parameters (at runtime)
@@ -130,31 +93,11 @@ Dim dummy As String
 Dim Shared WalkingTicker As Ticker
 Ticker_Init WalkingTicker, Ceil%(1 / WALKING_SPEED), 1, TRUE
 
-' The current level being played
-Dim Shared CurrentLevel As Integer
-
 ' Whether Dodu has had a tuque since the start of the game
 Dim Shared LastTuque As Integer
 
 ' Whether Dodu has had mittens since the start of the game
 Dim Shared LastMittens As Integer
-
-' The (absolute) position of the Sun in the window
-Dim Shared SunPosition As Point
-
-' --------------------------
-' Other includes (declarations)
-' --------------------------
-'$Include:'Geometry.bi'
-'$Include:'Ticker.bi'
-'$Include:'Sprites.bi'
-'$Include:'Fonts.bi'
-'$Include:'Keyboard.bi'
-'$Include:'Sounds.bi'
-'$Include:'Levels.bi'
-'$Include:'LevelMaps.bi'
-'$Include:'Gameplay.bi'
-'$Include:'Passwords.bi'
 
 ' --------------------------
 ' Level and password data
@@ -224,6 +167,8 @@ For argc = 1 To _CommandCount
             Let toset = "screen"
         Case "--stereo"
             Let CfgStereoscopic = TRUE
+        Case "--soundbank"
+            Let toset = "soundbank"
         Case Else
             Select Case toset
                 Case "level"
@@ -275,6 +220,11 @@ For argc = 1 To _CommandCount
                         Case "GRID"
                             Let Scanlines = SCANLINES_GRID
                     End Select
+                Case "soundbank"
+                    Select Case UCase$(Command$(argc))
+                        Case "OPL3"
+                            SoundPlayer_SetSoundBank (SNG_SOUNDBANK_OPL3)
+                    End Select
             End Select
     End Select
 Next
@@ -302,7 +252,6 @@ _Title "Dodu!"
 ' Screen setup: 1 main screen and 1 buffer
 ' --------------------------
 _AllowFullScreen _Off
-Dim Shared MainScreen As Viewport, ImgBuffer As Viewport
 
 ' --------------------------
 ' Main loop
@@ -313,11 +262,6 @@ Let Audio.PlayEffects = TRUE
 Dim Shared CurrentTrajectory As Integer
 Let CurrentTrajectory% = -1
 Dim Shared CurrentSprite(5) As SpriteSequence
-
-Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
-
-' Array of tickers keeping track of melting blocks
-Dim Shared MeltingTickers(MAP_HEIGHT, MAP_WIDTH) As Ticker
 
 MainLoop
 
@@ -1055,10 +999,12 @@ Sub DoGameOver
     Dim pw As Password
     GetPassword pw, CurrentLevel, LastMittens, LastTuque
     Viewport_PutSpriteSequence ImgBuffer, TRUE, Veil, PtOrigin, FALSE, 1
-    Viewport_Print ImgBuffer, "GAME OVER", PtOrigin, 2
+    Dim gop As Point
+    Point_Set gop, ScreenOffset.x + 0, ScreenOffset.y + 0
+    Viewport_Print ImgBuffer, "GAME OVER", gop, 2
     Dim x As Integer, pws As String, cardP As Point
     For x = 0 To 3
-        Point_Set cardP, 6 + x * 17, 20
+        Point_Set cardP, ScreenOffset.x + 6 + (x * CARD_WIDTH + 1), ScreenOffset.y + 20
         DisplayCard ImgBuffer, TRUE, cardP, pw.Elements(x)
     Next
     Viewport_Copy ImgBuffer, MainScreen, EYE_LEFT
@@ -1571,15 +1517,4 @@ End Sub
 ' Includes (implementations)
 ' --------------------------
 '$IncludeOnce
-'$Include:'Utils.bm'
-'$Include:'Geometry.bm'
-'$Include:'Ticker.bm'
-'$Include:'Sprites.bm'
-'$Include:'Fonts.bm'
-'$Include:'Sounds.bm'
-'$Include:'Keyboard.bm'
-'$Include:'LevelMaps.bm'
-'$Include:'Levels.bm'
-'$Include:'Gameplay.bm'
-'$Include:'Passwords.bm'
-'$Include:'Assets.bm'
+'$Include:'Common.bm'

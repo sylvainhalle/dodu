@@ -46,7 +46,7 @@ foreach (explode("\n", $sections) as $line)
         $section_sun = 0;
         $current_song = $matches[1];
         $section_sun = 0;
-        echo "CURRENT SONG: $current_song";
+        echo "CURRENT SONG: $current_song\n";
     }
     elseif (preg_match('/^Data "BACKGROUNDS",\s*(-?\d+),\s*(-?\d+)/i', $line, $matches))
     {
@@ -126,7 +126,7 @@ foreach (explode("\n", $contents) as $line)
             "fg" => -1,
             "cutscene" => -1,
             "songindex" => -1,
-            "withsun" => $level_sun[$str],
+            "withsun" => $level_sun[$str] ?? 0,
         );
     }
     else
@@ -176,7 +176,8 @@ foreach ($level_order as $id)
 {
     if (!isset($maps[$id]))
     {
-        die("Unknown level: $id\n");
+        fwrite(STDERR, "ERROR: unknown level: $id\n");
+        exit(1);
     }
 
     $lvl = $maps[$id];
@@ -188,7 +189,8 @@ foreach ($level_order as $id)
 
     if ($lvl["bg"] < 0)
     {
-        die("No background defined for level: $id\n");
+        fwrite(STDERR, "ERROR: no background defined for level: $id\n");
+        exit(1);
     }
     
     if ($lvl["songindex"] < 0)

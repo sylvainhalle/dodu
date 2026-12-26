@@ -24,7 +24,7 @@ Option _Explicit
 ' Includes (declarations)
 ' --------------------------
 '$IncludeOnce
-'$Include:'Utils.bi'
+'$Include:'Common.bi'
 
 
 $Console
@@ -32,8 +32,6 @@ $Console
 ' --------------------------
 ' Program constants
 ' --------------------------
-' Block dimensions
-Const BLOCK_SIZE% = 11
 Const PAN_MOVE_INCREMENT = BLOCK_SIZE
 
 Const UNDO_LEVELS = 11
@@ -45,33 +43,11 @@ Const PALETTE_WIDTH = 26
 ' Window scaling factor
 Const SCALE% = 3
 
-' Refresh rate
-Const FPS% = 25
-
 ' Colors
 Const COLOR_BG& = _RGB32(83, 83, 255)
 Const COLOR_BTN& = _RGB32(192, 192, 192)
 Const COLOR_GRID& = _RGB32(64, 64, 64, 128)
 Const COLOR_CURSOR& = _RGB32(255, 255, 0)
-
-Const WALKING_SPEED# = 1
-
-Dim Shared PtLevelNb As Point
-Dim Shared PtUnit As Point
-Point_Set PtUnit, 1, 1
-
-' --------------------------
-' Other includes (declarations)
-' --------------------------
-'$Include:'Geometry.bi'
-'$Include:'Ticker.bi'
-'$Include:'Sprites.bi'
-'$Include:'Sounds.bi'
-'$Include:'Keyboard.bi'
-'$Include:'Gameplay.bi'
-'$Include:'Levels.bi'
-'$Include:'LevelMaps.bi'
-'$Include:'Fonts.bi'
 
 ' World size
 Dim Shared WorldSize As Point
@@ -96,10 +72,8 @@ Point_Set GuiIconButtonSize, 11, 11
 
 Const DEFAULT_FILENAME$ = "Untitled.bm"
 
-' --------------------------
-' Level data
-' --------------------------
-Dim Shared CurrentLevel As Integer ' The editor always works on level slot 0
+' The editor always works on level slot 0
+Let CurrentLevel = 0
 
 ' Assets
 '$Include:'Assets.bi'
@@ -171,7 +145,6 @@ Let PaletteShortcuts(17) = "i"
 Let PaletteShortcuts(18) = "="
 
 Dim Shared LvlSprites(MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
-Dim Shared SpriteLevel(IMG_DEPTH, MAP_WIDTH, MAP_HEIGHT) As SpriteSequence
 Dim Shared ClipboardLevel As LevelMap
 Dim Shared ClipboardTopLeft As Square, ClipboardBotRight As Square
 ResetLevelSprites
@@ -193,7 +166,6 @@ _AllowFullScreen _Off
 Dim Shared CurrentBg
 Let CurrentBg = 10
 
-Dim Shared MainScreen As Viewport, ImgBuffer As Viewport
 Dim Shared LevelBuffer As Viewport, PaletteBuffer As Viewport
 Viewport_Init ImgBuffer, ScreenDims, ScreenDims, PtOrigin, 1, 1
 Dim Shared PaletteDims As Point
@@ -971,16 +943,7 @@ End Sub
 ' Includes (implementations)
 ' --------------------------
 '$IncludeOnce
-'$Include:'Utils.bm'
-'$Include:'Geometry.bm'
-'$Include:'Ticker.bm'
-'$Include:'Sprites.bm'
-'$Include:'Sounds.bm'
-'$Include:'Keyboard.bm'
-'$Include:'Levels.bm'
-'$Include:'LevelMaps.bm'
-'$Include:'Fonts.bm'
-'$Include:'Assets.bm'
+'$Include:'Common.bm'
 
 ' :mode=visualbasic:folding=explicit:wrap=none:
 

@@ -20,6 +20,10 @@
 Const SNG_NUMSONGS% = 20
 Const SNG_EFFECTS% = 20
 
+' Constants for sound banks
+Const SNG_SOUNDBANK_GENERIC% = 0
+Const SNG_SOUNDBANK_OPL3% = 1
+
 Type SoundPlayer
     PlaySong As Integer
     PlayEffects As Integer
@@ -28,6 +32,11 @@ Type SoundPlayer
     Loops(SNG_NUMSONGS) As Integer
     Effects(SNG_EFFECTS) As Long
 End Type
+
+'**
+'* Sets the sound bank to use with the sound player.
+'**
+Declare Sub SoundPlayer_SetSoundBank (bank As Integer)
 
 '**
 '* Initializes a sound player: songs and effects enabled, every song set

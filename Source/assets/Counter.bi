@@ -17,6 +17,10 @@
 '-----------------------------------------------------------------------------
 ' :mode=qb64:indentSize=4:tabWidth=4:encoding=windows-1252:
 
+' Position of level number on screen
+Dim Shared PtLevelNb As Point
+Point_Set PtLevelNb, 2, 20
+
 Dim Shared SprLvlDigits(10) As SpriteSequence
 SpriteSequence_InitEmbedded SprLvlDigits(0), ImgDir$ + "/counter/Dg_0.gif",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT
 SpriteSequence_InitEmbedded SprLvlDigits(1), ImgDir$ + "/counter/Dg_1.gif",1, 1, TRUE, TRUE, DefaultOffset, DefaultOffset, COLOR_TRANSPARENT

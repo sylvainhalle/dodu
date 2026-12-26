@@ -21,6 +21,9 @@
 Const MAP_WIDTH% = 50
 Const MAP_HEIGHT% = 50
 
+' Width/height of a level square (px)
+Const BLOCK_SIZE% = 11
+
 ' Symbols designating level tiles
 Const TILE_NOTHING = " "
 Const TILE_BLOCK_B = "@"
@@ -57,6 +60,24 @@ Type Square
     row As Integer
 End Type
 
+Type LevelMap
+	MapId As String
+	Section As Integer
+    CutScene As Integer
+    SongIndex As Integer
+    Width As Integer
+    Height As Integer
+    Topo(MAP_WIDTH, MAP_HEIGHT) As String
+    StartPoint As Square
+    Background As Integer
+    Foreground As Integer
+    BackgroundParallax As Point
+    BackgroundOffset As Point
+    PanX As Integer
+    PanY As Integer
+    WithSun As Integer
+End Type
+
 '**
 '* Sets the coordinates of a square.
 '**
@@ -77,12 +98,12 @@ Declare Function Square_ToString$ (s As Square)
 '* Returns TRUE if either of the player's feet, at level position lp, rests
 '* on a snow square.
 '**
-Declare Function IsPlayerInSnow% (lp As Point, l As LevelMap)
+Declare Function IsPlayerInSnow (lp As Point, l As LevelMap)
 
 '**
 '* Returns TRUE if a block is under the sun's rays.
 '**
-Declare Function IsInSun% (col As Integer, row As Integer, m As LevelMap)
+Declare Function IsInSun (col As Integer, row As Integer, m As LevelMap)
 
 '**
 '* Converts the coordinate of a square in the level map to the x,y
@@ -90,24 +111,6 @@ Declare Function IsInSun% (col As Integer, row As Integer, m As LevelMap)
 '* corresponding box.
 '**
 Declare Sub Square_ToPoint (s As Square, p As Point)
-
-Type LevelMap
-	MapId As String
-	Section As Integer
-    CutScene As Integer
-    SongIndex As Integer
-    Width As Integer
-    Height As Integer
-    Topo(MAP_WIDTH, MAP_HEIGHT) As String
-    StartPoint As Square
-    Background As Integer
-    Foreground As Integer
-    BackgroundParallax As Point
-    BackgroundOffset As Point
-    PanX As Integer
-    PanY As Integer
-    WithSun As Integer
-End Type
 
 Const SLOPE_NONE% = 0
 Const SLOPE_C% = 1
@@ -181,7 +184,7 @@ Declare Function IsTuqueAt (col As Integer, row As Integer, l As LevelMap)
 '**
 '* Returns TRUE if the square (col, row) of level l contains snow.
 '**
-Declare Function IsSnowAt% (col As Integer, row As Integer, l As LevelMap)
+Declare Function IsSnowAt (col As Integer, row As Integer, l As LevelMap)
 
 '**
 '* Returns the shape of the snow at square (col, row): SLOPE_C if it is
@@ -190,7 +193,7 @@ Declare Function IsSnowAt% (col As Integer, row As Integer, l As LevelMap)
 '**
 Declare Function GetSnowSlopeAt (col As Integer, row As Integer, m As LevelMap)
 
-Declare Function SunOcclusionY% (m As LevelMap, col As Integer)
+Declare Function SunOcclusionY (m As LevelMap, col As Integer)
 
 Declare Function CanMelt% (col As Integer, row As Integer, l As LevelMap)
 
@@ -220,6 +223,13 @@ Declare Sub PrintLevelConsole (m As LevelMap)
 ' Level loading
 ' --------------------------
 Dim Shared Levels(42) As LevelMap
+
+' Index in Levels() of the level being played (or edited)
+Dim Shared CurrentLevel As Integer
+
+' The (absolute) position of the Sun in the window
+Dim Shared SunPosition As Point
+
 Dim Shared Maps(42) As LevelMap
 Dim Shared GameSections(24) As GameSection
 
