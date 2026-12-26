@@ -5,14 +5,13 @@
 # make editor      Compile the level editor
 # make check       Show which images are missing or in the wrong video mode
 #
-# make check MODES="her ti83" checks other video modes (compared to EGA).
+# "make check" uses the reference and modes set at the top of check-assets.php;
+# to choose others for one run: make check MODES="--reference=ega cga mcga"
+#
 # Add -B to redo everything (e.g. make -B game). If QB64pe is not in ~/qb64pe:
 # make QB64=/path/to/qb64pe
 
 QB64 ?= $(HOME)/qb64pe/qb64pe
-
-# Video modes shown by "make check"
-MODES ?= ega cga mcga
 
 SHELL := /bin/bash
 .SHELLFLAGS := -o pipefail -c
@@ -60,12 +59,10 @@ Source/Dodu Source/Editor: Source/%: $(CODE_FILES) $(LEVELMAPS) $(IMAGES)
 	@echo "$@ is ready"
 
 check:
-	@php check-assets.php --reference=ega $(MODES)
+	@php check-assets.php $(MODES)
 
 normalize-sprites:
 	find Source/images/ega -name '*.png' \
 	    -exec mogrify -alpha off \
 	    -transparent '#343434' \
 	    -define png:color-type=3 {} +
-
-# Thanks to Claude for cleaning up and extending the original makefile
