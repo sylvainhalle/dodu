@@ -22,12 +22,31 @@
 ' executable with $Embed and looked up by its path relative to images/.
 
 ' CGA
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Blue_1.png','cgaBackgroundsBlue1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Blue_2.png','cgaBackgroundsBlue2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Cards.png','cgaBackgroundsCardsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Circles.png','cgaBackgroundsCirclesPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Clouds1_animated.png','cgaBackgroundsClouds1AnimatedPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Clouds2_animated.png','cgaBackgroundsClouds2AnimatedPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Cyan_1.png','cgaBackgroundsCyan1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Cyan_2.png','cgaBackgroundsCyan2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Digits.png','cgaBackgroundsDigitsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Dusk.png','cgaBackgroundsDuskPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Editor.png','cgaBackgroundsEditorPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Igloo1.png','cgaBackgroundsIgloo1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Igloo2.png','cgaBackgroundsIgloo2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Memphis_1.png','cgaBackgroundsMemphis1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Memphis_2.png','cgaBackgroundsMemphis2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Mondrian1.png','cgaBackgroundsMondrian1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Pizza_1.png','cgaBackgroundsPizza1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Pizza_2.png','cgaBackgroundsPizza2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Snow_1_stacked.png','cgaBackgroundsSnow1StackedPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Snow_2b.png','cgaBackgroundsSnow2bPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Spring.png','cgaBackgroundsSpringPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Sun.png','cgaBackgroundsSunPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/Veil.png','cgaBackgroundsVeilPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/XMas1.png','cgaBackgroundsXMas1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/backgrounds/XMas2.png','cgaBackgroundsXMas2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Card.png','cgaCardsCardGif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Clubs.png','cgaCardsClubsGif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cards/Diamonds.png','cgaCardsDiamondsGif'
@@ -64,15 +83,63 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_2.png
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_2_160.png','cgaCutscenesCutscene2160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_3.png','cgaCutscenesCutscene3Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_3_160.png','cgaCutscenesCutscene3160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_4.png','cgaCutscenesCutscene4Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_4_160.png','cgaCutscenesCutscene4160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_5.png','cgaCutscenesCutscene5Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_5_160.png','cgaCutscenesCutscene5160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_6.png','cgaCutscenesCutscene6Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_6_160.png','cgaCutscenesCutscene6160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_7.png','cgaCutscenesCutscene7Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_7_160.png','cgaCutscenesCutscene7160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_8.png','cgaCutscenesCutscene8Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_8_160.png','cgaCutscenesCutscene8160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_9.png','cgaCutscenesCutscene9Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_9_160.png','cgaCutscenesCutscene9160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_10.png','cgaCutscenesCutscene10Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/cutscenes/Cutscene_10_160.png','cgaCutscenesCutscene10160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/fonts/Font1.png','cgaFontsFont1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_C.png','cgaGuiBtnCPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_Icon.png','cgaGuiBtnIconPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_L.png','cgaGuiBtnLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_Load.png','cgaGuiBtnLoadPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_New.png','cgaGuiBtnNewPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_R.png','cgaGuiBtnRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_Save.png','cgaGuiBtnSavePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Btn_Undo.png','cgaGuiBtnUndoPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/Dodu_Icon.png','cgaGuiDoduIconPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/TopBar_C.png','cgaGuiTopBarCPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/TopBar_L.png','cgaGuiTopBarLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/gui/TopBar_R.png','cgaGuiTopBarRPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockBlue.png','cgaLevelBlockBluePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockBlue_hook_L.png','cgaLevelBlockBlueHookLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockBlue_hook_R.png','cgaLevelBlockBlueHookRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockFragile.png','cgaLevelBlockFragilePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting1.png','cgaLevelBlockMelting1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting2.png','cgaLevelBlockMelting2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting3.png','cgaLevelBlockMelting3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting1-cold.png','cgaLevelBlockMelting1ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting2-cold.png','cgaLevelBlockMelting2ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockMelting3-cold.png','cgaLevelBlockMelting3ColdPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/BlockWhite.png','cgaLevelBlockWhitePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Boots.png','cgaLevelBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Coffee.png','cgaLevelCoffeePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Cookie.png','cgaLevelCookiePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Item.png','cgaLevelHookItemPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Retrieved_2.png','cgaLevelHookRetrieved2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Retrieved_3.png','cgaLevelHookRetrieved3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Thrown_1.png','cgaLevelHookThrown1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Thrown_2.png','cgaLevelHookThrown2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Hook_Thrown_3.png','cgaLevelHookThrown3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/IceCream.png','cgaLevelIceCreamPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/K_Down.png','cgaLevelKdownPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/K_Up.png','cgaLevelKupPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Mark.png','cgaLevelMarkPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Mittens.png','cgaLevelMittensPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/NoHook_Retrieved_2.png','cgaLevelNoHookRetrieved2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/NoHook_Retrieved_3.png','cgaLevelNoHookRetrieved3Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Pole.png','cgaLevelPolePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Rope_E.png','cgaLevelRopeEPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Rope_H.png','cgaLevelRopeHPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Rope_M.png','cgaLevelRopeMPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Snow_C.png','cgaLevelSnowCPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Snow_L.png','cgaLevelSnowLPng'
@@ -82,28 +149,45 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Thermometer.png','
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Tuque.png','cgaLevelTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/level/Water.png','cgaLevelWaterPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/BlockBlue.png','cgaMinimapBlockBluePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/BlockFragile.png','cgaMinimapBlockFragilePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/BlockHook_L.png','cgaMinimapBlockHookLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/BlockHook_R.png','cgaMinimapBlockHookRPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/BlockWhite.png','cgaMinimapBlockWhitePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Boots.png','cgaMinimapBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Coffee.png','cgaMinimapCoffeePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Cookie.png','cgaMinimapCookiePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Eraser.png','cgaMinimapEraserPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Hand.png','cgaMinimapHandPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Hook_Item.png','cgaMinimapHookItemPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/IceCream.png','cgaMinimapIceCreamPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Mark.png','cgaMinimapMarkPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Mitten.png','cgaMinimapMittenPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Player.png','cgaMinimapPlayerPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Pole.png','cgaMinimapPolePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Rope_E.png','cgaMinimapRopeEPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Rope_H.png','cgaMinimapRopeHPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Rope_M.png','cgaMinimapRopeMPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Snow_C.png','cgaMinimapSnowCPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Tuque.png','cgaMinimapTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/minimap/Water.png','cgaMinimapWaterPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Backpack_norope.png','cgaPlayerBackpackNoropePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Backpack_rope.png','cgaPlayerBackpackRopePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_block_mittens.png','cgaPlayerBodyBlockMittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_block_mittens_panting.png','cgaPlayerBodyBlockMittensPantingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_block_nomittens.png','cgaPlayerBodyBlockNomittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_block_nomittens_panting.png','cgaPlayerBodyBlockNomittensPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_mittens_throw.png','cgaPlayerBodyMittensThrowPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_noblock_mittens.png','cgaPlayerBodyNoblockMittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_noblock_mittens_panting.png','cgaPlayerBodyNoblockMittensPantingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_noblock_nomittens.png','cgaPlayerBodyNoblockNomittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_noblock_nomittens_panting.png','cgaPlayerBodyNoblockNomittensPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Body_nomittens_throw.png','cgaPlayerBodyNomittensThrowPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Boots.png','cgaPlayerFeetBootsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Boots_panting.png','cgaPlayerFeetBootsPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Boots_throw.png','cgaPlayerFeetBootsThrowPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Shoes.png','cgaPlayerFeetShoesPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Shoes_panting.png','cgaPlayerFeetShoesPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Feet_Shoes_throw.png','cgaPlayerFeetShoesThrowPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Head.png','cgaPlayerHeadPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Head_freezing.png','cgaPlayerHeadFreezingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/cga/player/Head_idle.png','cgaPlayerHeadIdlePng'
@@ -364,10 +448,31 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/her/player/Tuque.png','herPl
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/her/splash/LIF.png','herSplashLIFPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/her/splash/Title.png','herSplashTitlePng'
 ' MCGA
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Blue_1.png','mcgaBackgroundsBlue1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Blue_2.png','mcgaBackgroundsBlue2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Cards.png','mcgaBackgroundsCardsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Circles.png','mcgaBackgroundsCirclesPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Clouds1_animated.png','mcgaBackgroundsClouds1AnimatedPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Clouds2_animated.png','mcgaBackgroundsClouds2AnimatedPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Cyan_1.png','mcgaBackgroundsCyan1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Cyan_2.png','mcgaBackgroundsCyan2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Digits.png','mcgaBackgroundsDigitsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Dusk.png','mcgaBackgroundsDuskPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Editor.png','mcgaBackgroundsEditorPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Igloo1.png','mcgaBackgroundsIgloo1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Igloo2.png','mcgaBackgroundsIgloo2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Memphis_1.png','mcgaBackgroundsMemphis1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Memphis_2.png','mcgaBackgroundsMemphis2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Mondrian1.png','mcgaBackgroundsMondrian1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Pizza_1.png','mcgaBackgroundsPizza1Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Pizza_2.png','mcgaBackgroundsPizza2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Snow_1_stacked.png','mcgaBackgroundsSnow1StackedPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Snow_2b.png','mcgaBackgroundsSnow2bPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Spring.png','mcgaBackgroundsSpringPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Sun.png','mcgaBackgroundsSunPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/Veil.png','mcgaBackgroundsVeilPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/XMas1.png','mcgaBackgroundsXMas1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/backgrounds/XMas2.png','mcgaBackgroundsXMas2Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Card.png','mcgaCardsCardGif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Clubs.png','mcgaCardsClubsGif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cards/Diamonds.png','mcgaCardsDiamondsGif'
@@ -396,26 +501,119 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_6.png','mcga
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_7.png','mcgaCounterDg7Gif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_8.png','mcgaCounterDg8Gif'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/counter/Dg_9.png','mcgaCounterDg9Gif'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_0.png','mcgaCutscenesCutscene0Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_0_160.png','mcgaCutscenesCutscene0160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_1.png','mcgaCutscenesCutscene1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_1_160.png','mcgaCutscenesCutscene1160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_2.png','mcgaCutscenesCutscene2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_2_160.png','mcgaCutscenesCutscene2160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_3.png','mcgaCutscenesCutscene3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_3_160.png','mcgaCutscenesCutscene3160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_4.png','mcgaCutscenesCutscene4Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_4_160.png','mcgaCutscenesCutscene4160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_5.png','mcgaCutscenesCutscene5Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_5_160.png','mcgaCutscenesCutscene5160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_6.png','mcgaCutscenesCutscene6Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_6_160.png','mcgaCutscenesCutscene6160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_7.png','mcgaCutscenesCutscene7Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_7_160.png','mcgaCutscenesCutscene7160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_8.png','mcgaCutscenesCutscene8Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_8_160.png','mcgaCutscenesCutscene8160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_9.png','mcgaCutscenesCutscene9Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_9_160.png','mcgaCutscenesCutscene9160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_10.png','mcgaCutscenesCutscene10Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/cutscenes/Cutscene_10_160.png','mcgaCutscenesCutscene10160Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/fonts/Font1.png','mcgaFontsFont1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_C.png','mcgaGuiBtnCPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_Icon.png','mcgaGuiBtnIconPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_L.png','mcgaGuiBtnLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_Load.png','mcgaGuiBtnLoadPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_New.png','mcgaGuiBtnNewPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_R.png','mcgaGuiBtnRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_Save.png','mcgaGuiBtnSavePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Btn_Undo.png','mcgaGuiBtnUndoPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/Dodu_Icon.png','mcgaGuiDoduIconPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/TopBar_C.png','mcgaGuiTopBarCPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/TopBar_L.png','mcgaGuiTopBarLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/gui/TopBar_R.png','mcgaGuiTopBarRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockBlue.png','mcgaLevelBlockBluePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockBlue_hook_L.png','mcgaLevelBlockBlueHookLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockBlue_hook_R.png','mcgaLevelBlockBlueHookRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockFragile.png','mcgaLevelBlockFragilePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting1.png','mcgaLevelBlockMelting1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting2.png','mcgaLevelBlockMelting2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting3.png','mcgaLevelBlockMelting3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting1-cold.png','mcgaLevelBlockMelting1ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting2-cold.png','mcgaLevelBlockMelting2ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockMelting3-cold.png','mcgaLevelBlockMelting3ColdPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/BlockWhite.png','mcgaLevelBlockWhitePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Boots.png','mcgaLevelBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Coffee.png','mcgaLevelCoffeePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Cookie.png','mcgaLevelCookiePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Item.png','mcgaLevelHookItemPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Retrieved_2.png','mcgaLevelHookRetrieved2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Retrieved_3.png','mcgaLevelHookRetrieved3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Thrown_1.png','mcgaLevelHookThrown1Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Thrown_2.png','mcgaLevelHookThrown2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Hook_Thrown_3.png','mcgaLevelHookThrown3Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/IceCream.png','mcgaLevelIceCreamPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/K_Down.png','mcgaLevelKdownPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/K_Up.png','mcgaLevelKupPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Mark.png','mcgaLevelMarkPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Mittens.png','mcgaLevelMittensPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/NoHook_Retrieved_2.png','mcgaLevelNoHookRetrieved2Png'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/NoHook_Retrieved_3.png','mcgaLevelNoHookRetrieved3Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Pole.png','mcgaLevelPolePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Rope_E.png','mcgaLevelRopeEPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Rope_H.png','mcgaLevelRopeHPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Rope_M.png','mcgaLevelRopeMPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Snow_C.png','mcgaLevelSnowCPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Snow_L.png','mcgaLevelSnowLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Snow_M.png','mcgaLevelSnowMPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Snow_R.png','mcgaLevelSnowRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Thermometer.png','mcgaLevelThermometerPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Tuque.png','mcgaLevelTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/level/Water.png','mcgaLevelWaterPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/BlockBlue.png','mcgaMinimapBlockBluePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/BlockFragile.png','mcgaMinimapBlockFragilePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/BlockHook_L.png','mcgaMinimapBlockHookLPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/BlockHook_R.png','mcgaMinimapBlockHookRPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/BlockWhite.png','mcgaMinimapBlockWhitePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Boots.png','mcgaMinimapBootsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Coffee.png','mcgaMinimapCoffeePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Cookie.png','mcgaMinimapCookiePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Eraser.png','mcgaMinimapEraserPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Hand.png','mcgaMinimapHandPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Hook_Item.png','mcgaMinimapHookItemPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/IceCream.png','mcgaMinimapIceCreamPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Mark.png','mcgaMinimapMarkPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Mitten.png','mcgaMinimapMittenPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Player.png','mcgaMinimapPlayerPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Pole.png','mcgaMinimapPolePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Rope_E.png','mcgaMinimapRopeEPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Rope_H.png','mcgaMinimapRopeHPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Rope_M.png','mcgaMinimapRopeMPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Snow_C.png','mcgaMinimapSnowCPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Tuque.png','mcgaMinimapTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/minimap/Water.png','mcgaMinimapWaterPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Backpack_norope.png','mcgaPlayerBackpackNoropePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Backpack_rope.png','mcgaPlayerBackpackRopePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_block_mittens.png','mcgaPlayerBodyBlockMittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_block_mittens_panting.png','mcgaPlayerBodyBlockMittensPantingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_block_nomittens.png','mcgaPlayerBodyBlockNomittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_block_nomittens_panting.png','mcgaPlayerBodyBlockNomittensPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_mittens_throw.png','mcgaPlayerBodyMittensThrowPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_noblock_mittens.png','mcgaPlayerBodyNoblockMittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_noblock_mittens_panting.png','mcgaPlayerBodyNoblockMittensPantingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_noblock_nomittens.png','mcgaPlayerBodyNoblockNomittensPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_noblock_nomittens_panting.png','mcgaPlayerBodyNoblockNomittensPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Body_nomittens_throw.png','mcgaPlayerBodyNomittensThrowPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Boots.png','mcgaPlayerFeetBootsPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Boots_panting.png','mcgaPlayerFeetBootsPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Boots_throw.png','mcgaPlayerFeetBootsThrowPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Shoes.png','mcgaPlayerFeetShoesPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Shoes_panting.png','mcgaPlayerFeetShoesPantingPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Feet_Shoes_throw.png','mcgaPlayerFeetShoesThrowPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Head.png','mcgaPlayerHeadPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Head_freezing.png','mcgaPlayerHeadFreezingPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Head_idle.png','mcgaPlayerHeadIdlePng'
@@ -426,7 +624,9 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Head_tired.png',
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/NoTuque.png','mcgaPlayerNoTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/player/Tuque.png','mcgaPlayerTuquePng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/splash/LIF.png','mcgaSplashLIFPng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/splash/LIF_160.png','mcgaSplashLIF160Png'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/splash/Title.png','mcgaSplashTitlePng'
+$Embed:'/home/sylvain/Workspaces/dodu/Source/images/mcga/splash/Title_160.png','mcgaSplashTitle160Png'
 ' TI83
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ti83/backgrounds/Digits.png','ti83BackgroundsDigitsPng'
 $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ti83/backgrounds/Pizza_1.png','ti83BackgroundsPizza1Png'
@@ -495,73 +695,111 @@ $Embed:'/home/sylvain/Workspaces/dodu/Source/images/ti83/splash/Title.png','ti83
 
 Function EmbeddedImage$ (assetName As String)
     Select Case assetName
+        Case "cga/backgrounds/Blue_1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsBlue1Png")
+        Case "cga/backgrounds/Blue_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsBlue2Png")
+        Case "cga/backgrounds/Cards.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsCardsPng")
+        Case "cga/backgrounds/Circles.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsCirclesPng")
+        Case "cga/backgrounds/Clouds1_animated.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsClouds1AnimatedPng")
+        Case "cga/backgrounds/Clouds2_animated.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsClouds2AnimatedPng")
+        Case "cga/backgrounds/Cyan_1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsCyan1Png")
+        Case "cga/backgrounds/Cyan_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsCyan2Png")
         Case "cga/backgrounds/Digits.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsDigitsPng")
+        Case "cga/backgrounds/Dusk.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsDuskPng")
         Case "cga/backgrounds/Editor.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsEditorPng")
+        Case "cga/backgrounds/Igloo1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsIgloo1Png")
+        Case "cga/backgrounds/Igloo2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsIgloo2Png")
+        Case "cga/backgrounds/Memphis_1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsMemphis1Png")
+        Case "cga/backgrounds/Memphis_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsMemphis2Png")
+        Case "cga/backgrounds/Mondrian1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsMondrian1Png")
         Case "cga/backgrounds/Pizza_1.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsPizza1Png")
         Case "cga/backgrounds/Pizza_2.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsPizza2Png")
+        Case "cga/backgrounds/Snow_1_stacked.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsSnow1StackedPng")
         Case "cga/backgrounds/Snow_2b.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsSnow2bPng")
+        Case "cga/backgrounds/Spring.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsSpringPng")
+        Case "cga/backgrounds/Sun.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsSunPng")
         Case "cga/backgrounds/Veil.png"
             Let EmbeddedImage$ = _Embedded$("cgaBackgroundsVeilPng")
-        Case "cga/cards/Card.png"
+        Case "cga/backgrounds/XMas1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsXMas1Png")
+        Case "cga/backgrounds/XMas2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaBackgroundsXMas2Png")
+        Case "cga/cards/Card.png", "cga/cards/Card.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsCardGif")
-        Case "cga/cards/Clubs.png"
+        Case "cga/cards/Clubs.png", "cga/cards/Clubs.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsClubsGif")
-        Case "cga/cards/Diamonds.png"
+        Case "cga/cards/Diamonds.png", "cga/cards/Diamonds.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDiamondsGif")
-        Case "cga/cards/Digit_10.png"
+        Case "cga/cards/Digit_10.png", "cga/cards/Digit_10.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit10Gif")
-        Case "cga/cards/Digit_2.png"
+        Case "cga/cards/Digit_2.png", "cga/cards/Digit_2.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit2Gif")
-        Case "cga/cards/Digit_3.png"
+        Case "cga/cards/Digit_3.png", "cga/cards/Digit_3.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit3Gif")
-        Case "cga/cards/Digit_4.png"
+        Case "cga/cards/Digit_4.png", "cga/cards/Digit_4.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit4Gif")
-        Case "cga/cards/Digit_5.png"
+        Case "cga/cards/Digit_5.png", "cga/cards/Digit_5.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit5Gif")
-        Case "cga/cards/Digit_6.png"
+        Case "cga/cards/Digit_6.png", "cga/cards/Digit_6.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit6Gif")
-        Case "cga/cards/Digit_7.png"
+        Case "cga/cards/Digit_7.png", "cga/cards/Digit_7.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit7Gif")
-        Case "cga/cards/Digit_8.png"
+        Case "cga/cards/Digit_8.png", "cga/cards/Digit_8.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit8Gif")
-        Case "cga/cards/Digit_9.png"
+        Case "cga/cards/Digit_9.png", "cga/cards/Digit_9.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigit9Gif")
-        Case "cga/cards/Digit_A.png"
+        Case "cga/cards/Digit_A.png", "cga/cards/Digit_A.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitAGif")
-        Case "cga/cards/Digit_J.png"
+        Case "cga/cards/Digit_J.png", "cga/cards/Digit_J.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitJGif")
-        Case "cga/cards/Digit_K.png"
+        Case "cga/cards/Digit_K.png", "cga/cards/Digit_K.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitKGif")
-        Case "cga/cards/Digit_Q.png"
+        Case "cga/cards/Digit_Q.png", "cga/cards/Digit_Q.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsDigitQGif")
-        Case "cga/cards/Hearts.png"
+        Case "cga/cards/Hearts.png", "cga/cards/Hearts.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsHeartsGif")
-        Case "cga/cards/Spades.png"
+        Case "cga/cards/Spades.png", "cga/cards/Spades.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCardsSpadesGif")
-        Case "cga/counter/Dg_0.png"
+        Case "cga/counter/Dg_0.png", "cga/counter/Dg_0.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg0Gif")
-        Case "cga/counter/Dg_1.png"
+        Case "cga/counter/Dg_1.png", "cga/counter/Dg_1.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg1Gif")
-        Case "cga/counter/Dg_2.png"
+        Case "cga/counter/Dg_2.png", "cga/counter/Dg_2.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg2Gif")
-        Case "cga/counter/Dg_3.png"
+        Case "cga/counter/Dg_3.png", "cga/counter/Dg_3.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg3Gif")
-        Case "cga/counter/Dg_4.png"
+        Case "cga/counter/Dg_4.png", "cga/counter/Dg_4.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg4Gif")
-        Case "cga/counter/Dg_5.png"
+        Case "cga/counter/Dg_5.png", "cga/counter/Dg_5.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg5Gif")
-        Case "cga/counter/Dg_6.png"
+        Case "cga/counter/Dg_6.png", "cga/counter/Dg_6.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg6Gif")
-        Case "cga/counter/Dg_7.png"
+        Case "cga/counter/Dg_7.png", "cga/counter/Dg_7.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg7Gif")
-        Case "cga/counter/Dg_8.png"
+        Case "cga/counter/Dg_8.png", "cga/counter/Dg_8.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg8Gif")
-        Case "cga/counter/Dg_9.png"
+        Case "cga/counter/Dg_9.png", "cga/counter/Dg_9.gif"
             Let EmbeddedImage$ = _Embedded$("cgaCounterDg9Gif")
         Case "cga/cutscenes/Cutscene_0.png"
             Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene0Png")
@@ -579,24 +817,120 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene3Png")
         Case "cga/cutscenes/Cutscene_3_160.png"
             Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene3160Png")
+        Case "cga/cutscenes/Cutscene_4.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene4Png")
+        Case "cga/cutscenes/Cutscene_4_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene4160Png")
+        Case "cga/cutscenes/Cutscene_5.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene5Png")
+        Case "cga/cutscenes/Cutscene_5_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene5160Png")
+        Case "cga/cutscenes/Cutscene_6.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene6Png")
+        Case "cga/cutscenes/Cutscene_6_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene6160Png")
+        Case "cga/cutscenes/Cutscene_7.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene7Png")
+        Case "cga/cutscenes/Cutscene_7_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene7160Png")
+        Case "cga/cutscenes/Cutscene_8.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene8Png")
+        Case "cga/cutscenes/Cutscene_8_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene8160Png")
+        Case "cga/cutscenes/Cutscene_9.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene9Png")
+        Case "cga/cutscenes/Cutscene_9_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene9160Png")
+        Case "cga/cutscenes/Cutscene_10.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene10Png")
+        Case "cga/cutscenes/Cutscene_10_160.png"
+            Let EmbeddedImage$ = _Embedded$("cgaCutscenesCutscene10160Png")
         Case "cga/fonts/Font1.png"
             Let EmbeddedImage$ = _Embedded$("cgaFontsFont1Png")
+        Case "cga/gui/Btn_C.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnCPng")
+        Case "cga/gui/Btn_Icon.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnIconPng")
+        Case "cga/gui/Btn_L.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnLPng")
+        Case "cga/gui/Btn_Load.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnLoadPng")
+        Case "cga/gui/Btn_New.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnNewPng")
+        Case "cga/gui/Btn_R.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnRPng")
+        Case "cga/gui/Btn_Save.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnSavePng")
+        Case "cga/gui/Btn_Undo.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiBtnUndoPng")
+        Case "cga/gui/Dodu_Icon.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiDoduIconPng")
+        Case "cga/gui/TopBar_C.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiTopBarCPng")
+        Case "cga/gui/TopBar_L.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiTopBarLPng")
+        Case "cga/gui/TopBar_R.png"
+            Let EmbeddedImage$ = _Embedded$("cgaGuiTopBarRPng")
         Case "cga/level/BlockBlue.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelBlockBluePng")
+        Case "cga/level/BlockBlue_hook_L.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockBlueHookLPng")
+        Case "cga/level/BlockBlue_hook_R.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockBlueHookRPng")
+        Case "cga/level/BlockFragile.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockFragilePng")
+        Case "cga/level/BlockMelting1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting1Png")
+        Case "cga/level/BlockMelting2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting2Png")
+        Case "cga/level/BlockMelting3.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting3Png")
+        Case "cga/level/BlockMelting1-cold.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting1ColdPng")
+        Case "cga/level/BlockMelting2-cold.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting2ColdPng")
+        Case "cga/level/BlockMelting3-cold.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBlockMelting3ColdPng")
         Case "cga/level/BlockWhite.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelBlockWhitePng")
+        Case "cga/level/Boots.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelBootsPng")
         Case "cga/level/Coffee.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelCoffeePng")
         Case "cga/level/Cookie.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelCookiePng")
+        Case "cga/level/Hook_Item.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookItemPng")
+        Case "cga/level/Hook_Retrieved_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookRetrieved2Png")
+        Case "cga/level/Hook_Retrieved_3.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookRetrieved3Png")
+        Case "cga/level/Hook_Thrown_1.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookThrown1Png")
+        Case "cga/level/Hook_Thrown_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookThrown2Png")
+        Case "cga/level/Hook_Thrown_3.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelHookThrown3Png")
+        Case "cga/level/IceCream.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelIceCreamPng")
+        Case "cga/level/K_Down.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelKdownPng")
+        Case "cga/level/K_Up.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelKupPng")
         Case "cga/level/Mark.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelMarkPng")
         Case "cga/level/Mittens.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelMittensPng")
+        Case "cga/level/NoHook_Retrieved_2.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelNoHookRetrieved2Png")
+        Case "cga/level/NoHook_Retrieved_3.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelNoHookRetrieved3Png")
         Case "cga/level/Pole.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelPolePng")
         Case "cga/level/Rope_E.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelRopeEPng")
+        Case "cga/level/Rope_H.png"
+            Let EmbeddedImage$ = _Embedded$("cgaLevelRopeHPng")
         Case "cga/level/Rope_M.png"
             Let EmbeddedImage$ = _Embedded$("cgaLevelRopeMPng")
         Case "cga/level/Snow_C.png"
@@ -615,8 +949,16 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaLevelWaterPng")
         Case "cga/minimap/BlockBlue.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapBlockBluePng")
+        Case "cga/minimap/BlockFragile.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapBlockFragilePng")
+        Case "cga/minimap/BlockHook_L.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapBlockHookLPng")
+        Case "cga/minimap/BlockHook_R.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapBlockHookRPng")
         Case "cga/minimap/BlockWhite.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapBlockWhitePng")
+        Case "cga/minimap/Boots.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapBootsPng")
         Case "cga/minimap/Coffee.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapCoffeePng")
         Case "cga/minimap/Cookie.png"
@@ -625,6 +967,10 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaMinimapEraserPng")
         Case "cga/minimap/Hand.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapHandPng")
+        Case "cga/minimap/Hook_Item.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapHookItemPng")
+        Case "cga/minimap/IceCream.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapIceCreamPng")
         Case "cga/minimap/Mark.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapMarkPng")
         Case "cga/minimap/Mitten.png"
@@ -635,6 +981,8 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaMinimapPolePng")
         Case "cga/minimap/Rope_E.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapRopeEPng")
+        Case "cga/minimap/Rope_H.png"
+            Let EmbeddedImage$ = _Embedded$("cgaMinimapRopeHPng")
         Case "cga/minimap/Rope_M.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapRopeMPng")
         Case "cga/minimap/Snow_C.png"
@@ -643,6 +991,10 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaMinimapTuquePng")
         Case "cga/minimap/Water.png"
             Let EmbeddedImage$ = _Embedded$("cgaMinimapWaterPng")
+        Case "cga/player/Backpack_norope.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerBackpackNoropePng")
+        Case "cga/player/Backpack_rope.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerBackpackRopePng")
         Case "cga/player/Body_block_mittens.png"
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyBlockMittensPng")
         Case "cga/player/Body_block_mittens_panting.png"
@@ -651,6 +1003,8 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyBlockNomittensPng")
         Case "cga/player/Body_block_nomittens_panting.png"
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyBlockNomittensPantingPng")
+        Case "cga/player/Body_mittens_throw.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyMittensThrowPng")
         Case "cga/player/Body_noblock_mittens.png"
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyNoblockMittensPng")
         Case "cga/player/Body_noblock_mittens_panting.png"
@@ -659,6 +1013,20 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyNoblockNomittensPng")
         Case "cga/player/Body_noblock_nomittens_panting.png"
             Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyNoblockNomittensPantingPng")
+        Case "cga/player/Body_nomittens_throw.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerBodyNomittensThrowPng")
+        Case "cga/player/Feet_Boots.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetBootsPng")
+        Case "cga/player/Feet_Boots_panting.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetBootsPantingPng")
+        Case "cga/player/Feet_Boots_throw.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetBootsThrowPng")
+        Case "cga/player/Feet_Shoes.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetShoesPng")
+        Case "cga/player/Feet_Shoes_panting.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetShoesPantingPng")
+        Case "cga/player/Feet_Shoes_throw.png"
+            Let EmbeddedImage$ = _Embedded$("cgaPlayerFeetShoesThrowPng")
         Case "cga/player/Head.png"
             Let EmbeddedImage$ = _Embedded$("cgaPlayerHeadPng")
         Case "cga/player/Head_freezing.png"
@@ -1173,94 +1541,306 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("herSplashLIFPng")
         Case "her/splash/Title.png"
             Let EmbeddedImage$ = _Embedded$("herSplashTitlePng")
+        Case "mcga/backgrounds/Blue_1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsBlue1Png")
+        Case "mcga/backgrounds/Blue_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsBlue2Png")
+        Case "mcga/backgrounds/Cards.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsCardsPng")
+        Case "mcga/backgrounds/Circles.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsCirclesPng")
+        Case "mcga/backgrounds/Clouds1_animated.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsClouds1AnimatedPng")
+        Case "mcga/backgrounds/Clouds2_animated.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsClouds2AnimatedPng")
+        Case "mcga/backgrounds/Cyan_1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsCyan1Png")
+        Case "mcga/backgrounds/Cyan_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsCyan2Png")
         Case "mcga/backgrounds/Digits.png"
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsDigitsPng")
+        Case "mcga/backgrounds/Dusk.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsDuskPng")
+        Case "mcga/backgrounds/Editor.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsEditorPng")
+        Case "mcga/backgrounds/Igloo1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsIgloo1Png")
+        Case "mcga/backgrounds/Igloo2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsIgloo2Png")
+        Case "mcga/backgrounds/Memphis_1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsMemphis1Png")
+        Case "mcga/backgrounds/Memphis_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsMemphis2Png")
+        Case "mcga/backgrounds/Mondrian1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsMondrian1Png")
         Case "mcga/backgrounds/Pizza_1.png"
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsPizza1Png")
         Case "mcga/backgrounds/Pizza_2.png"
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsPizza2Png")
+        Case "mcga/backgrounds/Snow_1_stacked.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsSnow1StackedPng")
+        Case "mcga/backgrounds/Snow_2b.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsSnow2bPng")
+        Case "mcga/backgrounds/Spring.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsSpringPng")
+        Case "mcga/backgrounds/Sun.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsSunPng")
         Case "mcga/backgrounds/Veil.png"
             Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsVeilPng")
-        Case "mcga/cards/Card.png"
+        Case "mcga/backgrounds/XMas1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsXMas1Png")
+        Case "mcga/backgrounds/XMas2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaBackgroundsXMas2Png")
+        Case "mcga/cards/Card.png", "mcga/cards/Card.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsCardGif")
-        Case "mcga/cards/Clubs.png"
+        Case "mcga/cards/Clubs.png", "mcga/cards/Clubs.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsClubsGif")
-        Case "mcga/cards/Diamonds.png"
+        Case "mcga/cards/Diamonds.png", "mcga/cards/Diamonds.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDiamondsGif")
-        Case "mcga/cards/Digit_10.png"
+        Case "mcga/cards/Digit_10.png", "mcga/cards/Digit_10.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit10Gif")
-        Case "mcga/cards/Digit_2.png"
+        Case "mcga/cards/Digit_2.png", "mcga/cards/Digit_2.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit2Gif")
-        Case "mcga/cards/Digit_3.png"
+        Case "mcga/cards/Digit_3.png", "mcga/cards/Digit_3.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit3Gif")
-        Case "mcga/cards/Digit_4.png"
+        Case "mcga/cards/Digit_4.png", "mcga/cards/Digit_4.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit4Gif")
-        Case "mcga/cards/Digit_5.png"
+        Case "mcga/cards/Digit_5.png", "mcga/cards/Digit_5.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit5Gif")
-        Case "mcga/cards/Digit_6.png"
+        Case "mcga/cards/Digit_6.png", "mcga/cards/Digit_6.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit6Gif")
-        Case "mcga/cards/Digit_7.png"
+        Case "mcga/cards/Digit_7.png", "mcga/cards/Digit_7.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit7Gif")
-        Case "mcga/cards/Digit_8.png"
+        Case "mcga/cards/Digit_8.png", "mcga/cards/Digit_8.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit8Gif")
-        Case "mcga/cards/Digit_9.png"
+        Case "mcga/cards/Digit_9.png", "mcga/cards/Digit_9.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigit9Gif")
-        Case "mcga/cards/Digit_A.png"
+        Case "mcga/cards/Digit_A.png", "mcga/cards/Digit_A.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitAGif")
-        Case "mcga/cards/Digit_J.png"
+        Case "mcga/cards/Digit_J.png", "mcga/cards/Digit_J.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitJGif")
-        Case "mcga/cards/Digit_K.png"
+        Case "mcga/cards/Digit_K.png", "mcga/cards/Digit_K.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitKGif")
-        Case "mcga/cards/Digit_Q.png"
+        Case "mcga/cards/Digit_Q.png", "mcga/cards/Digit_Q.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsDigitQGif")
-        Case "mcga/cards/Hearts.png"
+        Case "mcga/cards/Hearts.png", "mcga/cards/Hearts.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsHeartsGif")
-        Case "mcga/cards/Spades.png"
+        Case "mcga/cards/Spades.png", "mcga/cards/Spades.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCardsSpadesGif")
-        Case "mcga/counter/Dg_0.png"
+        Case "mcga/counter/Dg_0.png", "mcga/counter/Dg_0.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg0Gif")
-        Case "mcga/counter/Dg_1.png"
+        Case "mcga/counter/Dg_1.png", "mcga/counter/Dg_1.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg1Gif")
-        Case "mcga/counter/Dg_2.png"
+        Case "mcga/counter/Dg_2.png", "mcga/counter/Dg_2.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg2Gif")
-        Case "mcga/counter/Dg_3.png"
+        Case "mcga/counter/Dg_3.png", "mcga/counter/Dg_3.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg3Gif")
-        Case "mcga/counter/Dg_4.png"
+        Case "mcga/counter/Dg_4.png", "mcga/counter/Dg_4.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg4Gif")
-        Case "mcga/counter/Dg_5.png"
+        Case "mcga/counter/Dg_5.png", "mcga/counter/Dg_5.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg5Gif")
-        Case "mcga/counter/Dg_6.png"
+        Case "mcga/counter/Dg_6.png", "mcga/counter/Dg_6.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg6Gif")
-        Case "mcga/counter/Dg_7.png"
+        Case "mcga/counter/Dg_7.png", "mcga/counter/Dg_7.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg7Gif")
-        Case "mcga/counter/Dg_8.png"
+        Case "mcga/counter/Dg_8.png", "mcga/counter/Dg_8.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg8Gif")
-        Case "mcga/counter/Dg_9.png"
+        Case "mcga/counter/Dg_9.png", "mcga/counter/Dg_9.gif"
             Let EmbeddedImage$ = _Embedded$("mcgaCounterDg9Gif")
+        Case "mcga/cutscenes/Cutscene_0.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene0Png")
+        Case "mcga/cutscenes/Cutscene_0_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene0160Png")
+        Case "mcga/cutscenes/Cutscene_1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene1Png")
+        Case "mcga/cutscenes/Cutscene_1_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene1160Png")
+        Case "mcga/cutscenes/Cutscene_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene2Png")
+        Case "mcga/cutscenes/Cutscene_2_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene2160Png")
+        Case "mcga/cutscenes/Cutscene_3.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene3Png")
+        Case "mcga/cutscenes/Cutscene_3_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene3160Png")
+        Case "mcga/cutscenes/Cutscene_4.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene4Png")
+        Case "mcga/cutscenes/Cutscene_4_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene4160Png")
+        Case "mcga/cutscenes/Cutscene_5.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene5Png")
+        Case "mcga/cutscenes/Cutscene_5_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene5160Png")
+        Case "mcga/cutscenes/Cutscene_6.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene6Png")
+        Case "mcga/cutscenes/Cutscene_6_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene6160Png")
+        Case "mcga/cutscenes/Cutscene_7.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene7Png")
+        Case "mcga/cutscenes/Cutscene_7_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene7160Png")
+        Case "mcga/cutscenes/Cutscene_8.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene8Png")
+        Case "mcga/cutscenes/Cutscene_8_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene8160Png")
+        Case "mcga/cutscenes/Cutscene_9.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene9Png")
+        Case "mcga/cutscenes/Cutscene_9_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene9160Png")
+        Case "mcga/cutscenes/Cutscene_10.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene10Png")
+        Case "mcga/cutscenes/Cutscene_10_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaCutscenesCutscene10160Png")
+        Case "mcga/fonts/Font1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaFontsFont1Png")
+        Case "mcga/gui/Btn_C.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnCPng")
+        Case "mcga/gui/Btn_Icon.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnIconPng")
+        Case "mcga/gui/Btn_L.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnLPng")
+        Case "mcga/gui/Btn_Load.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnLoadPng")
+        Case "mcga/gui/Btn_New.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnNewPng")
+        Case "mcga/gui/Btn_R.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnRPng")
+        Case "mcga/gui/Btn_Save.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnSavePng")
+        Case "mcga/gui/Btn_Undo.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiBtnUndoPng")
+        Case "mcga/gui/Dodu_Icon.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiDoduIconPng")
+        Case "mcga/gui/TopBar_C.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiTopBarCPng")
+        Case "mcga/gui/TopBar_L.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiTopBarLPng")
+        Case "mcga/gui/TopBar_R.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaGuiTopBarRPng")
+        Case "mcga/level/BlockBlue.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockBluePng")
+        Case "mcga/level/BlockBlue_hook_L.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockBlueHookLPng")
+        Case "mcga/level/BlockBlue_hook_R.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockBlueHookRPng")
+        Case "mcga/level/BlockFragile.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockFragilePng")
+        Case "mcga/level/BlockMelting1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting1Png")
+        Case "mcga/level/BlockMelting2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting2Png")
+        Case "mcga/level/BlockMelting3.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting3Png")
+        Case "mcga/level/BlockMelting1-cold.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting1ColdPng")
+        Case "mcga/level/BlockMelting2-cold.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting2ColdPng")
+        Case "mcga/level/BlockMelting3-cold.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockMelting3ColdPng")
+        Case "mcga/level/BlockWhite.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBlockWhitePng")
+        Case "mcga/level/Boots.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelBootsPng")
         Case "mcga/level/Coffee.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelCoffeePng")
         Case "mcga/level/Cookie.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelCookiePng")
+        Case "mcga/level/Hook_Item.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookItemPng")
+        Case "mcga/level/Hook_Retrieved_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookRetrieved2Png")
+        Case "mcga/level/Hook_Retrieved_3.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookRetrieved3Png")
+        Case "mcga/level/Hook_Thrown_1.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookThrown1Png")
+        Case "mcga/level/Hook_Thrown_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookThrown2Png")
+        Case "mcga/level/Hook_Thrown_3.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelHookThrown3Png")
+        Case "mcga/level/IceCream.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelIceCreamPng")
+        Case "mcga/level/K_Down.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelKdownPng")
+        Case "mcga/level/K_Up.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelKupPng")
+        Case "mcga/level/Mark.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelMarkPng")
+        Case "mcga/level/Mittens.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelMittensPng")
+        Case "mcga/level/NoHook_Retrieved_2.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelNoHookRetrieved2Png")
+        Case "mcga/level/NoHook_Retrieved_3.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelNoHookRetrieved3Png")
         Case "mcga/level/Pole.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelPolePng")
+        Case "mcga/level/Rope_E.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelRopeEPng")
+        Case "mcga/level/Rope_H.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelRopeHPng")
+        Case "mcga/level/Rope_M.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelRopeMPng")
         Case "mcga/level/Snow_C.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelSnowCPng")
         Case "mcga/level/Snow_L.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelSnowLPng")
+        Case "mcga/level/Snow_M.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelSnowMPng")
         Case "mcga/level/Snow_R.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelSnowRPng")
+        Case "mcga/level/Thermometer.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelThermometerPng")
+        Case "mcga/level/Tuque.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaLevelTuquePng")
         Case "mcga/level/Water.png"
             Let EmbeddedImage$ = _Embedded$("mcgaLevelWaterPng")
+        Case "mcga/minimap/BlockBlue.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBlockBluePng")
+        Case "mcga/minimap/BlockFragile.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBlockFragilePng")
+        Case "mcga/minimap/BlockHook_L.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBlockHookLPng")
+        Case "mcga/minimap/BlockHook_R.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBlockHookRPng")
+        Case "mcga/minimap/BlockWhite.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBlockWhitePng")
+        Case "mcga/minimap/Boots.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapBootsPng")
         Case "mcga/minimap/Coffee.png"
             Let EmbeddedImage$ = _Embedded$("mcgaMinimapCoffeePng")
         Case "mcga/minimap/Cookie.png"
             Let EmbeddedImage$ = _Embedded$("mcgaMinimapCookiePng")
+        Case "mcga/minimap/Eraser.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapEraserPng")
+        Case "mcga/minimap/Hand.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapHandPng")
+        Case "mcga/minimap/Hook_Item.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapHookItemPng")
+        Case "mcga/minimap/IceCream.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapIceCreamPng")
+        Case "mcga/minimap/Mark.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapMarkPng")
         Case "mcga/minimap/Mitten.png"
             Let EmbeddedImage$ = _Embedded$("mcgaMinimapMittenPng")
+        Case "mcga/minimap/Player.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapPlayerPng")
+        Case "mcga/minimap/Pole.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapPolePng")
+        Case "mcga/minimap/Rope_E.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapRopeEPng")
+        Case "mcga/minimap/Rope_H.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapRopeHPng")
+        Case "mcga/minimap/Rope_M.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapRopeMPng")
+        Case "mcga/minimap/Snow_C.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaMinimapSnowCPng")
         Case "mcga/minimap/Tuque.png"
             Let EmbeddedImage$ = _Embedded$("mcgaMinimapTuquePng")
         Case "mcga/minimap/Water.png"
             Let EmbeddedImage$ = _Embedded$("mcgaMinimapWaterPng")
+        Case "mcga/player/Backpack_norope.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerBackpackNoropePng")
+        Case "mcga/player/Backpack_rope.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerBackpackRopePng")
         Case "mcga/player/Body_block_mittens.png"
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyBlockMittensPng")
         Case "mcga/player/Body_block_mittens_panting.png"
@@ -1269,6 +1849,8 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyBlockNomittensPng")
         Case "mcga/player/Body_block_nomittens_panting.png"
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyBlockNomittensPantingPng")
+        Case "mcga/player/Body_mittens_throw.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyMittensThrowPng")
         Case "mcga/player/Body_noblock_mittens.png"
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyNoblockMittensPng")
         Case "mcga/player/Body_noblock_mittens_panting.png"
@@ -1277,6 +1859,20 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyNoblockNomittensPng")
         Case "mcga/player/Body_noblock_nomittens_panting.png"
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyNoblockNomittensPantingPng")
+        Case "mcga/player/Body_nomittens_throw.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerBodyNomittensThrowPng")
+        Case "mcga/player/Feet_Boots.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetBootsPng")
+        Case "mcga/player/Feet_Boots_panting.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetBootsPantingPng")
+        Case "mcga/player/Feet_Boots_throw.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetBootsThrowPng")
+        Case "mcga/player/Feet_Shoes.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetShoesPng")
+        Case "mcga/player/Feet_Shoes_panting.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetShoesPantingPng")
+        Case "mcga/player/Feet_Shoes_throw.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaPlayerFeetShoesThrowPng")
         Case "mcga/player/Head.png"
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerHeadPng")
         Case "mcga/player/Head_freezing.png"
@@ -1297,8 +1893,12 @@ Function EmbeddedImage$ (assetName As String)
             Let EmbeddedImage$ = _Embedded$("mcgaPlayerTuquePng")
         Case "mcga/splash/LIF.png"
             Let EmbeddedImage$ = _Embedded$("mcgaSplashLIFPng")
+        Case "mcga/splash/LIF_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaSplashLIF160Png")
         Case "mcga/splash/Title.png"
             Let EmbeddedImage$ = _Embedded$("mcgaSplashTitlePng")
+        Case "mcga/splash/Title_160.png"
+            Let EmbeddedImage$ = _Embedded$("mcgaSplashTitle160Png")
         Case "ti83/backgrounds/Digits.png"
             Let EmbeddedImage$ = _Embedded$("ti83BackgroundsDigitsPng")
         Case "ti83/backgrounds/Pizza_1.png"
